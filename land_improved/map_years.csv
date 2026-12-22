@@ -1,0 +1,314 @@
+10,Birmingham,AL,1937,19371001,true
+11,Mobile,AL,1937,19370601,true
+12,Montgomery,AL,1937,19370826,true
+13,Little Rock,AR,19XX,1,true
+14,Phoenix,AZ,19XX,1,true
+15,Fresno,CA,1936,1,true
+16,Los Angeles,CA,1939,1939,true
+17,Oakland,CA,1937,19370826,true
+18,Sacramento,CA,1937,19371001,true
+19,San Diego,CA,1938,1,true
+20,San Francisco,CA,1937,1,true
+21,San Jose,CA,1937,19370826,true
+22,Stockton,CA,1938,19371001,true
+23,Denver,CO,1938,19371001,true
+24,Pueblo,CO,19XX,1,true
+27,New Haven,CT,1937,19370826,true
+28,"Stamford, Darien, and New Canaan",CT,1937,19370826,true
+29,Jacksonville,FL,1937,1,true
+30,Miami,FL,1937,19371001,true
+31,St. Petersburg,FL,1937,19370826,true
+32,Tampa,FL,1936,1,true
+33,Atlanta,GA,1938,19371001,true
+34,Augusta,GA,1937,19370826,true
+35,Columbus,GA,1937,19370826,true
+36,Macon,GA,1937,19370826,true
+37,Savannah,GA,19XX,1,true
+38,Council Bluffs,IA,19XX,,false
+40,Des Moines,IA,19XX,1,true
+41,Dubuque,IA,19XX,1,true
+42,Sioux City,IA,19XX,1,true
+43,Waterloo,IA,19XX,1,true
+44,Aurora,IL,1938,19371001,true
+45,Chicago,IL,1940,1939,true
+46,Decatur,IL,1937,19370203,true
+47,East St. Louis,IL,1940,1939,true
+48,Joliet,IL,1937,19370601,true
+49,Rockford,IL,1937,19371001,true
+50,Springfield,IL,1937,19370203,true
+51,Evansville,IN,1937,19370203,true
+52,Fort Wayne,IN,1937,19370601,true
+53,Indianapolis,IN,1937,19370203,true
+54,Lake Co. Gary,IN,1937,19371001,true
+55,Muncie,IN,1937,19370826,true
+56,South Bend,IN,1937,19370203,true
+57,Terre Haute,IN,1937,19371001,true
+58,Topeka,KS,19XX,1,true
+59,Wichita,KS,1937,19370203,true
+60,Covington,KY,19XX,,false
+61,Lexington,KY,1936,19371001,false
+62,Louisville,KY,1938,0,false
+63,New Orleans,LA,1939,1939,true
+64,Shreveport,LA,19XX,1,true
+68,Baltimore,MD,1937,19370601,true
+69,Battle Creek,MI,1937,19370203,true
+70,Bay City,MI,1937,19370601,true
+71,Detroit,MI,1939,1939,true
+72,Flint,MI,1937,19370203,true
+73,Grand Rapids,MI,1937,19371001,true
+74,Jackson,MI,19XX,,false
+75,Kalamazoo,MI,1937,19370826,true
+76,Lansing,MI,19XX,,false
+77,Muskegon,MI,1937,19371001,true
+78,Pontiac,MI,1937,19370203,true
+79,Saginaw,MI,1937,19370203,true
+80,Duluth,MN,1936,1,true
+81,Minneapolis,MN,1937,1,true
+82,Rochester,MN,19XX,0,false
+83,St. Paul,MN,19XX,1,true
+85,St. Louis,MO,1937,,false
+86,Springfield,MO,1937,19371001,true
+87,St. Joseph,MO,1937,19370826,true
+89,Jackson,MS,19XX,,false
+90,Asheville,NC,1937,19370826,true
+91,Charlotte,NC,1935,19370203,true
+92,Durham,NC,1937,19370203,true
+93,Greensboro,NC,1936,19370203,true
+94,Winston-Salem,NC,1937,19370203,true
+95,Hudson Co.,NJ,1939,1939,true
+96,Essex Co.,NJ,1939,1939,true
+98,Bronx,NY,1938,19371001,true
+99,Brooklyn,NY,1938,19371001,true
+101,Manhattan,NY,1937,19371001,true
+102,Niagara Falls,NY,1937,19370826,true
+103,Poughkeepsie,NY,1938,19371001,true
+104,Queens,NY,1938,19371001,true
+105,Rochester,NY,1935,1939,true
+106,Schenectady,NY,1938,19371001,true
+107,Staten Island,NY,1940,19371001,true
+108,Syracuse,NY,1937,1939,true
+109,Troy,NY,1937,19371001,true
+110,Utica,NY,1936,19371001,true
+114,Akron,OH,1939,1939,true
+115,Cleveland,OH,1939,1939,true
+116,Columbus,OH,1936,0,false
+117,Dayton,OH,1937,19370203,true
+118,Hamilton,OH,1938,19371001,true
+119,Lima,OH,1937,19370203,true
+120,Lorain,OH,1937,19370601,true
+121,Portsmouth,OH,1938,19371001,true
+122,Springfield,OH,1938,19371001,true
+123,Toledo,OH,1938,19371001,true
+124,Warren,OH,1937,19370826,true
+125,Youngstown,OH,1938,19371001,true
+126,Oklahoma City,OK,1939,0,false
+127,Tulsa,OK,19XX,,false
+128,Portland,OR,1937,19371001,true
+130,Bethlehem,PA,19XX,,false
+131,Chester,PA,19XX,,false
+132,Erie,PA,1937,19370826,true
+133,Harrisburg,PA,19XX,,false
+134,Johnstown,PA,1937,19370826,true
+135,Lancaster,PA,19XX,,false
+137,New Castle,PA,1937,19370826,true
+138,Philadelphia,PA,1937,19370601,true
+139,Pittsburgh,PA,1937,19370826,true
+141,Wilkes-Barre,PA,19XX,,false
+142,York,PA,19XX,9675,true
+143,Pawtucket & Central Falls,RI,19XX,,false
+144,Providence,RI,19XX,,false
+145,Woonsocket,RI,19XX,1,true
+146,Columbia,SC,19XX,19371001,true
+147,Chattanooga,TN,1939,1939,true
+148,Knoxville,TN,1939,1939,true
+149,Memphis,TN,19XX,,false
+151,Amarillo,TX,19XX,,false
+153,Beaumont,TX,19XX,,false
+154,Dallas,TX,1937,19371001,true
+155,El Paso,TX,1936,1,true
+156,Fort Worth,TX,19XX,,false
+157,Galveston,TX,19XX,,false
+158,Houston,TX,19XX,,false
+159,Port Arthur,TX,19XX,,false
+160,San Antonio,TX,19XX,,false
+162,Ogden,UT,19XX,1,true
+163,Salt Lake City,UT,19XX,1,true
+164,Lynchburg,VA,1937,19370203,true
+165,Newport News,VA,1937,0,false
+166,Norfolk,VA,1940,1939,true
+168,Richmond,VA,1937,19370203,true
+169,Roanoke,VA,1937,19370203,true
+170,Seattle,WA,1936,1,true
+171,Spokane,WA,1938,19371001,true
+172,Tacoma,WA,1937,19371001,true
+173,Kenosha,WI,1937,19371001,true
+174,Madison,WI,1937,6234766,true
+175,Oshkosh,WI,1938,19371001,true
+176,Racine,WI,1937,19371001,true
+177,Charleston,WV,1938,19371001,true
+178,Huntington,WV,19XX,19371001,true
+179,Wheeling,WV,1938,19371001,true
+180,Bridgeport and Fairfield,CT,1937,19370826,true
+182,New Britain,CT,1937,19370203,true
+183,Waterbury,CT,19XX,19370203,true
+184,Brockton,MA,1937,19370601,true
+185,Haverhill,MA,1937,19370203,true
+186,Holyoke Chicopee,MA,1937,1,true
+188,Manchester,NH,1937,19370203,true
+189,Atlantic City,NJ,1940,1939,true
+190,Bergen Co.,NJ,1939,1939,true
+191,Camden,NJ,1937,19370601,true
+192,Trenton,NJ,1937,19370826,true
+193,Albany,NY,1938,19371001,true
+194,Binghamton-Johnson City,NY,1937,19370203,true
+195,Buffalo,NY,1937,19370203,true
+196,Elmira,NY,1937,19371001,true
+197,Lower Westchester Co.,NY,1940,19370601,true
+198,Canton,OH,1937,19371001,true
+199,Allentown,PA,19XX,,false
+201,Milwaukee Co.,WI,1937,19371001,true
+226,Greater Kansas City,MO,1939,1939,true
+237,Altoona,PA,1937,19370826,true
+246,Austin,TX,19XX,0,false
+265,Arlington,MA,1939,19371001,true
+266,Belmont,MA,1939,19371001,true
+267,Boston,MA,1938,19371001,true
+268,Braintree,MA,1939,19371001,true
+269,Brookline,MA,1939,19371001,true
+270,Cambridge,MA,1939,19371001,true
+271,Chelsea,MA,1939,19371001,true
+272,Dedham,MA,1939,19371001,true
+273,Everett,MA,19XX,19371001,true
+274,Lexington,MA,19XX,19371001,true
+275,Malden,MA,19XX,19371001,true
+276,Medford,MA,19XX,19371001,false
+277,Melrose,MA,1939,19371001,false
+278,Milton,MA,1939,19371001,true
+279,Needham,MA,1939,19371001,true
+280,Newton,MA,1937,19371001,true
+281,Quincy,MA,1939,19371001,true
+282,Revere,MA,19XX,19371001,false
+283,Saugus,MA,19XX,19371001,false
+284,Somerville,MA,1939,19371001,false
+285,Waltham,MA,1939,19371001,false
+286,Watertown,MA,1939,19371001,false
+287,Winchester,MA,1939,19371001,false
+288,Winthrop,MA,1939,19371001,true
+306,Nashville,TN,19XX,,false
+313,Hartford,CT,19XX,19371001,true
+400,Omaha,NE,19XX,,false
+403,Davenport,IA,19XX,1,true
+404,Peoria,IL,1938,19371001,true
+410,Lincoln,NE,19XX,,false
+450,Union Co.,NJ,1939,1939,true
+469,Passaic County,NJ,1939,1939,true
+470,Jamestown,NY,1937,19370826,true
+471,Perth Amboy,NJ,1937,19370601,true
+472,McKeesport,PA,1937,19370826,true
+474,Fitchburg,MA,1936,1,true
+475,Cedar Rapids,IA,19XX,1,true
+1001,Danville,VA,19XX,,false
+1003,Petersburg,VA,19XX,,false
+1004,Staunton,VA,19XX,,false
+1005,Bristol,VA,19XX,,false
+1006,Harrisonburg,VA,19XX,,false
+1007,Phoebus,VA,19XX,,false
+1009,Norman,OK,19XX,,false
+1010,Muskogee,OK,19XX,,false
+1011,Miami Ottawa County,OK,19XX,,false
+1012,Enid,OK,19XX,,false
+1013,South McAlester,OK,19XX,,false
+1014,Alva,OK,19XX,,false
+1015,Ada,OK,19XX,,false
+1016,Statesville,NC,19XX,,false
+1017,Rocky Mount,NC,19XX,,false
+1018,New Bern,NC,19XX,,false
+1019,High Point,NC,19XX,,false
+1020,Hendersonville,NC,19XX,,false
+1021,Goldsboro,NC,19XX,,false
+1022,Fayetteville,NC,19XX,,false
+1023,Elizabeth City,NC,19XX,,false
+1024,Windsor,VT,19XX,,false
+1025,St. Johnsbury,VT,19XX,,false
+1026,St. Albans,VT,19XX,,false
+1027,Springfield,VT,19XX,,false
+1028,Rutland,VT,19XX,,false
+1029,Poultney,VT,19XX,,false
+1030,Newport City,VT,19XX,,false
+1031,Montpelier,VT,19XX,,false
+1032,Burlington,VT,19XX,,false
+1033,Brattleboro,VT,19XX,,false
+1034,Bennington,VT,19XX,,false
+1035,Johnson City,TN,19XX,,false
+1036,Greeneville,TN,19XX,,false
+1037,Erwin,TN,19XX,,false
+1038,Elizabethton,TN,19XX,,false
+1039,Watertown,SD,19XX,,false
+1040,Sioux Falls,SD,19XX,,false
+1041,Rapid City,SD,19XX,,false
+1042,Huron,SD,19XX,,false
+1043,Sumter,SC,19XX,,false
+1047,Fall River,MA,19XX,,false
+1050,Russellville,AR,19XX,,false
+1051,Fort Smith,AR,19XX,,false
+1052,El Dorado,AR,19XX,,false
+1053,Conway,AR,19XX,,false
+1054,Camden,AR,19XX,,false
+1055,Batesville,AR,19XX,,false
+1056,Arkadelphia,AR,19XX,,false
+1058,Longmont,CO,19XX,,false
+1059,Greeley,CO,19XX,,false
+1060,Grand Junction,CO,19XX,,false
+1061,Fort Morgan,CO,19XX,,false
+1062,Fort Collins,CO,19XX,,false
+1063,Colorado Springs,CO,19XX,,false
+1064,Boulder,CO,19XX,,false
+1065,Daytona Beach,FL,19XX,,false
+1066,DeFuniak Springs,FL,19XX,,false
+1067,DeLand,FL,19XX,,false
+1068,New Smyrna,FL,19XX,,false
+1069,Orlando,FL,19XX,,false
+1070,Pensacola,FL,19XX,,false
+1072,Crestview,FL,19XX,,false
+1074,Boone,IA,19XX,,false
+1080,Atchison,KS,19XX,,false
+1081,Junction City,KS,19XX,,false
+1084,Lawrence,MA,1937,19370601,true
+1085,Lowell,MA,1936,1,true
+1086,Lynn,MA,1936,1,true
+1087,New Bedford,MA,1935,,false
+1088,Pittsfield,MA,1936,1,true
+1089,Salem,MA,1936,1,true
+1090,Springfield,MA,1935,,false
+1091,Worcester,MA,1936,1,true
+1092,Augusta,ME,19XX,,false
+1093,Boothbay,ME,19XX,,false
+1095,Sanford,ME,19XX,,false
+1096,Waterville,ME,19XX,,false
+1097,Fargo,ND,19XX,,false
+1098,Grand Forks,ND,19XX,,false
+1099,Minot,ND,19XX,,false
+1100,Williston,ND,19XX,,false
+1102,Monmouth,NJ,19XX,,false
+1106,Charleston,SC,19XX,,false
+1107,Greater Anderson,SC,19XX,,false
+1108,Greater Greenville,SC,19XX,,false
+1109,Orangeburg,SC,19XX,,false
+1110,Rock Hill,SC,19XX,,false
+1111,Spartanburg,SC,19XX,,false
+1112,Aiken,SC,19XX,,false
+1113,Aberdeen,SD,19XX,,false
+1114,Milbank,SD,19XX,,false
+1115,Mitchell,SD,19XX,,false
+1116,Vermillion,SD,19XX,,false
+1117,Austin,MN,19XX,,false
+1118,Texarkana,AR,19XX,,false
+1119,Waco,TX,19XX,,false
+1120,Wichita Falls,TX,19XX,,false
+1121,Mankato,MN,19XX,,false
+1122,Carthage,MO,19XX,,false
+1123,Joplin,MO,19XX,,false
+1124,Cape Girardeau,MO,19XX,,false
+1125,Staples,MN,19XX,,false
+1126,St. Cloud,MN,19XX,,false
+10242,Portland,ME,1935,,false
