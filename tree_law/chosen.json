@@ -3,6 +3,7 @@
   79.38316137803432,
   63.86589509581956
  ],
+ "short": "housing or canopy_low30",
  "chosen": "unemp1.5 or canopy_low50",
  "chosen_with_D": "D or canopy_low50 or canopy_goal60"
 }
