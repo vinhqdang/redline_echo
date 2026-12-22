@@ -1,0 +1,146 @@
+test,name,quantity,estimate,lo,hi
+rules,Maryland rule,reach,80.606,73.145,85.020
+rules,Maryland rule,size,65.475,59.265,70.208
+rules,chosen rule,reach,95.993,93.905,98.255
+rules,chosen rule,size,63.482,60.918,67.620
+rules,best rule with D,reach,98.291,97.131,99.101
+rules,best rule with D,size,64.875,57.605,70.412
+rules,Maryland rule without D,reach,78.606,71.389,82.830
+rules,Maryland rule without D,size,62.862,57.187,67.217
+rules,grade D alone,reach,20.610,13.635,25.475
+rules,grade D alone,size,12.540,8.046,16.737
+rules,EPA,reach,80.009,70.818,85.213
+rules,EPA,size,57.057,49.134,62.246
+rules,short rule,reach,80.942,76.586,87.455
+rules,short rule,size,31.258,30.646,32.198
+rules,chosen minus Maryland,reach,15.387,10.384,23.901
+rules,chosen minus Maryland,size,-1.994,-5.810,4.033
+rules,chosen minus best with D,reach,-2.298,-4.280,-0.340
+rules,chosen minus best with D,size,-1.393,-6.113,6.801
+rules,short minus Maryland,reach,0.336,-6.794,12.825
+rules,short minus Maryland,size,-34.218,-38.576,-27.999
+rules,Maryland minus without D,reach,2.000,1.202,3.047
+rules,Maryland minus without D,size,2.613,1.205,4.083
+rules,same number at random,reach,1.505,0.775,2.321
+rules,Maryland rule,target share of eligible,11.494,10.545,12.145
+rules,Maryland rule,low-income share of eligible,41.148,38.833,45.089
+rules,Maryland rule,residents of colour among eligible,71.535,63.375,75.489
+rules,chosen rule,target share of eligible,14.119,12.725,15.136
+rules,chosen rule,low-income share of eligible,39.357,37.212,42.566
+rules,chosen rule,residents of colour among eligible,69.774,60.450,74.931
+rules,short rule,target share of eligible,24.178,21.635,26.737
+rules,short rule,low-income share of eligible,39.278,36.892,41.788
+rules,short rule,residents of colour among eligible,69.164,58.551,75.644
+rules,EPA,target share of eligible,13.093,11.937,13.866
+rules,EPA,low-income share of eligible,45.601,43.126,49.588
+rules,EPA,residents of colour among eligible,78.467,69.762,82.675
+top 10%,expected need minus income x canopy shortfall,reach,3.183,1.645,5.500
+top 10%,income x canopy shortfall,reach,41.186,37.003,46.668
+top 10%,expected need minus Tree Equity Score 2026,reach,8.603,3.823,11.385
+top 10%,Tree Equity Score 2026,reach,35.766,31.713,42.043
+top 10%,score minus Tree Equity Score 2026,reach,5.420,-0.494,9.028
+top 10%,expected need minus social vulnerability,reach,25.520,21.408,32.431
+top 10%,social vulnerability,reach,18.849,15.495,21.159
+top 10%,score minus social vulnerability,reach,22.338,18.738,28.896
+top 10%,expected need minus low income alone,reach,18.292,14.018,25.383
+top 10%,low income alone,reach,26.077,22.179,28.717
+top 10%,score minus low income alone,reach,15.109,11.454,21.288
+top 10%,expected need minus low canopy alone,reach,10.356,7.986,13.302
+top 10%,low canopy alone,reach,34.013,31.966,38.011
+top 10%,score minus low canopy alone,reach,7.173,3.342,10.273
+top 10%,expected need minus HOLC grade,reach,25.505,20.080,34.333
+top 10%,HOLC grade,reach,18.864,14.447,21.686
+top 10%,score minus HOLC grade,reach,22.322,16.802,30.525
+top 10%,expected need,reach,44.369,40.804,50.386
+top 10%,score minus expected need,reach,-3.183,-5.500,-1.645
+top 10%,expected need minus best possible,reach,-16.855,-21.089,-12.973
+top 10%,best possible,reach,61.224,58.856,64.606
+top 10%,score minus best possible,reach,-20.038,-25.702,-16.088
+top 20%,expected need minus income x canopy shortfall,reach,4.998,2.815,8.413
+top 20%,income x canopy shortfall,reach,62.924,59.032,67.544
+top 20%,income x canopy shortfall,residents of colour among eligible,79.027,70.301,83.336
+top 20%,income x canopy shortfall,"target, total shade",58.840,55.259,64.533
+top 20%,income x canopy shortfall,"target, hottest quarter",56.280,50.880,65.078
+top 20%,income x canopy shortfall,"target, canopy gap",45.151,42.218,50.331
+top 20%,expected need minus Tree Equity Score 2026,reach,11.201,3.605,16.097
+top 20%,Tree Equity Score 2026,reach,56.720,52.080,64.208
+top 20%,score minus Tree Equity Score 2026,reach,6.203,-0.565,10.505
+top 20%,Tree Equity Score 2026,residents of colour among eligible,78.540,69.432,83.348
+top 20%,Tree Equity Score 2026,"target, total shade",61.956,59.007,66.743
+top 20%,Tree Equity Score 2026,"target, hottest quarter",39.550,33.630,49.071
+top 20%,Tree Equity Score 2026,"target, canopy gap",46.129,43.272,50.498
+top 20%,expected need minus social vulnerability,reach,34.103,28.692,43.587
+top 20%,social vulnerability,reach,33.819,29.097,37.002
+top 20%,score minus social vulnerability,reach,29.105,25.192,35.950
+top 20%,social vulnerability,residents of colour among eligible,83.405,77.620,86.203
+top 20%,social vulnerability,"target, total shade",34.463,29.841,37.561
+top 20%,social vulnerability,"target, hottest quarter",34.453,30.708,38.125
+top 20%,social vulnerability,"target, canopy gap",32.902,31.304,34.882
+top 20%,expected need minus low income alone,reach,25.263,19.922,34.134
+top 20%,low income alone,reach,42.659,37.929,45.821
+top 20%,score minus low income alone,reach,20.265,16.621,26.550
+top 20%,low income alone,residents of colour among eligible,82.046,75.174,85.441
+top 20%,low income alone,"target, total shade",41.546,37.943,44.133
+top 20%,low income alone,"target, hottest quarter",44.877,41.766,50.238
+top 20%,low income alone,"target, canopy gap",40.444,38.048,43.090
+top 20%,expected need minus low canopy alone,reach,6.499,4.167,8.330
+top 20%,low canopy alone,reach,61.423,56.970,68.467
+top 20%,score minus low canopy alone,reach,1.501,-3.095,3.927
+top 20%,low canopy alone,residents of colour among eligible,68.326,56.888,75.308
+top 20%,low canopy alone,"target, total shade",55.429,51.209,63.264
+top 20%,low canopy alone,"target, hottest quarter",44.045,38.558,52.685
+top 20%,low canopy alone,"target, canopy gap",34.123,31.072,38.940
+top 20%,expected need minus HOLC grade,reach,35.721,28.930,47.012
+top 20%,HOLC grade,reach,32.200,25.263,36.653
+top 20%,score minus HOLC grade,reach,30.723,25.606,39.651
+top 20%,HOLC grade,residents of colour among eligible,74.077,65.698,79.529
+top 20%,HOLC grade,"target, total shade",29.845,23.522,34.084
+top 20%,HOLC grade,"target, hottest quarter",35.984,30.789,44.715
+top 20%,HOLC grade,"target, canopy gap",29.992,27.981,32.674
+top 20%,expected need,reach,67.922,62.747,75.034
+top 20%,score minus expected need,reach,-4.998,-8.413,-2.815
+top 20%,expected need,residents of colour among eligible,75.017,65.263,80.274
+top 20%,expected need,"target, total shade",62.226,57.312,70.139
+top 20%,expected need,"target, hottest quarter",54.229,48.066,64.163
+top 20%,expected need,"target, canopy gap",41.740,38.423,47.871
+top 20%,expected need minus best possible,reach,-25.363,-31.046,-19.129
+top 20%,best possible,reach,93.285,92.291,94.595
+top 20%,score minus best possible,reach,-30.361,-34.811,-26.375
+top 20%,best possible,residents of colour among eligible,72.723,61.658,79.255
+top 20%,best possible,"target, total shade",80.679,77.174,86.114
+top 20%,best possible,"target, hottest quarter",42.914,38.849,49.673
+top 20%,best possible,"target, canopy gap",37.883,35.352,42.124
+top 30%,expected need minus income x canopy shortfall,reach,6.013,3.678,9.491
+top 30%,income x canopy shortfall,reach,76.306,71.952,80.508
+top 30%,expected need minus Tree Equity Score 2026,reach,10.751,2.611,16.620
+top 30%,Tree Equity Score 2026,reach,71.568,66.799,79.307
+top 30%,score minus Tree Equity Score 2026,reach,4.738,-2.765,9.776
+top 30%,expected need minus social vulnerability,reach,33.932,27.544,45.049
+top 30%,social vulnerability,reach,48.388,41.852,52.510
+top 30%,score minus social vulnerability,reach,27.918,23.343,36.303
+top 30%,expected need minus low income alone,reach,25.169,19.331,34.293
+top 30%,low income alone,reach,57.150,52.040,60.429
+top 30%,score minus low income alone,reach,19.156,15.360,25.524
+top 30%,expected need minus low canopy alone,reach,2.968,1.088,4.047
+top 30%,low canopy alone,reach,79.352,73.359,86.806
+top 30%,score minus low canopy alone,reach,-3.046,-7.680,-0.284
+top 30%,expected need minus HOLC grade,reach,37.233,31.638,46.463
+top 30%,HOLC grade,reach,45.086,39.375,49.071
+top 30%,score minus HOLC grade,reach,31.220,27.615,37.601
+top 30%,expected need,reach,82.319,76.671,88.735
+top 30%,score minus expected need,reach,-6.013,-9.491,-3.678
+top 30%,expected need minus best possible,reach,-17.681,-23.329,-11.265
+top 30%,best possible,reach,100.000,100.000,100.000
+top 30%,score minus best possible,reach,-23.694,-28.048,-19.492
+where target residents live,D,share,20.610,13.635,25.475
+where all residents live,D,share,12.540,8.046,16.737
+where target residents live,C,share,21.156,12.049,26.868
+where all residents live,C,share,21.106,11.824,27.666
+where target residents live,B,share,5.040,2.315,10.070
+where all residents live,B,share,8.914,6.519,12.733
+where target residents live,A,share,0.188,0.035,0.444
+where all residents live,A,share,2.160,1.610,3.112
+where target residents live,mixed,share,1.605,1.126,2.545
+where all residents live,mixed,share,1.798,1.515,2.305
+where target residents live,never graded,share,51.401,41.173,68.074
+where all residents live,never graded,share,53.482,41.931,66.975
