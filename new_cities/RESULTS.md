@@ -1,6 +1,6 @@
 # Border gap in new cities, and how well grades find low-canopy areas
 
-Follows `PLAN.md` (committed first). Run `tree_text/forms.py` and `tree_text/build.py`, then `build.py` and `analyse.py`.
+Follows `PLAN.md` (committed first). Run `tree_text/forms.py` and `tree_text/build.py`, then `build.py lst` and `analyse.py`.
 
 ## The first result is repeated
 
@@ -14,6 +14,16 @@ Canopy gap across grade borders (points, lower minus higher grade), 95% interval
 
 In the new cities the lower-graded side had 54% of the income of the higher side and houses 7.7 years older. About 40% of
 the canopy gap across borders goes with income and housing age recorded when the maps were made. About 60% does not.
+
+Summer surface temperature (secondary, degrees C):
+
+| | Raw gap | At equal income and age | Share left |
+|---|---|---|---|
+| New cities | 0.20 [0.13, 0.26] | 0.13 [0.03, 0.22] | 0.66 [0.16, 1.04] |
+| First set | 0.37 [0.28, 0.44] | 0.20 [0.07, 0.31] | 0.54 [0.22, 0.79] |
+| Together | 0.28 [0.22, 0.33] | 0.17 [0.09, 0.24] | 0.62 [0.37, 0.83] |
+
+In the new cities alone the temperature interval includes 1, so for temperature the reduction is not confirmed there.
 
 ## Grades as a way to find places short of trees (3,956 areas, 113 cities)
 
