@@ -154,10 +154,11 @@ for c in ("Baltimore city", "Baltimore County", "Prince George", "Montgomery", "
     for n, x in (("residents", k), ("low-income residents", k * li), ("residents of color", k * poc)):
         put(f"by county | {c} | {n}: map 2021", 100 * E @ x / x.sum())
         put(f"by county | {c} | {n}: equal weight", 100 * m @ x / x.sum())
+state = tract_ways("all")["equal weight"]
 for c, k in d.groupby("county").groups.items():
     q = P[k]
     put(f"every county | {c} | residents, thousand; map 2021; equal weight", q.sum() / 1e3, 100 * q @ E[k] / q.sum(), 100 * q @ m[k] / q.sum(), d.tract10[k].nunique())
-state = tract_ways("all")["equal weight"]
+    put(f"every county | {c} | equal weight, State ranks", 100 * q @ state[k] / q.sum())
 for n, x in (("residents", P * city), ("low-income residents", P * city * li), ("residents of color", P * city * poc)):
     put(f"by county | Baltimore city | {n}: equal weight, State ranks", 100 * state @ x / x.sum())
 put("program trees in tracts of the equal-weight ranking, percent", 100 * d.trees @ m / d.trees.sum())

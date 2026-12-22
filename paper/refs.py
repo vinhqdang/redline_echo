@@ -20,7 +20,7 @@ DOIS = {
     "locke2016": "10.1007/s12061-014-9131-1", "danford2014": "10.15365/1932-7048.1123", "chen2025": "10.1016/j.ufug.2025.129039", "turek2020": "10.1371/journal.pone.0240841"}
 
 # year of the printed issue where the registry gives the online year
-YEAR = {"burghardt2023": 2023, "grove2018": 2018, "robertson2023": 2023, "watkins2017": 2017, "markley2024": 2024, "locke2016": 2016}
+YEAR = {"burghardt2023": 2023, "grove2018": 2018, "robertson2023": 2023, "watkins2017": 2017, "markley2024": 2024, "locke2016": 2016, "walker2024green": 2026}
 
 
 
