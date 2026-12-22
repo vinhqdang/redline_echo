@@ -2,6 +2,7 @@
 import numpy as np
 import pandas as pd
 import geopandas as gpd
+from scipy.spatial import cKDTree
 
 D = 'data/md_program'
 T = 'data/tree_law'
@@ -107,6 +108,13 @@ def main():
     print(f'map2021 distinct tracts {len(mp)}, matched to tracts file {int(mp.index.isin(tr.geoid).sum())}')
 
     pl = pd.read_csv(f'{D}/plantings.csv')
+    # some polygon records were entered twice, about a metre apart, with the same date and number of trees
+    g = pl[pl.data_source.eq('Survey123 Polygon')]
+    twin = [j for i, j in cKDTree(g[['x', 'y']]).query_pairs(1.5)
+            if g.trees_planted.iloc[i] == g.trees_planted.iloc[j] and g.planting_date.iloc[i] == g.planting_date.iloc[j]]
+    twin = g.index[sorted(set(twin))]
+    print(f'polygon records entered twice and dropped {len(twin)}, trees {pl.trees_planted[twin].sum():,.0f}')
+    pl = pl.drop(twin).reset_index(drop=True)
     pl['prog'] = np.select([pl.funding_program.eq('cbt-urban'), pl.funding_program.isin(VOUCHER)],
                            ['cbt', 'voucher'], default='other')
     pl['trees'] = pl.trees_planted.fillna(0.0)
@@ -253,6 +261,8 @@ def main():
     tbr = tb.loc[ret.index]
     for c in ['sites', 'trees', 'vsites', 'vtrees', 'osites', 'otrees']:
         b[c] = tbr[c]
+    big = pl.prog.eq('cbt') & pl.data_source.eq('Survey123 Polygon')
+    b['ptrees'] = pl.trees[big].groupby(pbg[big]).sum().reindex(b.geoid).fillna(0).to_numpy()
     b['sites'] = b.sites.astype(int)
     b['vsites'] = b.vsites.astype(int)
     b['osites'] = b.osites.astype(int)
