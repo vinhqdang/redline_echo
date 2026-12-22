@@ -587,6 +587,30 @@ by county | Anne Arundel | low-income residents: map 2021,40.7346,,,
 by county | Anne Arundel | low-income residents: equal weight,62.4670,,,
 by county | Anne Arundel | residents of color: map 2021,38.3048,,,
 by county | Anne Arundel | residents of color: equal weight,56.2427,,,
+"every county | Allegany County | residents, thousand; map 2021; equal weight",44.2790,79.2278,46.7219,20.0000
+"every county | Anne Arundel County | residents, thousand; map 2021; equal weight",544.2450,31.3192,47.1848,101.0000
+"every county | Baltimore County | residents, thousand; map 2021; equal weight",793.6140,54.9075,49.8550,203.0000
+"every county | Baltimore city | residents, thousand; map 2021; equal weight",585.7080,87.5408,48.0238,200.0000
+"every county | Calvert County | residents, thousand; map 2021; equal weight",35.3590,14.0352,51.2486,8.0000
+"every county | Caroline County | residents, thousand; map 2021; equal weight",5.0090,96.6556,0.6588,3.0000
+"every county | Carroll County | residents, thousand; map 2021; equal weight",99.8640,16.7397,55.2251,31.0000
+"every county | Cecil County | residents, thousand; map 2021; equal weight",53.5760,41.4671,39.9694,15.0000
+"every county | Charles County | residents, thousand; map 2021; equal weight",119.2730,17.0973,54.2419,22.0000
+"every county | Dorchester County | residents, thousand; map 2021; equal weight",14.9780,91.6067,82.7681,5.0000
+"every county | Frederick County | residents, thousand; map 2021; equal weight",196.8830,33.1465,47.3423,50.0000
+"every county | Garrett County | residents, thousand; map 2021; equal weight",4.5480,87.6527,62.1152,2.0000
+"every county | Harford County | residents, thousand; map 2021; equal weight",206.3160,31.2924,45.7410,49.0000
+"every county | Howard County | residents, thousand; map 2021; equal weight",292.8460,19.0789,47.1579,52.0000
+"every county | Kent County | residents, thousand; map 2021; equal weight",5.8310,88.2046,0.0000,2.0000
+"every county | Montgomery County | residents, thousand; map 2021; equal weight",1033.6040,35.0036,48.7693,213.0000
+"every county | Prince George's County | residents, thousand; map 2021; equal weight",943.6540,60.9996,48.8020,216.0000
+"every county | Queen Anne's County | residents, thousand; map 2021; equal weight",20.4350,0.0054,68.5197,6.0000
+"every county | Somerset County | residents, thousand; map 2021; equal weight",3.5090,83.8788,78.0279,2.0000
+"every county | St. Mary's County | residents, thousand; map 2021; equal weight",49.2150,27.8994,46.1607,10.0000
+"every county | Talbot County | residents, thousand; map 2021; equal weight",18.0330,67.9033,70.6538,5.0000
+"every county | Washington County | residents, thousand; map 2021; equal weight",104.8480,73.0799,35.7060,27.0000
+"every county | Wicomico County | residents, thousand; map 2021; equal weight",75.7540,81.9523,35.7143,17.0000
+"every county | Worcester County | residents, thousand; map 2021; equal weight",30.9730,51.1053,45.4299,11.0000
 "by county | Baltimore city | residents: equal weight, State ranks",95.0597,,,
 "by county | Baltimore city | low-income residents: equal weight, State ranks",98.1036,,,
 "by county | Baltimore city | residents of color: equal weight, State ranks",96.9781,,,
