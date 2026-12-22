@@ -19,10 +19,15 @@ rejected 26 Oct 2026 without reviewer comments.
 Follow-up analysis (`rd_lst_boundary.py`, results in `rd_results.csv`):
 regression discontinuity in Landsat 8/9 summer land-surface temperature at
 boundaries between adjacent HOLC grades, 68 cities, random-effects pooled.
+A boundary design for heat risk across 202 cities already exists
+(Salazar-Miranda et al. 2024, *Nature Cities*), so this is not a first.
 Jump at the boundary (worse side minus better side): +0.06 C (200 m
-bandwidth), +0.16 C (400 m), +0.22 C (600 m), rising with bandwidth, so the
-gap is mostly a smooth gradient rather than a discontinuity. Placebo cutoffs
-are near zero (-0.03, -0.05 C). Elevation is balanced (-0.04 m); NDVI is
+bandwidth), +0.16 C (400 m), +0.22 C (600 m). The rise with bandwidth does
+not show that the gap is a smooth gradient: a real jump blurred over ~50-100 m
+(100 m native thermal pixels, imprecise boundary lines, shared arterial
+corridors) produces the same pattern, so these estimates probably understate
+the difference between the two sides. Placebo cutoffs are near zero (-0.03,
+-0.05 C). Elevation is balanced (-0.04 m); NDVI is
 slightly lower on the worse side (-0.013 at 400 m), which is consistent with
 the small temperature jump.
 The manuscript audits the same claim this repository tests: whether
