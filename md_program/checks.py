@@ -99,10 +99,41 @@ for s in (.2, .3, .4):
     for n, x in two.items():
         put(f"size {s} | {n} | equal weight minus Tree Equity Score", 100 * (v["equal weight"] - v["Tree Equity Score"]) @ x / x.sum(), *pc(f(v["equal weight"], x) - f(v["Tree Equity Score"], x)))
 
+# hot places and ranks, each within counties, urban areas or the whole State
+T["ua"] = d.groupby(u).ua.agg(lambda x: x.mode()[0])
+units = {"county": "county", "urban area": "ua", "State": "all"}
+for tl, tu_ in units.items():
+    hq = (rank(d, "heat", by=tu_).reindex(d.index) >= .75).to_numpy()
+    put(f"units | hot within {tl} | share of the group in Baltimore City", 100 * (P * li * hq)[city].sum() / (P * li * hq).sum())
+    for n, x in (("low-income in hottest quarter", P * li * hq), ("all in hottest quarter", P * hq)):
+        put(f"units | hot within {tl} | map 2021 | {n}", 100 * E @ x / x.sum(), *pc(f(E, x)))
+        for rl, ru in units.items():
+            v = tract_ways(ru)
+            for k in ("Tree Equity Score", "low canopy", "low income", "equal weight"):
+                put(f"units | hot within {tl} | {k}, ranks within {rl} | {n}", 100 * v[k] @ x / x.sum(), *pc(f(v[k], x)))
+            for b, m in (("map 2021", E), ("Tree Equity Score", v["Tree Equity Score"])):
+                put(f"units | hot within {tl} | equal weight, ranks within {rl}, minus {b} | {n}", 100 * (v["equal weight"] - m) @ x / x.sum(), *pc(f(v["equal weight"], x) - f(m, x)))
+v = tract_ways("ua")
+for b, m in (("map 2021", E), ("Tree Equity Score", v["Tree Equity Score"])):
+    x = P * li
+    put(f"units | equal weight, ranks within urban area, minus {b} | all low-income", 100 * (v["equal weight"] - m) @ x / x.sum(), *pc(f(v["equal weight"], x) - f(m, x)))
+for b, m in (("map 2021", E), ("Tree Equity Score", main["Tree Equity Score"])):
+    x = P * sick
+    put(f"all residents, worst health quarter | equal weight minus {b}", 100 * (main["equal weight"] - m) @ x / x.sum(), *pc(f(main["equal weight"], x) - f(m, x)))
+
 # variants of the law
 O = (d.e_other + d.e_both).to_numpy()
 hud = np.maximum(E, d.hud)
-for k, m in {"map without redlining": O, "map with public housing": hud, "map or least canopy quarter of tracts": np.maximum(E, (ranks(T, ("canopy",), "county")["canopy"] <= .25)[u]),
+# the map with a threshold on canopy in place of, or beside, the state average on unemployment
+least = (ranks(T, ("canopy",), "county")["canopy"] <= .25)[u]
+ti, tu = (t[c].reindex(d.tract10).to_numpy() for c in ("income", "unemp"))
+red = (d.e_only + d.e_both).to_numpy()
+state = np.nanmin(t.unemp[t.qualifying.eq("High Unemployment")])
+poorer = ti <= t.income[t.qualifying.fillna("").str.contains("Low Income")].max()
+put("lowest unemployment that qualifies", state)
+extra = {f"income, redlining, unemployment over {k} times the lowest that qualifies, or least canopy quarter": np.maximum(red, (poorer | (tu >= k * state) | (least > 0)).astype(float)) for k in (1.5, 2)}
+extra["income, redlining or least canopy quarter"] = np.maximum(red, (poorer | (least > 0)).astype(float))
+for k, m in {**extra, "map without redlining": O, "map with public housing": hud, "map or least canopy quarter of tracts": np.maximum(E, (ranks(T, ("canopy",), "county")["canopy"] <= .25)[u]),
              "map and canopy below the county middle": E * (ranks(T, ("canopy",), "county")["canopy"] <= .5)[u]}.items():
     put(f"variant | {k} | size", 100 * m @ P / P.sum())
     for n, x in two.items():

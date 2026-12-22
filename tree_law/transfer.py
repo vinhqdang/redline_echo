@@ -8,7 +8,7 @@ residents, all residents of the least shaded quarter. The same three with the ho
 
 Changed after the first run (commit db0e2ce). 1. The State makes only the D land eligible and not its tract, so D now counts by area; the first
 run counted whole tracts. 2. The law chooses tracts, the ranking chose block groups, which are finer. The main comparison now ranks tracts on
-canopy and on the tract median income that Maryland's income test uses; the comparison as first written is kept as "block groups".
+canopy and on the tract median income that Maryland's income test uses; the comparison of block groups is kept, with the first correction.
 Washington, D.C. is not in these data.
 """
 import numpy as np
@@ -65,6 +65,17 @@ for unit, ways in units.items():
             for k in ways:
                 if k != "equal weight":
                     out.append((unit, half, t, k, "equal weight minus this", 100 * (ways["equal weight"] - ways[k]) @ x / x.sum(), *np.nanpercentile(f(ways["equal weight"], x) - f(ways[k], x), [2.5, 97.5])))
+# hot places within urban areas, or over all of them, in place of within municipalities
+for lab, by in (("urban areas", d.ua), ("all areas", pd.Series(1, d.index))):
+    z = d.assign(muni=by.to_numpy())
+    hq = (cum_share(z, "heat") >= .75).to_numpy()
+    for n, x in ((f"low-income, hottest quarter within {lab}", P * li * hq), (f"all, hottest quarter within {lab}", P * hq)):
+        x, ways = np.asarray(x, float), units["tracts"]
+        for k, m in ways.items():
+            out.append(("tracts", "all", n, k, "reach", 100 * m @ x / x.sum(), *np.nanpercentile(f(m, x), [2.5, 97.5])))
+            if k != "equal weight":
+                e = ways["equal weight"]
+                out.append(("tracts", "all", n, k, "equal weight minus this", 100 * (e - m) @ x / x.sum(), *np.nanpercentile(f(e, x) - f(m, x), [2.5, 97.5])))
 o = pd.DataFrame(out, columns="unit areas target way what estimate lo hi".split())
 o.to_csv("tree_law/transfer.csv", index=False, float_format="%.3f")
 z = o[o.areas == "all"].assign(v=[f"{a:.1f} [{b:.1f}, {c:.1f}]" for a, b, c in zip(o[o.areas == "all"].estimate, o[o.areas == "all"].lo, o[o.areas == "all"].hi)])

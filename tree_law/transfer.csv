@@ -333,3 +333,39 @@ block groups,other half,"residents of color, hottest quarter",Maryland's tests,e
 block groups,other half,"residents of color, hottest quarter",Tree Equity Score,equal weight minus this,3.276,0.979,6.337
 block groups,other half,"residents of color, hottest quarter",low canopy,equal weight minus this,-1.061,-2.017,0.528
 block groups,other half,"residents of color, hottest quarter",low income,equal weight minus this,8.365,4.427,14.991
+tracts,all,"low-income, hottest quarter within urban areas",Maryland's tests,reach,83.202,80.606,85.674
+tracts,all,"low-income, hottest quarter within urban areas",Maryland's tests,equal weight minus this,7.279,4.158,11.782
+tracts,all,"low-income, hottest quarter within urban areas",Tree Equity Score,reach,85.646,82.821,89.856
+tracts,all,"low-income, hottest quarter within urban areas",Tree Equity Score,equal weight minus this,4.834,3.005,6.517
+tracts,all,"low-income, hottest quarter within urban areas",low canopy,reach,88.346,85.659,92.366
+tracts,all,"low-income, hottest quarter within urban areas",low canopy,equal weight minus this,2.135,0.831,3.142
+tracts,all,"low-income, hottest quarter within urban areas",low income,reach,86.808,84.853,89.581
+tracts,all,"low-income, hottest quarter within urban areas",low income,equal weight minus this,3.673,1.945,6.123
+tracts,all,"low-income, hottest quarter within urban areas",equal weight,reach,90.481,88.054,93.793
+tracts,all,"all, hottest quarter within urban areas",Maryland's tests,reach,74.732,70.888,78.126
+tracts,all,"all, hottest quarter within urban areas",Maryland's tests,equal weight minus this,10.329,5.811,16.993
+tracts,all,"all, hottest quarter within urban areas",Tree Equity Score,reach,82.730,79.737,86.826
+tracts,all,"all, hottest quarter within urban areas",Tree Equity Score,equal weight minus this,2.331,0.600,4.728
+tracts,all,"all, hottest quarter within urban areas",low canopy,reach,86.732,83.736,91.350
+tracts,all,"all, hottest quarter within urban areas",low canopy,equal weight minus this,-1.670,-2.970,-0.685
+tracts,all,"all, hottest quarter within urban areas",low income,reach,77.056,74.520,80.180
+tracts,all,"all, hottest quarter within urban areas",low income,equal weight minus this,8.006,5.092,11.885
+tracts,all,"all, hottest quarter within urban areas",equal weight,reach,85.062,82.270,89.159
+tracts,all,"low-income, hottest quarter within all areas",Maryland's tests,reach,84.479,82.451,88.321
+tracts,all,"low-income, hottest quarter within all areas",Maryland's tests,equal weight minus this,2.600,0.590,7.626
+tracts,all,"low-income, hottest quarter within all areas",Tree Equity Score,reach,79.918,76.110,87.974
+tracts,all,"low-income, hottest quarter within all areas",Tree Equity Score,equal weight minus this,7.161,3.334,8.691
+tracts,all,"low-income, hottest quarter within all areas",low canopy,reach,82.135,78.028,90.907
+tracts,all,"low-income, hottest quarter within all areas",low canopy,equal weight minus this,4.944,0.781,6.619
+tracts,all,"low-income, hottest quarter within all areas",low income,reach,84.550,82.673,89.120
+tracts,all,"low-income, hottest quarter within all areas",low income,equal weight minus this,2.528,1.208,5.786
+tracts,all,"low-income, hottest quarter within all areas",equal weight,reach,87.079,84.509,92.445
+tracts,all,"all, hottest quarter within all areas",Maryland's tests,reach,76.068,73.218,80.536
+tracts,all,"all, hottest quarter within all areas",Maryland's tests,equal weight minus this,2.963,-0.058,11.521
+tracts,all,"all, hottest quarter within all areas",Tree Equity Score,reach,76.118,73.446,83.278
+tracts,all,"all, hottest quarter within all areas",Tree Equity Score,equal weight minus this,2.914,1.477,6.082
+tracts,all,"all, hottest quarter within all areas",low canopy,reach,79.780,75.887,88.892
+tracts,all,"all, hottest quarter within all areas",low canopy,equal weight minus this,-0.749,-3.171,0.143
+tracts,all,"all, hottest quarter within all areas",low income,reach,72.855,70.481,79.106
+tracts,all,"all, hottest quarter within all areas",low income,equal weight minus this,6.176,4.582,10.484
+tracts,all,"all, hottest quarter within all areas",equal weight,reach,79.031,75.778,86.793

@@ -33,4 +33,11 @@ low-income residents.
 
 In 51 other urban areas (`tree_law/transfer.py`, written before its first run, corrected afterwards as said in its header): with tracts, ahead of
 Maryland's tests on four of five measures and level on one; ahead of Tree Equity Score on three and level on two. The criterion set beforehand
-(three of three against both) was not met: with block groups, as first written, 3 of 3 and 2 of 3; with tracts, 2 of 3 and 1 of 3.
+(three of three against both) was not met: in the first run, with block groups, 3 of 3 and 2 of 3; with tracts, 2 of 3 and 1 of 3.
+
+**What counts as hot.** The numbers above define the hottest quarter within counties, as planned. Within urban areas or over the State the map reaches
+77-78% of low-income residents of hot places and the lead of the ranking is 7.6 to 14.7 points, above zero in all nine combinations of units
+(`checks.csv`, "units"). The lead over Tree Equity Score is above zero in seven of nine.
+
+**A version with thresholds** (tried last, not tested elsewhere): the law's tests with unemployment at 1.5 times the lowest qualifying rate, or the
+least canopy quarter of tracts, covers 46% of residents and reaches 11.8 points more low-income residents of hot places than the map.
