@@ -1,0 +1,136 @@
+areas,target,way,what,estimate,lo,hi
+all,"low-income, least shaded quarter",Maryland's tests,reach,82.707,78.175,85.887
+all,"low-income, least shaded quarter",Tree Equity Score,reach,95.747,93.583,97.958
+all,"low-income, least shaded quarter",low canopy,reach,97.420,95.639,98.839
+all,"low-income, least shaded quarter",low income,reach,91.287,90.124,92.226
+all,"low-income, least shaded quarter",mean rank,reach,97.928,97.191,98.662
+all,"low-income, least shaded quarter",mean rank minus Maryland's tests,difference,15.221,11.813,20.133
+all,"low-income, least shaded quarter",mean rank minus Tree Equity Score,difference,2.182,0.350,4.216
+all,"low-income, least shaded quarter",mean rank minus low canopy,difference,0.508,-0.323,1.660
+all,"low-income, least shaded quarter",mean rank minus low income,difference,6.642,5.615,7.856
+all,all low-income,Maryland's tests,reach,80.185,76.845,82.632
+all,all low-income,Tree Equity Score,reach,75.293,73.632,77.110
+all,all low-income,low canopy,reach,73.756,72.145,75.479
+all,all low-income,low income,reach,88.975,88.159,89.768
+all,all low-income,mean rank,reach,84.947,84.002,85.880
+all,all low-income,mean rank minus Maryland's tests,difference,4.762,1.958,8.576
+all,all low-income,mean rank minus Tree Equity Score,difference,9.654,7.367,11.719
+all,all low-income,mean rank minus low canopy,difference,11.191,8.801,13.250
+all,all low-income,mean rank minus low income,difference,-4.028,-4.335,-3.742
+all,"all, least shaded quarter",Maryland's tests,reach,72.293,66.006,76.624
+all,"all, least shaded quarter",Tree Equity Score,reach,93.722,91.251,96.421
+all,"all, least shaded quarter",low canopy,reach,96.616,94.709,98.158
+all,"all, least shaded quarter",low income,reach,73.449,70.472,76.462
+all,"all, least shaded quarter",mean rank,reach,93.319,91.391,95.222
+all,"all, least shaded quarter",mean rank minus Maryland's tests,difference,21.026,16.022,28.028
+all,"all, least shaded quarter",mean rank minus Tree Equity Score,difference,-0.403,-2.452,1.385
+all,"all, least shaded quarter",mean rank minus low canopy,difference,-3.296,-4.192,-2.368
+all,"all, least shaded quarter",mean rank minus low income,difference,19.871,16.970,22.947
+all,"low-income, hottest quarter",Maryland's tests,reach,85.271,82.961,87.665
+all,"low-income, hottest quarter",Tree Equity Score,reach,89.153,87.295,92.038
+all,"low-income, hottest quarter",low canopy,reach,94.090,92.434,96.462
+all,"low-income, hottest quarter",low income,reach,93.319,92.455,94.349
+all,"low-income, hottest quarter",mean rank,reach,96.232,95.046,97.804
+all,"low-income, hottest quarter",mean rank minus Maryland's tests,difference,10.961,8.561,13.989
+all,"low-income, hottest quarter",mean rank minus Tree Equity Score,difference,7.079,5.304,8.614
+all,"low-income, hottest quarter",mean rank minus low canopy,difference,2.142,1.112,2.992
+all,"low-income, hottest quarter",mean rank minus low income,difference,2.913,1.791,4.347
+all,"all, hottest quarter",Maryland's tests,reach,77.615,74.300,80.892
+all,"all, hottest quarter",Tree Equity Score,reach,87.069,84.650,90.085
+all,"all, hottest quarter",low canopy,reach,92.783,90.714,95.788
+all,"all, hottest quarter",low income,reach,79.844,77.888,81.911
+all,"all, hottest quarter",mean rank,reach,90.115,88.133,93.256
+all,"all, hottest quarter",mean rank minus Maryland's tests,difference,12.499,8.735,17.786
+all,"all, hottest quarter",mean rank minus Tree Equity Score,difference,3.046,1.404,5.415
+all,"all, hottest quarter",mean rank minus low canopy,difference,-2.668,-3.346,-1.845
+all,"all, hottest quarter",mean rank minus low income,difference,10.271,7.639,13.571
+design half,"low-income, least shaded quarter",Maryland's tests,reach,82.009,76.073,85.901
+design half,"low-income, least shaded quarter",Tree Equity Score,reach,95.308,92.046,99.166
+design half,"low-income, least shaded quarter",low canopy,reach,98.145,97.062,99.572
+design half,"low-income, least shaded quarter",low income,reach,91.699,90.732,93.108
+design half,"low-income, least shaded quarter",mean rank,reach,98.306,97.523,99.252
+design half,"low-income, least shaded quarter",mean rank minus Maryland's tests,difference,16.297,12.037,22.519
+design half,"low-income, least shaded quarter",mean rank minus Tree Equity Score,difference,2.998,-0.260,5.791
+design half,"low-income, least shaded quarter",mean rank minus low canopy,difference,0.161,-0.745,0.716
+design half,"low-income, least shaded quarter",mean rank minus low income,difference,6.608,5.608,7.226
+design half,all low-income,Maryland's tests,reach,79.291,73.348,82.606
+design half,all low-income,Tree Equity Score,reach,74.810,72.693,78.347
+design half,all low-income,low canopy,reach,73.209,71.384,76.471
+design half,all low-income,low income,reach,89.635,89.124,90.379
+design half,all low-income,mean rank,reach,85.762,84.989,86.737
+design half,all low-income,mean rank minus Maryland's tests,difference,6.471,2.855,12.468
+design half,all low-income,mean rank minus Tree Equity Score,difference,10.952,6.994,12.955
+design half,all low-income,mean rank minus low canopy,difference,12.553,8.819,14.386
+design half,all low-income,mean rank minus low income,difference,-3.874,-4.484,-3.499
+design half,"all, least shaded quarter",Maryland's tests,reach,71.103,62.391,76.726
+design half,"all, least shaded quarter",Tree Equity Score,reach,93.696,89.907,98.508
+design half,"all, least shaded quarter",low canopy,reach,97.755,96.532,99.193
+design half,"all, least shaded quarter",low income,reach,72.737,70.359,76.454
+design half,"all, least shaded quarter",mean rank,reach,93.644,91.535,96.276
+design half,"all, least shaded quarter",mean rank minus Maryland's tests,difference,22.541,15.941,31.746
+design half,"all, least shaded quarter",mean rank minus Tree Equity Score,difference,-0.052,-3.544,2.399
+design half,"all, least shaded quarter",mean rank minus low canopy,difference,-4.111,-5.467,-2.482
+design half,"all, least shaded quarter",mean rank minus low income,difference,20.907,18.151,22.624
+design half,"low-income, hottest quarter",Maryland's tests,reach,85.241,81.756,88.068
+design half,"low-income, hottest quarter",Tree Equity Score,reach,89.256,86.726,94.128
+design half,"low-income, hottest quarter",low canopy,reach,94.191,92.356,97.275
+design half,"low-income, hottest quarter",low income,reach,93.991,92.811,95.487
+design half,"low-income, hottest quarter",mean rank,reach,96.541,95.448,98.252
+design half,"low-income, hottest quarter",mean rank minus Maryland's tests,difference,11.299,8.563,15.674
+design half,"low-income, hottest quarter",mean rank minus Tree Equity Score,difference,7.284,3.967,9.501
+design half,"low-income, hottest quarter",mean rank minus low canopy,difference,2.350,0.841,3.164
+design half,"low-income, hottest quarter",mean rank minus low income,difference,2.550,1.903,3.320
+design half,"all, hottest quarter",Maryland's tests,reach,77.635,72.215,81.608
+design half,"all, hottest quarter",Tree Equity Score,reach,87.251,83.546,91.738
+design half,"all, hottest quarter",low canopy,reach,92.662,90.439,96.343
+design half,"all, hottest quarter",low income,reach,80.449,78.678,83.571
+design half,"all, hottest quarter",mean rank,reach,90.078,87.776,94.367
+design half,"all, hottest quarter",mean rank minus Maryland's tests,difference,12.443,7.887,20.376
+design half,"all, hottest quarter",mean rank minus Tree Equity Score,difference,2.827,0.716,6.482
+design half,"all, hottest quarter",mean rank minus low canopy,difference,-2.584,-3.316,-1.188
+design half,"all, hottest quarter",mean rank minus low income,difference,9.629,8.134,11.594
+other half,"low-income, least shaded quarter",Maryland's tests,reach,83.413,75.679,87.877
+other half,"low-income, least shaded quarter",Tree Equity Score,reach,96.191,94.655,97.492
+other half,"low-income, least shaded quarter",low canopy,reach,96.687,93.071,98.895
+other half,"low-income, least shaded quarter",low income,reach,90.870,88.091,92.241
+other half,"low-income, least shaded quarter",mean rank,reach,97.546,96.163,98.717
+other half,"low-income, least shaded quarter",mean rank minus Maryland's tests,difference,14.134,9.316,22.290
+other half,"low-income, least shaded quarter",mean rank minus Tree Equity Score,difference,1.356,0.312,2.841
+other half,"low-income, least shaded quarter",mean rank minus low canopy,difference,0.860,-0.344,3.280
+other half,"low-income, least shaded quarter",mean rank minus low income,difference,6.676,5.064,9.554
+other half,all low-income,Maryland's tests,reach,81.098,76.564,84.870
+other half,all low-income,Tree Equity Score,reach,75.786,73.870,77.168
+other half,all low-income,low canopy,reach,74.314,72.312,75.729
+other half,all low-income,low income,reach,88.302,87.238,89.673
+other half,all low-income,mean rank,reach,84.116,83.080,85.481
+other half,all low-income,mean rank minus Maryland's tests,difference,3.019,-1.054,8.433
+other half,all low-income,mean rank minus Tree Equity Score,difference,8.330,6.673,11.078
+other half,all low-income,mean rank minus low canopy,difference,9.802,7.597,12.594
+other half,all low-income,mean rank minus low income,difference,-4.186,-4.466,-3.808
+other half,"all, least shaded quarter",Maryland's tests,reach,73.547,63.655,79.509
+other half,"all, least shaded quarter",Tree Equity Score,reach,93.749,91.309,95.664
+other half,"all, least shaded quarter",low canopy,reach,95.416,91.710,98.166
+other half,"all, least shaded quarter",low income,reach,74.198,68.200,78.132
+other half,"all, least shaded quarter",mean rank,reach,92.978,89.372,95.831
+other half,"all, least shaded quarter",mean rank minus Maryland's tests,difference,19.430,12.495,29.932
+other half,"all, least shaded quarter",mean rank minus Tree Equity Score,difference,-0.772,-2.651,1.116
+other half,"all, least shaded quarter",mean rank minus low canopy,difference,-2.438,-3.168,-1.698
+other half,"all, least shaded quarter",mean rank minus low income,difference,18.779,14.859,25.515
+other half,"low-income, hottest quarter",Maryland's tests,reach,85.302,81.674,89.526
+other half,"low-income, hottest quarter",Tree Equity Score,reach,89.045,86.566,92.945
+other half,"low-income, hottest quarter",low canopy,reach,93.984,91.507,97.746
+other half,"low-income, hottest quarter",low income,reach,92.614,91.109,93.867
+other half,"low-income, hottest quarter",mean rank,reach,95.909,94.122,98.381
+other half,"low-income, hottest quarter",mean rank minus Maryland's tests,difference,10.606,6.920,15.746
+other half,"low-income, hottest quarter",mean rank minus Tree Equity Score,difference,6.864,4.590,8.985
+other half,"low-income, hottest quarter",mean rank minus low canopy,difference,1.925,0.434,3.489
+other half,"low-income, hottest quarter",mean rank minus low income,difference,3.295,1.285,6.189
+other half,"all, hottest quarter",Maryland's tests,reach,77.594,72.723,83.168
+other half,"all, hottest quarter",Tree Equity Score,reach,86.877,83.692,91.916
+other half,"all, hottest quarter",low canopy,reach,92.910,89.603,97.958
+other half,"all, hottest quarter",low income,reach,79.206,75.292,82.164
+other half,"all, hottest quarter",mean rank,reach,90.153,87.206,94.940
+other half,"all, hottest quarter",mean rank minus Maryland's tests,difference,12.559,6.924,20.911
+other half,"all, hottest quarter",mean rank minus Tree Equity Score,difference,3.276,1.048,6.631
+other half,"all, hottest quarter",mean rank minus low canopy,difference,-2.757,-4.004,-1.638
+other half,"all, hottest quarter",mean rank minus low income,difference,10.947,6.333,17.587

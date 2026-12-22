@@ -111,7 +111,7 @@ for x in ("acres", "heat"):
     put(f"both maps: trees, log rate on {x}", r.params[x], r.params[x] - 1.96 * r.bse[x], r.params[x] + 1.96 * r.bse[x], int(both.sum()))
 
 inc = t.income.reindex(d.tract10).to_numpy()
-for l, m in (("only redlined", only), ("redlined and another test", red & ~only), ("other eligible in Baltimore City", el & city & ~only), ("eligible elsewhere", el & ~city), ("all", np.ones(len(d), bool))):
+for l, m in (("only redlined", only), ("redlined and another test", red & ~only), ("not redlined, eligible in Baltimore City", el & city & ~red), ("all other eligible in Baltimore City", el & city & ~only), ("not redlined, eligible elsewhere", el & ~city & ~red), ("all", np.ones(len(d), bool))):
     k = m & ~np.isnan(inc)
     put(f"{l}: residents", P[m].sum(), n=d.tract10[m].nunique())
     put(f"{l}: mean of tract median incomes", np.average(inc[k], weights=P[k]))

@@ -1,7 +1,7 @@
 \documentclass[review,authoryear,12pt]{elsarticle}
 \usepackage{lmodern}
 \usepackage[T1]{fontenc}
-\usepackage{booktabs,amsmath,graphicx,url,tabularx}
+\usepackage{booktabs,amsmath,graphicx,url,array}
 \usepackage[hidelinks]{hyperref}
 \graphicspath{{figs/}}
 \newcommand{\ci}[2]{[#1, #2]}
@@ -9,213 +9,310 @@
 \journal{Landscape and Urban Planning}
 \begin{document}
 \begin{frontmatter}
-\title{Eligible for trees: redlining, heat and planting space under Maryland's tree equity law}
+\title{Who is eligible for trees? Redlining, income and heat in Maryland's tree equity law}
 \begin{abstract}
-Since 2021 Maryland has paid for tree planting in urban areas that were redlined in the 1930s, have high unemployment or low income, or contain a housing project. The law does not ask about trees or heat. We evaluate it with the State's own eligibility map and 8,040 public planting records (21,008 trees, to June 2024). The map covers half of the State's urban residents but only 71\% of low-income residents of the hottest quarter of each county. Choosing the same number of residents by low canopy alone would cover 95\% (difference 23.9 points, 95\% interval 18.9 to 29.3), more than Tree Equity Score 2026 (88\%) or low income (89\%). Nearly all trees went to eligible land. Within it, the hottest quarter received 0.65 times the trees its population would suggest (0.42 to 0.95), but 1.6 times what the State's list of planting space would suggest: hot places have little room. Areas eligible only through redlining are hot and nearly treeless; 67,000 people live there, and 27 trees were planted. In 26 other urban areas, choosing by canopy also reached more low-income residents of poorly shaded neighborhoods than Maryland's criteria (96\% against 81 to 83\%). A canopy test would improve who is eligible. It would not create space, so programs also need money for trees in paved places.
+Research on redlining and urban trees has entered law. Since 2021 Maryland has directed public tree planting to urban areas that were redlined in the 1930s, have high unemployment or low income, or contain a housing project. The law does not ask about trees or heat. We compare the State's 2021--2024 eligibility map with other ways to choose the same number of residents (half of the urban population), and with 8,022 planting records. The map covered 71\% of low-income residents of the hottest quarter of each county and 66\% of all low-income residents. A ranking that gives equal weight to low income and low canopy covers 98\% and 73\%, more than Tree Equity Score 2026 (88\% and 61\%). Applied unchanged to 51 urban areas elsewhere, it reached more people in need than Maryland's tests on all five measures and more than Tree Equity Score on four. Redlining alone qualified 23 tracts, nearly all in gentrified central Baltimore, with a median income near \$103,000; the program planted 27 trees there. Almost half of eligible residents qualified through unemployment alone, and few of them were poor. Planting followed the map, but we found no evidence that it favored places with little canopy. Laws that aim at unequal heat should ask directly about income and trees.
 \end{abstract}
 \begin{keyword}
-urban tree canopy \sep redlining \sep environmental justice \sep urban heat \sep program evaluation \sep eligibility rules
+urban tree canopy \sep redlining \sep environmental justice \sep urban heat \sep eligibility rules \sep program evaluation
 \end{keyword}
 \end{frontmatter}
 
 \section{Introduction}
 
-In 2021 Maryland committed to planting five million trees by 2031, with at least 500,000 intended for ``underserved areas'' \citep{mdlaw}. The law defines these as urban areas that meet any one of four tests: a neighborhood that was, at any point in time, redlined or graded ``hazardous'' by the Home Owners' Loan Corporation (HOLC); a census tract with unemployment above the state average; a tract with median household income at or below 75\% of the state median; or a housing project. The tests describe people and history. None asks whether a place has trees, or how hot it is.
+In 2021 Maryland committed to planting five million trees by 2031, with at least 500,000 intended for ``underserved areas'' \citep{mdlaw}. The law defines these as urban areas that meet any one of four tests: a neighborhood that was, at any point in time, redlined or graded ``hazardous'' by the Home Owners' Loan Corporation (HOLC); a census tract with unemployment above the state average; a tract with median household income at or below 75\% of the state median; or a housing project. None of the tests asks whether a place has trees, or how hot it is.
 
-The first test turns a research finding into law. Many studies show that neighborhoods graded D in the 1930s have less canopy and more heat today than those graded A \citep{hoffman2020,locke2021,nardone2021,namin2020,nowak2022}. But a study asks whether groups of areas differ on average. A law has to sort places one by one, across whole cities, and then trees have to be planted there. Each step can fail. Eligible places may not be the ones that lack trees, and eligible places that lack trees may not get them.
+The first test turns a research finding into law. Many studies show that neighborhoods graded D in the 1930s have less canopy and more heat today than those graded A \citep{hoffman2020,locke2021,nardone2021,namin2020,nowak2022}. A study asks whether groups of areas differ on average. A law has to sort places one by one, across whole cities, in the present. A difference in averages can be real and still make a poor rule for sorting.
 
-We follow both steps. Maryland publishes the eligibility map that applicants must use \citep{dnrmap}, and planting records with location, date, number of trees and funding program \citep{fmt}. We join them to canopy, surface temperature and income for every urban block group in the State. We ask:
+We ask how well Maryland's rule sorts. The State publishes the map that applicants must use \citep{dnrmap} and planting records with location, date and funding program \citep{fmt}. We join both to canopy, surface temperature and income for every urban block group in the State, and ask four questions.
 
 \begin{enumerate}
-\item Whom does the official map make eligible, and how does it compare with other ways to choose the same number of residents?
-\item Where on eligible land were the program's trees planted, and does the room to plant explain it?
-\item What has the redlining test done in practice?
-\item Would the same criteria, and a canopy test, perform similarly in other cities?
+\item Whom did the map make eligible, compared with other ways to choose the same number of residents?
+\item Whom did the redlining test add?
+\item Where on eligible land were trees planted?
+\item Do the answers to the first question hold in other cities?
 \end{enumerate}
 
-Our searches found no evaluation of this program's eligibility rules or of where its trees went, and no test of a redlining criterion in a tree planting law. The searches were not exhaustive. The question reaches beyond Maryland. A bill introduced in the United States Senate in 2026 would give priority to high-poverty tracts, naming those with areas HOLC graded C or D, or to communities with lower canopy and higher summer temperatures than their surroundings \citep{s4403}. Its two routes correspond to the choice we study.
+We searched for, and did not find, an evaluation of this program or of a redlining criterion in a tree planting law, though our searches were not systematic. The nearest work ranks places for planting by heat and equity \citep{chen2025} or studies who takes part in tree programs \citep{locke2016,watkins2017}. We add an audit of a legal definition that is in force, tied to what was planted under it. The question reaches beyond Maryland. A bill introduced in the United States Senate in 2026 would give priority to high-poverty tracts, including those with areas HOLC graded C or D, or to communities with lower canopy and higher summer temperatures than their surroundings \citep{s4403}.
 
 \section{Background}
 
 \subsection{Redlining grades as evidence and as criteria}
 
-HOLC graded neighborhoods in over 200 cities from A to D. D areas have about 23\% canopy on average today and A areas about 43\% \citep{locke2021}. Work now covers street tree diversity, greenspace configuration, heat and climate risk \citep{burghardt2023,gallo2026,malatesta2025,stuhlmacher2026,salazar2024}. How far the maps caused these patterns is debated. Lenders avoided many areas before HOLC drew its maps \citep{hillier2003}, and the maps largely followed existing conditions \citep{fishback2024}, yet they appear to have lowered later home ownership and house values \citep{aaronson2021}, and their influence may be underestimated \citep{markley2024}. Most studies of health and environment look at one point in time \citep{swope2022}. Appraisers' descriptions also show that environmental inequality was present when the maps were made \citep{walker2024green}.
+HOLC graded neighborhoods in over 200 cities from A to D \citep{mapping}. D areas have about 23\% canopy on average today and A areas about 43\% \citep{locke2021}. Later work covers street tree diversity, greenspace configuration and climate risk \citep{burghardt2023,gallo2026,malatesta2025,salazar2024}. How far the maps caused these patterns is debated. In Philadelphia, lenders avoided many areas before HOLC drew its maps \citep{hillier2003}. The maps may have had little influence on where federal agencies lent \citep{fishback2024}, yet they appear to have lowered later home ownership and house values \citep{aaronson2021}, and some effects may be underestimated \citep{markley2024}. Most studies of health and environment look at one point in time \citep{swope2022}, and appraisers' own descriptions show that environmental inequality was present when the maps were made \citep{walker2024green}.
 
-Whatever their cause, the grades are a separate question as a policy criterion. \citet{mallach2024} found that in seven cities most poor Black residents live outside the redlined areas, and concluded that policies treating those areas as a proxy for present need are bad policy. \citet{perry2019} noted how much formerly redlined neighborhoods have changed. In Portland, Oregon, HOLC zones predicted present environmental and health inequity poorly outside the urban core, although recently gentrified areas matched C and D zones closely \citep{ajibade2026}. Formerly redlined areas have received more federal place-based funding than other areas \citep{robertson2023}. These studies concern poverty, health and housing. We take the argument to trees, and to a law whose results can be observed.
+Whatever caused the patterns, whether the grades make a good eligibility criterion is a separate question. \citet{mallach2024} found that in seven cities most poor Black residents live outside the redlined areas, and concluded that using those areas as a proxy for present need makes bad policy. He also noted that some redlined neighborhoods in Baltimore, including Canton, Federal Hill and Otterbein, have gentrified. \citet{perry2019} made a similar point about change in redlined neighborhoods nationally. In Portland, Oregon, HOLC zones predicted present environmental and health inequity poorly outside the urban core, while recently gentrified areas matched C and D zones closely \citep{ajibade2026}. Formerly redlined areas have received more federal place-based funding than others \citep{robertson2023}. These studies did not examine a program that uses the grades by law.
 
 \subsection{Where trees are planted}
 
-Lower-income blocks in urban areas of the United States have less tree cover and are hotter than higher-income ones \citep{mcdonald2021}. Canopy cools the air most when it covers a large part of a block \citep{ziter2019}, and shade improves thermal comfort \citep{middel2016,turner2023}. Whether planting reduces the gap depends on where it happens. In several cities, nonprofit planting was more likely in block groups with low canopy and low income, but less likely where more residents were African American or Hispanic \citep{watkins2017}. Space matters too. Differences in canopy between HOLC grades are linked to impervious cover, which leaves less room for trees \citep{nowak2022}. Cities also carry the legacy of earlier planting and land use \citep{grove2018,roman2018}.
+Lower-income blocks in urban areas of the United States have less tree cover and are hotter than higher-income ones \citep{mcdonald2021}. Canopy cools the air most when it covers a large part of a block \citep{ziter2019}, and shade improves thermal comfort \citep{middel2016,turner2023}. Whether planting narrows the gap depends on where it happens. In several cities, nonprofit planting was more likely in block groups with low canopy and low income, but less likely where more residents were African American or Hispanic \citep{watkins2017}. In Washington and Baltimore, free or subsidized trees for private land went mostly to affluent neighborhoods that already had canopy \citep{locke2016}. Redlined neighborhoods in Baltimore have seen recent street tree planting \citep{burghardt2023}.
 
-\subsection{Tools}
+Space is a limit as well. Differences in canopy between HOLC grades are linked to impervious cover, which leaves less room for trees \citep{nowak2022}. In Boston, planting aimed at environmental justice communities would still not produce an equal canopy \citep{danford2014}. Cities also carry the legacy of earlier planting and land use \citep{grove2018,roman2018}.
 
-Tree Equity Score combines a block group's distance from a canopy goal with an index of heat, health, income, employment, race, age and language \citep{tes2026}. It and the federal social vulnerability index \citep{flanagan2011} are common choices for ranking places. A comparison of such tools in Austin, Texas, found agreement on the broad area of need but differences in the block groups ranked highest \citep{fulton2025}. We compare tools by a different standard: how many of the people in need they reach at the same size.
+\subsection{Tools for ranking places}
+
+Tree Equity Score combines a block group's distance from a canopy goal with an index of heat, health, income, employment, race, age and language \citep{tes2026}. A comparison of such tools in Austin, Texas, found agreement on the broad area of need but differences in the block groups ranked highest \citep{fulton2025}. We compare tools by how many of the people in need they reach at the same size.
 
 \section{The program and the data}
 
 \subsection{How the program works}
 
-The Chesapeake Bay Trust runs the Urban Trees grants under the law. Projects must lie on land shown as eligible on the State's map or at a housing project. Applications are scored out of 100. Each of the four tests that a site meets adds 5 points \citep{rfp}, so the tests decide both who may apply and, in part, who wins. The scoring sheet has no points for low canopy or heat.
+The Chesapeake Bay Trust runs the Urban Trees grants that the law created. Projects must lie on land the State's map shows as eligible, or at a housing project. In the request for proposals for fiscal year 2027, the only one we examined, applications are scored out of 100. Each legal test that a site meets adds 5 points, as does an applicant located in the area, which the law asks to be given priority \citep{rfp}. No points are given for low canopy or heat.
 
-The Department of Natural Resources draws the map by census tract. It marks a tract as redlined if D land overlaps it, even slightly. The State's first map was in force from July 2021 to May 2024 and used census estimates for 2015--2019. It shows 717 tracts. We checked it against the same census release: income matched for every tract with an estimate, and applying the two numeric tests and the State's redlining flag reproduces the map for 99.9\% of tracts.
+The Department of Natural Resources draws the map by census tract and marks a tract as redlined if D land overlaps it. The map we evaluate was in force from July 2021 to May 2024, used census estimates for 2015--2019 \citep{acs}, and contains 717 tracts. Applying the two numeric tests and the State's redlining flag to the same census release reproduces it for 99.9\% of tracts. Two newer maps, of May 2024 and April 2026, use later estimates. The maps do not show housing projects, so our results concern the three mapped tests.
 
 \subsection{Planting records}
 
-The tracking tool lists plantings by program. We used records marked public and never requested fields about persons. All records were counted by block group or tract. The Urban Trees program has 8,043 records dated to June 2024, of which 8,040 fall in urban block groups, with 21,008 trees. Over the same period the State reported 57,799 trees in urban underserved areas from all programs \citep{mde2024}. For comparison we used the State's voucher program for homeowners, Marylanders Plant Trees, which has no such criteria (4,283 urban records, 6,084 trees).
+The State's tracking tool lists plantings by program. We used records marked public, never requested fields about persons, and counted records by area. We removed 18 records of the program that had been entered twice, with 693 trees. This leaves 8,022 records in urban block groups, with 20,315 trees, dated to June 2024. They are not complete: the State reported 57,799 trees in urban underserved areas from all programs over the same period \citep{mde2024}. Most records are single trees, but 131 records drawn as polygons hold 39\% of trees, and some are plantings of a hundred trees or more. For comparison we used Marylanders Plant Trees, a voucher program for homeowners without such criteria (4,283 urban records, 6,084 trees).
 
-\subsection{Need and room to plant}
+\subsection{Need}
 
-Canopy, surface temperature, the share of residents below 200\% of the poverty line, and Tree Equity Score come from the 2026 release of Tree Equity Score \citep{tes2026}. The study area is the 3,607 Maryland block groups in census urban areas, with 5.28 million residents. Saplings planted in 2022--2024 are too small to alter these measures. Surface temperature is measured by satellite, and is not computed from canopy, although canopy lowers it: across block groups the two ranks have a correlation of $-0.80$.
+Canopy, surface temperature, the share of residents below 200\% of the poverty line (``low-income'') and Tree Equity Score come from the 2026 release of Tree Equity Score \citep{tes2026}. The study area is the 3,607 Maryland block groups in census urban areas, with 5.28 million residents. Trees planted in 2022--2024 are too small to alter these measures. Surface temperature is given as the difference from the average of the block group's own urban area, so it shows which places are hot for their surroundings. The source does not state the unit, and we use only differences and ranks. It is a satellite measure and is not computed from canopy, but the two are closely related: their ranks within counties have a correlation of $-0.80$.
 
-People in need are defined as low-income residents of the hottest quarter of residents. We do this within each county (Baltimore City counts as one) and over the whole State. The first asks who is worst off locally, and the second matches the law's statewide thresholds. For room to plant we used the State's 2024 list of planting opportunities, 199,196 pieces of open ground on properties with at least an acre to plant in eligible areas \citep{dnrmap}. It leaves out small yards and sidewalk pits.
+A tree equity program can have more than one goal, so we count three groups: low-income residents of the hottest quarter of residents in each county (Baltimore City counts as one), all low-income residents, and all residents of the hottest quarter.
 
 \section{Methods}
 
-\subsection{Maryland}
+\subsection{Comparing ways to choose places}
 
-For any way of choosing eligible places, \emph{reach} is the share of people in need who live there, and \emph{size} is the share of all residents. We compare the official map with three other choices of the same size: block groups with the least canopy, the lowest Tree Equity Score, and the highest share of low-income residents.
+For any way of choosing eligible places, \emph{reach} is the share of a group that lives there, and \emph{size} is the share of all residents. A map can always reach more people by covering more land, so we compare at equal size. We rank block groups within counties by low canopy, by Tree Equity Score, by the share of low-income residents, and by the mean of the ranks for low income and low canopy, and take them in order until they hold as many residents as the official map. We call the last one the equal-weight ranking. Because the law uses statewide thresholds, we also rank over the whole State.
 
-Within eligible land, we compare the share of program trees in a group of places with the share of eligible residents there. A ratio of 1 is what planting in proportion to residents would give. We repeat this with listed acres in place of residents. A few projects are very large (ten block groups hold 32\% of trees), so we also count planting sites.
+\subsection{Where trees went}
 
-To see what eligibility itself brings, we used a regression discontinuity design on tracts at the two numeric tests, with robust bias-corrected intervals \citep{rdrobust}. Tracts near the income line had no high unemployment and no redlining, and tracts near the unemployment line had higher incomes and no redlining. The two samples were stacked.
-
-Intervals are 95\% and come from 2,000 bootstrap draws of tracts, except for the discontinuity.
+Within eligible land, we compare the share of trees in a group of places with the share of eligible residents there. A ratio of 1 is what planting in proportion to residents would give. We repeat this with planting sites, because a few large projects carry much weight. To see what eligibility itself brings, we used a regression discontinuity design at the two numeric thresholds, with robust bias-corrected intervals \citep{rdrobust}. Tracts near one threshold were kept only if they did not qualify in another way, and the two samples were stacked.
 
 \subsection{Other cities}\label{sec:othermethods}
 
-To see whether the pattern is particular to Maryland, we applied the four tests to 115 municipalities in 52 urban areas with HOLC maps (40,966 block groups, 55.7 million residents). The outcome here is tree shade at 3 p.m.\ on a summer day, modeled at one-meter resolution from lidar by a team at the University of California, Los Angeles \citep[a preprint]{turner2026}, as distributed with Tree Equity Score for the largest urban areas. People in need are low-income residents of the least tree-shaded quarter of each municipality.
+We applied the same comparison to 114 municipalities in 51 urban areas outside the Baltimore area that have HOLC maps \citep{mapping} (55.2 million residents). Ranks are within municipalities. Income and unemployment come from estimates for 2018--2022 \citep{acs}, and the housing test uses federal public housing \citep{hud}, which is narrower than the statute. A tract is redlined if D land covers more than 1\% of one of its block groups. Here we can also use shade: tree shade at 3 p.m.\ on a summer day, modeled from lidar \citep[a preprint]{turner2026} and distributed with Tree Equity Score for the largest urban areas. The five groups are low-income residents and all residents of the least shaded quarter, the same for the hottest quarter, and all low-income residents.
 
-The urban areas were put in pairs by population and one of each pair was drawn for choosing rules. The other 26 (77 municipalities, 26.8 million residents) were kept aside for testing. We built every rule with one to three of 18 clauses on redlining, income, unemployment, public housing, canopy, and federal lists of disadvantaged or vulnerable tracts, 6,852 in all. We chose the rule with the largest reach among those no larger than Maryland's. This borrows from work on learning policies from data \citep{kitagawa2018,athey2021}. We coded redlining in two ways: block groups at least half D, as in our plan, and whole tracts touched by D land, as the State does it. Income and unemployment are 2018--2022 estimates, and the housing test uses federal public housing, which is narrower than the statute. Intervals come from 5,000 draws of urban areas.
+\subsection{Order of the analyses and uncertainty}
 
-\subsection{What was planned}
+Written plans were saved in a version-controlled repository before each main analysis was computed. They were not registered with an outside body. The Maryland plan covered the discontinuity, the ratio of trees to residents in the quarter with least canopy, the areas eligible only through redlining, and two rules fixed in an earlier study of other cities. Appendix~A lists every planned test and its result, including those that failed. The comparison with Tree Equity Score, low income and the equal-weight ranking in Maryland came after the first results were known. The equal-weight ranking therefore needed a test elsewhere. We wrote down the test for other cities, with its criterion for success, before running it, although we had already worked with those cities' data.
 
-Both analyses had written plans, saved with time stamps in a version-controlled repository before the outcomes were computed. In Maryland, the plan named as main measures the jump in the chance of any planting, and the ratio of trees to residents in the quarter with least canopy. Heat was a planned second measure. Because modeled shade exists only for Baltimore City, we added heat as the statewide test of the official map after joining the data but before computing results. These parts were added after the results were known: the comparison with planting space, the statewide ranking, the comparison with Tree Equity Score and income in Maryland, and the test of adding a canopy criterion to the map. For the other cities, two analyses were added after the first half had been examined and before the second half was. One of them, a shorter rule, is reported in Section~\ref{sec:other}.
+Intervals are 95\%. They come from 2,000 bootstrap draws of tracts in Maryland and 5,000 draws of urban areas elsewhere.
 
 \section{Results}
 
-\subsection{Whom the official map makes eligible}
+\subsection{Whom the map made eligible}
 
-The official map covers 50.1\% of urban residents, 66.2\% of low-income residents, and 71.2\% \ci{66.1}{75.9} of low-income residents of the hottest quarter of each county (Figure~\ref{fig:reach}). Choosing the same number of residents by low canopy alone covers 95.1\%, or 23.9 points more \ci{18.9}{29.3}. Tree Equity Score covers 87.6\% and low income alone 88.8\%. Canopy is ahead of Tree Equity Score by 7.5 points \ci{4.8}{10.3} and of low income by 6.3 \ci{3.6}{8.9}.
-
-\begin{figure}
-\includegraphics[width=\textwidth]{reach}
-\caption{Low-income residents of the hottest quarter who are eligible under four choices of the same size (50\% of urban residents of Maryland). Places are ranked within counties (left) or over the State (right). Bars are 95\% intervals.}\label{fig:reach}
-\end{figure}
-
-The map uses statewide thresholds, so it might be better at finding places that are hot by the standard of the State. It is, but the order stays the same: 78.9\% for the map and 97.4\% for canopy ranked over the State, a difference of 18.5 points \ci{14.5}{23.1}. Canopy again leads Tree Equity Score by 7.5 points \ci{5.3}{9.8}.
-
-The unemployment test explains much of this. Of all eligible residents, 46\% live in tracts that qualify through unemployment alone. Only 19\% of them are low-income, and their neighborhoods are cooler than the average for urban Maryland. An average divides tracts near the middle, and tract unemployment is a survey estimate with much error. In Baltimore City the map has another problem. There 92.0\% of residents are on eligible land, so the map hardly separates places at all (Figure~\ref{fig:balt}).
-
-\begin{figure}
-\includegraphics[width=\textwidth]{baltimore}
-\caption{Baltimore City. Outlines are areas graded D. Trees are those of the Urban Trees program to June 2024, by block group.}\label{fig:balt}
-\end{figure}
-
-\subsection{Where the trees went}
-
-The program followed the map. Eligible tracts hold 98.3\% of its planting sites and 94.6\% of its trees. The voucher program put 32.7\% of its trees there.
-
-Crossing an eligibility line brought more trees, but not clearly to more tracts. In the stacked samples, the chance that a tract received any program planting rose by 12.8 points, with an interval that includes zero \ci{$-$1.9}{28.3}. This was the main planned measure, so the planned test did not succeed. Trees per 1,000 residents (inverse hyperbolic sine) rose by 0.49 \ci{0.07}{0.91} and sites by 0.32 \ci{0.08}{0.57}. Voucher trees did not change (0.01 \ci{$-$0.45}{0.36}). The result comes from the unemployment line; few tracts lie near the income line. Low-income share and density also differed at the lines, so we read this as support for a modest effect and not as proof.
-
-Within eligible land, the hottest quarter of each county's residents received fewer trees than its population would suggest: a ratio of 0.65 \ci{0.42}{0.95} for trees and 0.73 \ci{0.50}{1.00} for sites. For the quarter with least canopy, our main planned measure, the ratio was 0.72, but the interval includes 1 \ci{0.47}{1.05}. So there is no sign that the program leaned toward places with few trees, and it leaned away from the hottest ones. The voucher program leaned away much more (0.34 for heat and 0.49 for canopy, among all urban residents). The heat result depends on large projects in part. It stays below 1 without the ten block groups that have most trees (0.76 \ci{0.57}{0.99}), but its interval includes 1 when Prince George's or Montgomery County is left out.
-
-\subsection{Room to plant}
-
-Hot places have less room. On eligible land, the coolest quarter has 16.3 listed acres per 1,000 residents and the hottest 3.8 (Figure~\ref{fig:space}). Compared with listed acres, the hottest quarter received 1.6 times its share of trees \ci{1.0}{2.5} and 1.8 times its share of sites \ci{1.2}{2.7}. The quarter with least canopy received its share (1.0 \ci{0.6}{1.6}). A count model with residents, listed acres and county gave no clear link between trees and heat (0.82 times as many trees for each quarter of heat rank \ci{0.63}{1.07}).
-
-\begin{figure}
-\includegraphics[width=\textwidth]{space}
-\caption{Program trees and the State's listed planting space on eligible land, by quarter of the county's residents by surface temperature.}\label{fig:space}
-\end{figure}
-
-So the shortfall of trees in hot places does not show neglect by the program or its grantees. They planted hot places more densely relative to open ground than cool ones. The shortfall is what follows when a program pays mainly for planting where ground is open.
-
-\subsection{What the redlining test did}
-
-The redlining test applies to 78 tracts, and 23 of the populated tracts qualify through nothing else. These 23 have 67,000 residents, 97\% of them in Baltimore City. They are the kind of place a tree law might look for: canopy is 11\% (35\% on other eligible land), 73\% of residents are in the least canopy quarter of their county, and they are far hotter than other eligible places. They are also less poor (18\% low-income against 30\%).
-
-Few trees have reached them. They received 27 trees, or 0.4 per 1,000 residents, against 7.7 on other eligible land and 9.4 on other eligible land in Baltimore City. They have 0.3 listed acres per 1,000 residents, against 4.6 in the rest of eligible Baltimore. The test found treeless places that the social tests missed. It did not bring trees to them.
-
-\subsection{Adding a canopy test}
-
-What if the law kept its tests but also required canopy below the state median? Eligible residents would fall from 50.1\% to 31.7\% of the urban population. Reach among low-income residents of the State's hottest quarter would fall by only 1.7 points \ci{0.7}{2.9}. The price is elsewhere. The smaller area holds 56\% of listed acres on eligible land and 74\% of its low-income residents, and 44\% of the trees planted so far stand outside it.
-
-Alternatively, the least canopy quarter of each county could be added as a fifth way to qualify. That raises reach within counties from 71.2\% to 91.5\% and size from 50.1\% to 60.4\%.
-
-\subsection{Other cities}\label{sec:other}
-
-The pattern holds outside Maryland and for shade as well as heat. In the 26 urban areas kept for testing, Maryland's criteria make 65.5\% of residents eligible and reach 80.6\% of low-income residents of the least shaded quarter (Table~\ref{tab:rules}). Coded by tract as the State does, they reach 83.4\% with 69.4\% eligible. Canopy alone at 65.5\% reaches 96.4\%.
+The 2021 map covered 50.1\% of urban residents, 71.2\% of low-income residents of the hottest quarter, and 66.2\% of all low-income residents (Table~\ref{tab:maps}, Figure~\ref{fig:goals}). A random choice would cover 50\% of each. Every alternative we tried reached more low-income residents of hot places at the same size. Low canopy reached 95.1\%, but only 59.4\% of all low-income residents. Low income reached more than the map on every count.
 
 \begin{table}
-\caption{Rules in 26 urban areas kept for testing (26.8 million residents). Percent, with 95\% intervals. People in need are low-income residents of the least tree-shaded quarter.}\label{tab:rules}
+\caption{Share of each group that is eligible, percent, with 95\% intervals. Maryland, urban block groups. The lower rows choose as many residents as the 2021 map.}\label{tab:maps}
 \footnotesize
-\begin{tabular}{@{}lcc@{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
 \toprule
-Rule & Reach & Size\\
+ & Size & Low-income, & All & All residents,\\
+ & & hottest quarter & low-income & hottest quarter\\
 \midrule
-Maryland criteria, block groups at least half D & 80.6 \ci{73.1}{85.0} & 65.5 \ci{59.3}{70.2}\\
-Maryland criteria, tracts touched by D & 83.4 \ci{75.7}{87.9} & 69.4 \ci{62.8}{74.2}\\
-Canopy in the lowest 65.5\% & 96.4 \ci{92.5}{98.8} & 65.5\\
-Chosen rule: canopy in the lowest 50\%, or\\ \quad unemployment over 1.5 times the state rate & 96.0 \ci{93.9}{98.3} & 63.5 \ci{60.9}{67.6}\\
-Best rule that includes grade D: D, or canopy in the\\ \quad lowest 50\%, or canopy under 60\% of its goal & 98.3 \ci{97.1}{99.1} & 64.9 \ci{57.6}{70.4}\\
-\quad The same without D & 98.0 \ci{96.7}{99.0} & 61.9\\
-Short rule: canopy in the lowest 30\%,\\ \quad or a public housing development & 80.9 \ci{76.6}{87.5} & 31.3 \ci{30.6}{32.2}\\
+Map of July 2021 & 50.1 & 71.2 \ci{66.1}{75.9} & 66.2 \ci{62.9}{69.3} & 59.7 \ci{54.7}{64.6}\\
+Map of May 2024 & 52.0 & 74.8 \ci{70.5}{79.0} & 68.3 \ci{65.3}{71.2} & 63.3 \ci{58.6}{67.9}\\
+Map of April 2026 & 52.7 & 77.0 \ci{72.8}{81.1} & 69.8 \ci{67.0}{72.6} & 66.0 \ci{61.2}{70.8}\\
+\midrule
+Tree Equity Score 2026 & 50.1 & 87.6 \ci{85.0}{90.0} & 61.3 \ci{58.7}{63.8} & 86.1 \ci{83.5}{88.7}\\
+Low canopy & 50.1 & 95.1 \ci{92.9}{96.9} & 59.4 \ci{56.8}{62.2} & 95.2 \ci{93.2}{96.8}\\
+Low income & 50.1 & 88.8 \ci{86.9}{90.5} & 78.3 \ci{76.7}{79.8} & 71.0 \ci{67.5}{74.4}\\
+Low income and low canopy & 50.1 & 97.6 \ci{96.8}{98.3} & 72.9 \ci{70.7}{75.1} & 91.6 \ci{89.6}{93.4}\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The rule search confirmed the simple comparison and added little to it. The chosen rule reached 15.4 points more than Maryland's criteria \ci{10.4}{23.9}, or 12.6 points more than the tract version \ci{7.3}{21.5}. When we redrew the design areas 500 times, the chosen rule always contained a canopy clause, and the gain was never below 10.9 points. Figure~\ref{fig:rules} shows all rules. The best rule without canopy, limited to 65\% of residents in the design areas, reached 86.3\%.
-
 \begin{figure}
-\includegraphics[width=\textwidth]{rules}
-\caption{All 6,852 rules in other cities. Each dot is a rule with one to three clauses. The dashed line shows what a random choice of residents would reach. Rules were chosen from the left panel only.}\label{fig:rules}
+\includegraphics[width=\textwidth]{goals}
+\caption{Two goals at once. Each point is a way to choose the same number of residents; up and to the right is better. Lines are 95\% intervals.}\label{fig:goals}
 \end{figure}
 
-This gain is partly built in, because canopy and tree shade measure related things. Their rank correlation within municipalities has a median of 0.76. Where it is 0.6 or lower, the gain over Maryland's criteria falls to 7.7 points \ci{0.5}{23.7}. Two outcomes that are further from canopy also favor the chosen rule: 14.5 points for total shade including buildings \ci{9.2}{23.7}, and 6.0 for surface temperature \ci{0.8}{14.2}. For the canopy gap used in Tree Equity Score the difference is unclear (3.0 \ci{$-$0.8}{9.6}). The chosen rule covers fewer low-income residents overall (72.9\% against 78.6\%). In Baltimore, which was in the design half, it reached 97.7\% against 92.8\%.
+The equal-weight ranking gave up little on either goal. It reached 26.5 points more than the map among low-income residents of hot places \ci{21.7}{31.5} and 6.7 points more among all low-income residents \ci{3.4}{10.1}. Against Tree Equity Score the differences were 10.1 \ci{7.6}{12.7} and 11.6 points \ci{9.8}{13.6}, and 5.5 for all residents of hot places \ci{2.7}{8.4}. The price is paid against each single measure on its own goal: it reached 5.4 points fewer of all low-income residents than low income alone, and 3.6 points fewer of all residents of hot places than low canopy. Ranking over the whole State instead of within counties changed these results little (equal-weight ranking 96.1\% and 76.2\%).
 
-A narrower rule carries more risk. The short rule reached about as many people in need as Maryland's criteria with half the size, but the interval is wide (0.3 points \ci{$-$6.8}{12.8}), it reached far fewer in the hottest quarter (60.7\% against 82.9\%), and it covered 36\% of all low-income residents.
+These rankings have an advantage, because low income is part of the first two goals and canopy is related to heat. Even so, Tree Equity Score includes income, heat and canopy, and the law sets out to serve poor areas.
 
-The redlining test added 2.0 points of reach with block groups at least half D \ci{1.2}{3.0} and 4.8 with the State's tract coding \ci{3.5}{6.1}. The same number of residents drawn at random would have added 1.5 and 3.8. The test is thus a little better than chance. D land holds 20.6\% of people in need and 12.5\% of residents, so need is more common there. But 63.5\% of people in need live in block groups with no D land \ci{54.4}{72.2}. Once a rule asks about canopy, D adds 0.3 points.
+The newer maps did somewhat better. The 2026 map reached 77.0\% of low-income residents of hot places. It is also larger, and it remains well below the alternatives.
 
-When only 20\% of residents can be eligible, multiplying low-income share by the chance of low shade given canopy reaches 67.9\% of people in need, against 56.7\% for Tree Equity Score (difference 11.2 \ci{3.6}{16.1}). That score is built from the two parts of the target and Tree Equity Score is not, so this shows fit to a goal and not a better tool. Our first planned score did not clearly beat Tree Equity Score (6.2 \ci{$-$0.6}{10.5}). Tree Equity Score was ahead for the canopy gap (46.1\% against 41.7\%), the two were level for total shade, and where shade covers under 5\% of the area low canopy alone was better than both.
+\subsection{Why the map missed people}
+
+The unemployment test did most of the sorting. Of eligible residents, 46\% lived in tracts that qualified through unemployment alone. In these tracts 19\% of residents had low incomes, against 22\% in all of urban Maryland, and they were cooler than the average place (1.0 against 2.3 degrees above their urban area's average). The threshold is the state average, which many ordinary tracts exceed, and tract unemployment is a survey estimate with a wide margin of error. Removing the test would not repair the map. Without it, 27\% of residents would be eligible, with 55\% of low-income residents of hot places. The income test works on a tract's median, so it misses poor residents of mixed tracts.
+
+In Baltimore City the map had another problem. It made 92\% of residents eligible, so it hardly separated places at all. No other way of choosing could reach many more people there.
+
+\subsection{Whom the redlining test added}
+
+The redlining test applied to 78 tracts. Of these, 55 also met another test, and 23 qualified through redlining alone. The two groups are very different (Table~\ref{tab:red}, Figure~\ref{fig:balt}). Where redlined tracts also met another test, residents were mostly poor and people of color, and the program planted more trees per resident than elsewhere. The 23 tracts that qualified only through redlining held 67,000 people, 97\% of them in Baltimore City, around the harbor and downtown: Canton, Fells Point, Riverside, Federal Hill, Otterbein. \citet{mallach2024} names three of these as gentrified. Their mean tract median income was about \$103,000, and 33\% of residents were people of color, against 82\% in the rest of eligible Baltimore.
+
+\begin{table}
+\caption{Residents and plantings by how tracts qualified. Values are averages weighted by residents. Program trees are those of the Urban Trees grants to June 2024.}\label{tab:red}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & Redlining & Redlining and & Other tests, & Other tests,\\
+ & only & another test & Baltimore City & elsewhere\\
+\midrule
+Tracts & 23 & 55 & 112 & 500\\
+Residents, thousands & 67 & 128 & 359 & 2,091\\
+Tract median income, dollars & 102,900 & 42,200 & 47,100 & 76,800\\
+Low-income, \% & 18 & 45 & 40 & 27\\
+People of color, \% & 33 & 77 & 83 & 65\\
+Canopy, \% & 11 & 18 & 26 & 37\\
+Heat above urban area average, degrees & 13.8 & 12.5 & 7.0 & 2.5\\
+Program trees & 27 & 1,343 & 3,102 & 14,721\\
+Program trees per 1,000 residents & 0.4 & 10.5 & 8.6 & 7.0\\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+\begin{figure}
+\includegraphics[width=\textwidth]{baltimore}
+\caption{Baltimore City. Black outlines (left) are areas graded D. Orange outlines are the tracts eligible through redlining only. The income threshold of the law was \$63,603.}\label{fig:balt}
+\end{figure}
+
+These areas are hot and have few trees, so they are not a mistake if the goal is cooling alone. But the test found them by way of a map from the 1930s, and what it added to the other tests was mainly residents who are not poor. It raised reach among low-income residents of hot places by 2.1 points \ci{0.9}{3.7} and among all low-income residents by 1.1 \ci{0.6}{1.7}, for 1.3 points of size. The program planted 27 trees there, and 72 were recorded from all programs. The records do not say why.
+
+\subsection{Where the trees went}
+
+Planting followed the map: 94.5\% of the program's trees and 98.3\% of its sites were in tracts on it. The voucher program put 32.7\% of its trees in the same tracts.
+
+The planned test of whether eligibility brings planting was not conclusive. At the thresholds, the chance that a tract received any program planting rose by 12.8 points, with an interval that includes zero \ci{$-$1.9}{28.3}. The number of trees per resident did rise (0.49 on the inverse hyperbolic sine scale \ci{0.07}{0.91}), and voucher trees did not (0.01 \ci{$-$0.45}{0.36}). Tracts just above and below the thresholds also differed in low-income share and density, so this is suggestive only.
+
+Nor did we find that planting on eligible land favored places with few trees (Table~\ref{tab:ratio}). The quarter of residents with the least canopy received 0.69 times the trees its population would suggest, but the interval just includes 1. For the hottest quarter, a secondary measure, the ratio was 0.62 and the interval lies below 1. That result comes from the Washington side of the State; in the Baltimore area planting was close to proportional. It also weakens when the largest projects are left out. The voucher program was much further from proportional, at 0.49 for canopy and 0.34 for heat among all urban residents, as \citet{locke2016} found for similar programs.
+
+\begin{table}
+\caption{Trees and sites on eligible land relative to residents. The ten largest block groups are those with most trees. A ratio of 1 means planting in proportion to residents.}\label{tab:ratio}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Least canopy quarter & Hottest quarter\\
+ & (planned main measure) & (secondary)\\
+\midrule
+Trees & 0.69 \ci{0.45}{1.01} & 0.62 \ci{0.41}{0.91}\\
+Sites & 0.80 \ci{0.54}{1.13} & 0.73 \ci{0.51}{0.99}\\
+Trees, Baltimore urban area & 0.75 \ci{0.43}{1.17} & 0.93 \ci{0.58}{1.37}\\
+Trees, Washington urban area & 0.62 \ci{0.33}{1.14} & 0.39 \ci{0.20}{0.74}\\
+Trees, without polygon records & 0.86 \ci{0.62}{1.15} & 0.68 \ci{0.50}{0.90}\\
+Trees, without ten largest block groups & 0.93 \ci{0.70}{1.20} & 0.78 \ci{0.59}{1.00}\\
+Trees, without Prince George's County & 0.61 \ci{0.34}{1.00} & 0.71 \ci{0.42}{1.15}\\
+Trees, without Montgomery County & 0.79 \ci{0.53}{1.10} & 0.71 \ci{0.48}{1.00}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Lack of space is an obvious possible reason. The State lists open sites of about an acre or more on land eligible under its 2026 map. On land eligible under both maps, the hottest quarter has 4.8 listed acres per 1,000 residents and the cooler half 23.3. But the list did not predict planting: listed acres and trees per resident had a rank correlation of $-0.12$. The program often plants single trees along streets and in yards, which the list leaves out. We cannot say how much of the pattern space explains.
+
+\subsection{Other cities}\label{sec:other}
+
+The equal-weight ranking was thought of after the Maryland results, so its test is elsewhere. In 51 other urban areas, Maryland's tests would make 68.6\% of residents eligible. At that size the equal-weight ranking reached more people than Maryland's tests in all five groups, by 4.8 to 21.0 points (Table~\ref{tab:other}). It reached more than Tree Equity Score in four groups and about the same in the fifth, all residents of the least shaded quarter. Our criterion, set before the run, asked for a clear lead over both on three groups: low-income residents of the least shaded quarter, all low-income residents, and all residents of the least shaded quarter. The ranking met it against Maryland's tests and missed it against Tree Equity Score, by that one tie.
+
+\begin{table}
+\caption{Results in 51 urban areas elsewhere (55.2 million residents, 68.6\% eligible in each row). Percent of each group eligible, and difference in points between the equal-weight ranking and others, with 95\% intervals.}\label{tab:other}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Least shaded quarter} & \multicolumn{2}{c}{Hottest quarter} & All\\
+ & Low-income & All & Low-income & All & low-income\\
+\midrule
+Maryland's tests & 82.7 & 72.3 & 85.3 & 77.6 & 80.2\\
+Tree Equity Score 2026 & 95.7 & 93.7 & 89.2 & 87.1 & 75.3\\
+Low canopy & 97.4 & 96.6 & 94.1 & 92.8 & 73.8\\
+Low income & 91.3 & 73.4 & 93.3 & 79.8 & 89.0\\
+Low income and low canopy & 97.9 & 93.3 & 96.2 & 90.1 & 84.9\\
+\midrule
+\multicolumn{6}{@{}l}{Low income and low canopy, minus:}\\
+\quad Maryland's tests & 15.2 & 21.0 & 11.0 & 12.5 & 4.8\\
+ & \ci{11.8}{20.1} & \ci{16.0}{28.0} & \ci{8.6}{14.0} & \ci{8.7}{17.8} & \ci{2.0}{8.6}\\
+\quad Tree Equity Score & 2.2 & $-$0.4 & 7.1 & 3.0 & 9.7\\
+ & \ci{0.3}{4.2} & \ci{$-$2.5}{1.4} & \ci{5.3}{8.6} & \ci{1.4}{5.4} & \ci{7.4}{11.7}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As in Maryland, single measures were strongest on their own goals. Low canopy was as good as the equal-weight ranking for low-income residents of poorly shaded places (difference 0.5 points \ci{$-$0.3}{1.7}) and better for all residents there. It reached far fewer low-income residents overall.
+
+An earlier analysis of the same cities, with a planned split into areas for choosing rules and areas for testing them, searched 6,852 combinations of legal clauses. The search always chose a rule with a canopy clause, and it did no better than canopy alone (Appendix~A). In the test areas, 64\% of low-income residents of the least shaded quarter lived in block groups with no D land \ci{54}{72}.
 
 \section{Discussion}
 
-\subsection{Two gaps, not one}
+\subsection{What a legal definition should ask}
 
-Maryland's law leaves two gaps between its purpose and its trees. The first is in who is eligible. The criteria take in many places that are neither poor nor hot, mostly through the unemployment test. They miss more than a quarter of low-income residents of the hottest places, and at the same size any single measure we tried did better. This gap is a matter of drafting. Canopy estimates exist for every urban block group, are updated, and can be looked up as easily as tract income.
+Maryland's law names its beneficiaries by proxies. Our results suggest that the choice of proxy matters more than its strictness. At the same size, two public measures, the share of residents with low incomes and the share of ground under canopy, reached nearly all low-income residents of hot places and more low-income residents overall. Both exist for every urban block group and are updated.
 
-The second gap lies in the ground. Hot places have a quarter of the listed planting space per person that cool places have. A better map would not change that. If the law were redrawn around canopy and nothing else changed, more hot places would be eligible and each would still have few open acres. Trees there need pavement removed, larger pits, soil, and long care, at a higher price than the \$100--600 per tree that the grant guidelines treat as standard \citep{rfp}. The 27 trees planted in places eligible only through redlining show what happens when eligibility comes without that support.
+The equal-weight ranking is close to common sense, and others have combined heat and equity to rank places \citep{chen2025}. What was unknown is how much is lost when a law leaves it out: about a quarter of the poor residents of the hottest places. It is also simpler than Tree Equity Score, which spreads weight over several social conditions. That breadth may serve other goals, such as health or language access, that we did not measure.
 
-The scoring rules could address both gaps. Points for each legal test now reward places that meet several social criteria. Points for low canopy or heat, and a cost standard that rises where ground must be opened, could be set without changing the law.
+A State that keeps its tests can still improve them. Adding the quarter of residents with the least canopy as a further way to qualify would raise reach among low-income residents of hot places from 71\% to 91\%, and size from 50\% to 60\%. Adding canopy as a requirement would shrink the map to 32\% of residents and lose 4 points of reach, but also a quarter of eligible low-income residents. Where nearly a whole city is eligible, as in Baltimore, the map cannot direct planting. There the scoring of applications has to do it, and points for low canopy would need no change in the law.
 
 \subsection{Redlining in a statute}
 
-Our results on redlining are mixed, and they do not fit a simple verdict. In Baltimore the test does something the other tests do not: it picks up central, nearly treeless neighborhoods where fewer residents are poor. In the other cities it adds little beyond chance to reaching low-income people without shade, and nothing once canopy is asked about. This agrees with \citet{mallach2024}, who warned that singling out D areas overlooks places with equal or greater need. The places the test finds in Baltimore would also qualify under a canopy test.
+The average difference between A and D areas that motivates the redlining test is real, and in Baltimore redlined areas are hot and short of trees. The test still did little for poor residents. Most redlined tracts already qualified through income, unemployment or both. What redlining alone brought in was a waterfront that has changed since the 1930s. This is the situation \citet{mallach2024} warned of, now visible in a program's map.
 
-A legislature may have other reasons to name redlining. It can acknowledge a public wrong or give standing to communities that were harmed. We did not measure these aims. If repair is the purpose, then trees should reach the people and places harmed, and 27 trees do not amount to repair.
+This does not mean that the history is irrelevant. A legislature may name redlining to acknowledge a public wrong, and we did not measure that aim. But naming places is a weak way to repair harm to people. Families who were denied credit in Canton or Federal Hill may no longer live there. If repair is the goal, a test that combines the old grade with present income would keep the history and avoid sending support to places that have since become affluent.
 
-\subsection{Is this obvious?}
+\subsection{From eligibility to planting}
 
-It is no surprise that asking about canopy finds places with few trees. The law nevertheless does not ask, and the size of the loss was unknown. Our main outcome in Maryland is heat, which canopy influences but does not define. And the planting records show something that a comparison of maps cannot: the binding limit in hot places is room as well as eligibility.
+Eligibility opens a door. The program planted almost entirely where the map allowed, and it came much closer to proportional planting than the voucher program did. Yet within the map it did not clearly favor places with little canopy, and nothing in the scoring we examined asks it to. The Trust compares costs with a standard of \$100--600 per tree, allows higher costs if justified, and aims for an average of \$180 across the program \citep{rfp}. Street trees that need new pits lie near the top of that range. An average target may favor open ground, though we have no data on costs to test this.
 
 \subsection{Limitations}
 
-The records end in June 2024 and depend on what grantees reported. The Trust's trees since then are not in them. Planting is not survival. Eligibility at housing projects is not on the tract map, which may explain some of the trees outside it. The list of planting space omits small sites and was made by the State for its own purposes. It covers only eligible areas, and it was compiled in 2024, after most planting. A few large projects carry much weight, and results for single counties are imprecise.
+The groups we count are our reading of the law's purpose. Rankings built on income and canopy are favored when need is defined by income and heat, and other definitions could give other orders. Surface temperature is not air temperature and does not measure the heat people feel. Residents of a block group are treated as alike. We could not map housing projects as the State defines them, so eligibility under the full law is somewhat wider than on the map.
 
-Surface temperature is not air temperature, and it does not measure the heat people feel. Residents within a block group are treated as alike. The main planned test of whether eligibility brings planting was not conclusive. The comparisons with planting space and other tools in Maryland were made after seeing the first results.
+The planting records are incomplete and depend on what grantees reported. Planting is not survival. A few large projects carry much weight, and results for single areas are imprecise. The analysis covers the first years of the program; plantings and maps have changed since.
 
-For other cities, we measured what the criteria could reach and not what a program did. Need was defined by income and shade, which favors rules that ask about canopy. The shade model is described in a preprint, uses lidar from different years, and disagrees with canopy in some cities. In 15\% of block groups there, canopy comes from products other than Google imagery, some of which may use lidar. Our plan had excluded these; leaving them out gives a gain of 13.6 points \ci{9.1}{22.9} for the chosen rule.
+In other cities we measured what the tests would make eligible, not what a program did. The shade model is described in a preprint and uses lidar from different years. In about 15\% of block groups, canopy comes from products other than Google imagery, some of which may share lidar with the shade model, so heat is the safer test there.
 
 \section{Conclusion}
 
-Maryland wrote the finding that redlined neighborhoods have fewer trees into law, together with tests of income, jobs and housing. The program it created has kept to its map. The map, however, leaves out 29\% of low-income residents of the hottest places, and a simple test of canopy would leave out 5\% at the same size. On eligible land, trees went where there was open ground, and hot places have little. States that want planting to reduce unequal heat should ask about trees when they decide who is eligible, and should pay for making room where trees are missing.
+Maryland wrote the finding that redlined neighborhoods have fewer trees into law. The map that followed left out 29\% of low-income residents of the hottest places, while an equal-weight ranking of low income and low canopy would have left out 2\% at the same size and would have covered more low-income residents overall. The ranking also did better than Maryland's tests in 51 other urban areas. The redlining test mostly repeated the other tests, and where it stood alone it pointed to neighborhoods that are now affluent. Laws that aim to reduce unequal heat should ask directly who is poor and where trees are missing.
 
 \section*{Ethics}
 The study uses public records and area statistics, reported only as totals. It involved no human participants.
 
 \section*{Data availability}
 All sources are public. Code, plans and tables by area are in a public repository (link withheld for review).
+
+\appendix
+\section{Planned tests and their results}
+
+Tables~\ref{tab:p1} and \ref{tab:p2} list all planned tests, in the order they were planned.
+
+\begin{table}[p]
+\caption{Planned tests, Maryland.}\label{tab:p1}
+\scriptsize\linespread{1}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.52\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}
+\toprule
+Test & Result & Outcome\\
+\midrule
+Chance of any program planting rises at the thresholds (main) & 12.8 points \ci{$-$1.9}{28.3} & not shown\\
+Trees relative to residents, least canopy quarter (main) & 0.69 \ci{0.45}{1.01} & inconclusive\\
+The same, least shaded quarter, Baltimore City & 0.71 \ci{0.41}{1.14} & inconclusive\\
+Canopy lowest 50\% or high unemployment, minus the map: shade, Baltimore City & $-$0.4 points \ci{$-$4.0}{3.5} & no gain\\
+\quad heat, whole State (size 56.8\%) & 24.2 points \ci{19.2}{29.6} & gain\\
+Canopy lowest 30\% or public housing, minus the map: shade, Baltimore City (size 33.3\%) & $-$22.8 points \ci{$-$32.2}{$-$14.6} & loss\\
+\quad heat, whole State (size 30.8\%) & 7.9 points \ci{2.3}{13.7} & gain\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\caption{Planned tests, other cities. The first six rows concern low-income residents of the least shaded quarter in 26 urban areas kept for testing; the last two concern 51 urban areas.}\label{tab:p2}
+\scriptsize\linespread{1}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.52\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}
+\toprule
+Test & Result & Outcome\\
+\midrule
+Rule chosen in the other half (canopy lowest 50\% or unemployment over 1.5 times the state rate), minus Maryland's tests, at 63.5\% against 65.5\% of residents & 15.4 points \ci{10.4}{23.9} & met\\
+\quad Low canopy alone at 65.5\% (not planned) & 15.8 points \ci{9.8}{24.4} & \\
+Planned need score, minus Tree Equity Score, at 20\% of residents & 6.2 points \ci{$-$0.6}{10.5} & not met\\
+Redlining adds less than 3 points: block groups at least half D, as planned & 2.0 points \ci{1.2}{3.0} & met\\
+\quad tracts touched by D, as the State codes them & 4.8 points \ci{3.5}{6.1} & not met\\
+Shorter rule (canopy lowest 30\% or public housing), minus Maryland's tests, at 31.3\% of residents (added before testing) & 0.3 points \ci{$-$6.8}{12.8} & no loss shown\\
+Second need score, minus Tree Equity Score, at 20\% of residents (added before testing) & 11.2 points \ci{3.6}{16.1} & met\\
+Equal-weight ranking ahead of Maryland's tests on three groups & Table~\ref{tab:other} & met\\
+Equal-weight ranking ahead of Tree Equity Score on three groups & Table~\ref{tab:other} & two of three\\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \bibliography{refs,other}
 \end{document}

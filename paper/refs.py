@@ -1,4 +1,5 @@
 """Write refs.bib from the DOI registry, so that no entry is typed by hand. Items without a DOI are in other.bib."""
+import json
 import os
 import re
 import time
@@ -15,15 +16,29 @@ DOIS = {
     "athey2021": "10.3982/ECTA15732", "kitagawa2018": "10.3982/ECTA13288", "kleinberg2015": "10.1257/aer.p20151023", "grove2018": "10.1080/24694452.2017.1365585",
     "roman2018": "10.1016/j.ufug.2018.03.004", "winling2021": "10.1093/jahist/jaab066", "stuhlmacher2026": "10.1016/j.landurbplan.2025.105576", "minano2025": "10.2139/ssrn.5209954",
     "flanagan2011": "10.2202/1547-7355.1792", "salazar2024": "10.1038/s44284-024-00076-y", "robertson2023": "10.1080/10511482.2022.2026994", "walter2026": "10.1016/j.ufug.2026.129288",
-    "watkins2017": "10.1177/0013916516636423", "malatesta2025": "10.1016/j.ufug.2025.128679"}
+    "watkins2017": "10.1177/0013916516636423", "malatesta2025": "10.1016/j.ufug.2025.128679",
+    "locke2016": "10.1007/s12061-014-9131-1", "danford2014": "10.15365/1932-7048.1123", "chen2025": "10.1016/j.ufug.2025.129039"}
 
 # year of the printed issue where the registry gives the online year
-YEAR = {"burghardt2023": 2023, "grove2018": 2018, "robertson2023": 2023}
+YEAR = {"burghardt2023": 2023, "grove2018": 2018, "robertson2023": 2023, "watkins2017": 2017, "markley2024": 2024, "locke2016": 2016}
+
+
+
+def article_number(d):
+    """The registry's BibTeX leaves out article numbers, its JSON has them."""
+    for i in range(8):
+        try:
+            r = urllib.request.Request("https://api.crossref.org/works/" + d, headers={"User-Agent": "python-client/1.0"})
+            m = json.load(urllib.request.urlopen(r, timeout=12))["message"]
+            return m.get("article-number", "")
+        except Exception:
+            time.sleep(1 + i)
+    return ""
 
 
 def fetch(kd):
     k, d = kd
-    for i in range(6):
+    for i in range(8):
         try:
             r = urllib.request.Request("https://doi.org/" + d, headers={"User-Agent": "python-client/1.0", "Accept": "application/x-bibtex"})
             t = urllib.request.urlopen(r, timeout=12).read().decode()
@@ -38,8 +53,17 @@ def fetch(kd):
     t = re.sub(r"@(\w+)\{[^,]*,", lambda m: f"@{m[1]}{{{k},", t.strip(), count=1)
     t = re.sub(r"<[^>]+>", "", t).replace("&amp;", "\\&").replace("’", "'")
     t = re.sub(r"(?<![a-z])title=\{(.*?)\}, ", lambda m: "title={{" + re.sub(r"\s+", " ", m[1]) + "}}, ", t, count=1)  # keep capitals
+    t = t.replace(": Robust Nonparametric Confidence Intervals}}", "}}")
     if k in YEAR:
         t = re.sub(r"year=\{\d+\}", f"year={{{YEAR[k]}}}", t)
+    t = re.sub(r",? month=\w+", "", t).replace("author={Grove, Morgan", "author={Grove, J. Morgan")
+    if "pages={" not in t:
+        n = article_number(d)
+        t = re.sub(r"\s*\}\s*$", f", pages={{{n}}} }}", t) if n else t
+    if k == "turner2026":
+        t = re.sub(r"\s*\}\s*$", ", journal={Research Square (preprint)} }", t)
+    if k == "flanagan2011":
+        t = re.sub(r"pages=\{[^}]*\}", "pages={Article 3}", t)
     return re.sub(r"\s(url|abstract)=\{[^}]*\},?", "", t, flags=re.I)
 
 
