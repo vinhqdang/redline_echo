@@ -1,0 +1,272 @@
+\documentclass[review,authoryear,12pt]{elsarticle}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,amsmath,graphicx,url,tabularx}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figs/}}
+\newcommand{\ci}[2]{[#1, #2]}
+\bibliographystyle{elsarticle-harv}
+\journal{Landscape and Urban Planning}
+\begin{document}
+\begin{frontmatter}
+\title{Ask about the trees: redlining maps, eligibility law and who gets public tree planting}
+\begin{abstract}
+Maryland pays for tree planting in urban areas that were redlined in the 1930s, have high unemployment or low income, or contain a housing project. The law does not ask how many trees an area has. We test what such a rule would do in 115 United States municipalities with 1930s redlining maps, and what a better rule would ask. The outcome is the share of low-income residents of the least tree-shaded neighborhoods that a rule reaches, with shade modeled from lidar. We compared 6,852 short rules built from legal clauses in one half of the urban areas and tested the choice once in the other half (26.8 million residents). The Maryland rule makes 65\% of residents eligible and reaches 81\% of this group. A rule of the same size with one question about canopy reaches 96\% (difference 15.4 points, 95\% interval 10.4 to 23.9). In 500 other divisions of the urban areas, the selected rule always included canopy, and it included redlining grades in 8\%. Half of the target group lives on land the 1930s maps never graded. When only 20\% of residents can be eligible, ranking by income and canopy together reaches 68\%, against 57\% for Tree Equity Score 2026 and 32\% for redlining grades. Redlining maps document discrimination, but a law meant to bring shade to people who lack it should ask about trees.
+\end{abstract}
+\begin{keyword}
+urban tree canopy \sep redlining \sep environmental justice \sep targeting \sep shade \sep eligibility rules
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}
+
+In 2021 Maryland committed to planting five million trees by 2031, with the intent that at least 500,000 go to ``underserved areas'' \citep{mdlaw}. For the grants that pay for these trees, the law defines an underserved area as an urban area that meets any one of four tests. It was redlined or graded ``hazardous'' by the Home Owners' Loan Corporation (HOLC) in the 1930s. Its unemployment is above the state average. Its household income is at or below 75\% of the state median. Or it is a housing project. The four tests describe people and history. None asks whether the area has trees.
+
+The first test turns a finding of recent research into law. Neighborhoods that HOLC graded D have less tree canopy and higher surface temperatures today than those it graded A \citep{hoffman2020,locke2021,nardone2021,namin2020,nowak2022}. The step from this finding to a legal test seems short, but it changes the question. Research asks whether graded areas differ on average. A law has to sort places one by one, and it covers whole cities, including the parts that HOLC never graded. An average difference can be large while the grade still sorts poorly.
+
+Historians and planners have questioned the maps on other grounds. The grades often recorded conditions that already existed \citep{hillier2003,fishback2024,winling2021}, although effects of the maps on later housing outcomes have been estimated \citep{aaronson2021}. \citet{mallach2024} showed that most poor Black residents in seven cities live outside the D areas, and called policies that treat those areas as a stand-in for present disadvantage bad policy. \citet{perry2019} made a related point about federal proposals. In Portland, Oregon, HOLC zones did not predict present injustice outside the urban core \citep{ajibade2026}. These studies are about poverty and disadvantage. We know of none that tests how an eligibility law that uses the grades would perform for trees, or that asks what the law should say instead.
+
+This paper does both. We treat a law as a rule that makes some places eligible and others not. We write down the clauses that a legislature could use, form every rule with up to three of them, and measure each rule in two ways: how many residents it makes eligible, and how many of the people it is meant for it reaches. We choose rules in one half of the urban areas and test them in the other half. We ask three questions.
+
+\begin{enumerate}
+\item How many low-income residents of poorly shaded neighborhoods would the Maryland rule reach in cities with redlining maps, and how many could a rule of the same size reach?
+\item What does the redlining clause add?
+\item If far fewer residents can be eligible, how should places be ranked, and how do existing tools compare?
+\end{enumerate}
+
+The paper makes three contributions. It gives the first test we know of of a redlining clause in a tree planting law. It introduces a way to compare eligibility rules by exhaustive search with held-out cities, which draws on work on policy choice \citep{kitagawa2018,athey2021} and on prediction in policy \citep{kleinberg2015} but keeps the output in the form of legal clauses. And it shows that one question about canopy does more than any combination of the social and historical tests we considered.
+
+\section{Background}
+
+\subsection{Trees, shade and income}
+
+Lower-income neighborhoods in the United States have less tree cover and are hotter than higher-income ones \citep{schwarz2015,mcdonald2021}. Canopy lowers daytime air temperature most when it covers a large share of a block \citep{ziter2019}, and shade is the largest factor in outdoor thermal comfort in hot conditions \citep{middel2016,turner2023}. Planting does not always go where cover is low. Nonprofit planting in several cities was less likely in places with less canopy and lower income \citep{watkins2017}, and population change can make a neighborhood look better served without helping those who lived there \citep{walter2026}.
+
+\subsection{Redlining grades and the landscape}
+
+Work on redlining and vegetation now covers canopy, street tree diversity, greenspace configuration and change over time \citep{burghardt2023,gallo2026,malatesta2025,stuhlmacher2026}. Reviews point out that most of it is cross-sectional and that the role of the maps as a cause is unsettled \citep{swope2022}. A border comparison across 202 cities found effects of grades on climate risk \citep{salazar2024}. Trees also carry the past in other ways: they live long, and today's canopy reflects earlier land use, building and planting \citep{grove2018,roman2018}. \citet{walker2024green} read 563 HOLC area descriptions from nine Midwestern cities and found that appraisers praised trees and terrain in white neighborhoods. They argued that environmental inequality was there before the maps. Racial covenants also match canopy patterns within grades \citep{walker2024cov}.
+
+\subsection{Tools for choosing places}
+
+Cities already have screening tools. Tree Equity Score combines a block group's distance from a canopy goal with an index of heat, health, income, employment, race, age and language \citep{tes2026}. The federal social vulnerability index is widely used for hazards \citep{flanagan2011}. A comparison of such tools in Austin, Texas, found that they often flag the same areas but rank them differently \citep{fulton2025}. That comparison, like others, measures agreement among tools. It does not measure how many of the intended residents each tool reaches. Research on place-based policy adds that broad eligibility weakens targeting \citep{freedman2026}, and formerly redlined areas have already received more federal place-based funding than others \citep{robertson2023}.
+
+\section{Data and methods}
+
+\subsection{Places}
+
+The units are 2020 census block groups in the Tree Equity Score 2026 release of December 2026. We kept municipalities that overlap HOLC-graded land \citep{mapping}, have at least 20 block groups, and have modeled shade for at least 90\% of them. Shade is modeled for the 101 largest urban areas. This gave 40,966 block groups in 115 municipalities and 52 urban areas, with 55.7 million residents. Each municipality is included whole, because a law of this kind applies to graded and ungraded land alike.
+
+\subsection{Outcome: who should be reached}
+
+The Maryland program exists to plant trees in underserved areas. We therefore define \emph{target residents} as people below 200\% of the federal poverty line who live in the least tree-shaded quarter of their municipality. Tree shade is the share of a block group shaded by vegetation and other non-building features at 3 p.m.\ on June 21, modeled at one-meter resolution from lidar by the UCLA Luskin Center \citep{turner2026} and distributed with Tree Equity Score. The quarter is defined by residents, not by area or by number of block groups. We assume that income groups are spread evenly within a block group.
+
+For a rule that makes a set $E$ of block groups eligible,
+\begin{equation}
+\text{reach}(E)=\frac{\sum_{i\in E}T_i}{\sum_i T_i},\qquad \text{size}(E)=\frac{\sum_{i\in E}N_i}{\sum_i N_i},
+\end{equation}
+where $N_i$ is the number of residents and $T_i$ the number of target residents. A rule that picked residents at random would have a reach equal to its size.
+
+\subsection{Clauses and rules}
+
+Table~\ref{tab:clauses} lists 18 clauses. All could be written into a statute and checked by an applicant from public data. The first four rows are the Maryland tests, with other cut-offs added for income and unemployment. Income and unemployment come from the American Community Survey for tracts, relative to the state \citep{acs}. The statute refers to the latest 24 months, for which tract data are not published, so we use the five-year estimates for 2018--2022. Housing projects are public housing developments listed by the federal government \citep{hud}, a narrower list than the state definition may allow. The statute gives no threshold for a neighborhood that was graded D. We count a block group when at least half of its area was graded D, and test wider readings. A block group with a missing value does not meet the clause.
+
+\begin{table}
+\caption{Clauses that a rule may use.}\label{tab:clauses}
+\small
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Topic & A block group qualifies if\\
+\midrule
+Redlining & at least half of its area was graded D; or graded C or D\\
+Income & tract median household income is at most 60, 75 or 90\% of the state median\\
+Unemployment & the tract rate is over 1, 1.25 or 1.5 times the state rate\\
+Housing project & it contains a public housing development\\
+Canopy, relative & it is among the 20, 30, 40 or 50\% of the municipality's residents with least canopy\\
+Canopy, goal & canopy is below 40, 60 or 80\% of its Tree Equity Score goal\\
+Federal lists & it is a disadvantaged community on the 2023 federal map; or its social vulnerability is in the top quarter nationally\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Canopy is the share of land under trees, mostly from Google aerial imagery. In 15\% of block groups in the areas used for testing it comes from other high-resolution or federal products, some of which use lidar. We repeat the tests without them.
+
+We formed every rule with one, two or three clauses joined by \emph{and} or \emph{or} in every grouping, 6,852 in all. The \emph{Maryland rule} is: graded D, or income at most 75\%, or unemployment above the state rate, or a housing project.
+
+\subsection{Design and locked areas}
+
+We ordered the 52 urban areas by population, took them in pairs, and drew one of each pair for \emph{design}. The others were \emph{locked}. The design areas hold 38 municipalities and 28.9 million residents, the locked areas 77 municipalities and 26.8 million. Rules and score formulas were chosen in the design areas only.
+
+Our plan, written before any rule was compared with any outcome, chose the rule with the largest reach among rules no larger than the Maryland rule, taking the one with fewest clauses among those within one point. After seeing the design areas, and before running anything on the locked areas, we added two analyses: the smallest rule that reaches at least as many target residents as the Maryland rule, and a second ranking score. The plan, the addition and the chosen rules were saved with time stamps in a version-controlled repository before the locked areas were analyzed. The locked outcomes were in the same data file, so the separation rests on this procedure and not on physical access. We therefore also repeated the whole choice in 500 other random draws of the design areas.
+
+\subsection{Ranking at a fixed size}
+
+If a program can only cover a set share of residents, places must be ranked. Within each municipality we made the highest-ranked block groups eligible until 20\% of residents were covered (also 10 and 30\%), counting the last block group in part. We compared:
+\begin{itemize}
+\item \emph{expected need}: the share of low-income residents times the probability that the block group is in the least shaded quarter given its canopy rank, from a logistic curve fitted in the design areas;
+\item Tree Equity Score 2026, lowest first;
+\item social vulnerability, low income alone, and low canopy alone;
+\item HOLC grade, from D to A and then ungraded, with ties broken by low income.
+\end{itemize}
+Expected need was one of ten versions compared by cross-validation over urban areas in the design set. They differed by at most one point, so we took the simplest. The plan's first score multiplied low income by the shortfall of canopy from the best-covered tenth of the municipality. We report it as well.
+
+\subsection{Inference}
+
+Estimates pool residents. We resampled whole urban areas 5,000 times for 95\% intervals, using the same draws for all rules. To judge what the redlining clause adds, we compare it with \emph{chance}: the reach gained if the same number of additional residents were drawn at random from those not otherwise eligible.
+
+\subsection{What the grades recorded}\label{sec:recorded}
+
+To see why grades might sort present need poorly, we draw on two further analyses of HOLC records, each with its own prior plan. The first reads the 1930s area descriptions. For 3,688 areas in 111 cities we compared 2016 canopy (National Land Cover Database) between areas whose form said that trees or woods stood there and other areas with the same city and grade. We controlled for housing age, family income, share of land improved, length of the form, slope, relief, distance to the center and size. The 464 forms with tree words were coded with a written scheme before canopy was joined. The second compares canopy within 100~m of 3,124 borders between areas of different grade in 106 cities, before and after setting the two sides to equal family income and housing age as recorded on the forms. Half of these cities (54) had not been used when the method was set.
+
+\section{Results}
+
+\subsection{At the same size, one question about trees reaches more people}
+
+In the locked areas the Maryland rule makes 65.5\% of residents eligible and reaches 80.6\% of target residents (Table~\ref{tab:rules}). It does better than chance, but not by much: two in three residents qualify.
+
+\begin{table}
+\caption{Rules in the locked areas (26 urban areas, 26.8 million residents, 2.51 million target residents). Percent, with 95\% intervals.}\label{tab:rules}
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Rule & Reach & Size\\
+\midrule
+Maryland rule & 80.6 \ci{73.1}{85.0} & 65.5 \ci{59.3}{70.2}\\
+Maryland rule without the redlining clause & 78.6 \ci{71.4}{82.8} & 62.9 \ci{57.2}{67.2}\\
+Grade D alone & 20.6 \ci{13.6}{25.5} & 12.5 \ci{8.0}{16.7}\\
+Federal disadvantaged communities & 80.0 \ci{70.8}{85.2} & 57.1 \ci{49.1}{62.2}\\
+\addlinespace
+Same-size rule: canopy in lowest 50\%,\\ \quad or unemployment over 1.5 times the state rate & 96.0 \ci{93.9}{98.3} & 63.5 \ci{60.9}{67.6}\\
+Short rule: canopy in lowest 30\%,\\ \quad or a housing project & 80.9 \ci{76.6}{87.5} & 31.3 \ci{30.6}{32.2}\\
+\addlinespace
+Same-size rule minus Maryland rule & 15.4 \ci{10.4}{23.9} & $-$2.0 \ci{$-$5.8}{4.0}\\
+Short rule minus Maryland rule & 0.3 \ci{$-$6.8}{12.8} & $-$34.2 \ci{$-$38.6}{$-$28.0}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The rule chosen in the design areas at the same size makes a place eligible if its canopy is in the lower half of the municipality, or if unemployment is over 1.5 times the state rate. In the locked areas it reaches 96.0\% of target residents, 15.4 points more than the Maryland rule \ci{10.4}{23.9}, with a size that is 2.0 points smaller \ci{$-$5.8}{4.0}.
+
+The result does not rest on this wording. Figure~\ref{fig:rules} shows all 6,852 rules. At almost every size, the rules that reach most people contain a canopy clause. The best rule without one, chosen in the design areas at up to 65\% of residents, reaches 86.3\% in the locked areas with a size of 66.9\%. In the 500 other draws of design areas, the chosen rule contained a canopy clause every time. Its gain over the Maryland rule averaged 16.3 points and was never below 10.9. Its size was on average 3.7 points smaller, and at most 3.7 points larger. A redlining clause was part of the chosen rule in 8\% of draws.
+
+\begin{figure}
+\includegraphics[width=\textwidth]{rules}
+\caption{All 6,852 rules with one to three clauses. Each dot is a rule. The dashed line shows what a random choice of residents would reach. Rules were chosen from the left panel only.}\label{fig:rules}
+\end{figure}
+
+A canopy clause can also be used to make eligibility narrower. The short rule (canopy in the lowest 30\%, or a housing project) reaches about as many target residents as the Maryland rule while making 31.3\% of residents eligible instead of 65.5\%, or 8.4 million people instead of 17.6 million. This result is less certain. The interval for the difference in reach runs from $-$6.8 to 12.8 points, and in 29\% of the other draws the corresponding rule either lost more than 3 points of reach or saved less than 20 points of size. The narrower rule also has a cost that the target measure does not show: it covers 36\% of all low-income residents, against 79\% under the Maryland rule. Figure~\ref{fig:map} shows both rules in Dallas, the locked municipality with over 200 block groups whose results are closest to the pooled ones.
+
+\begin{figure}
+\includegraphics[width=\textwidth]{map}
+\caption{Dallas, Texas. Left: block groups in the least tree-shaded quarter. Center and right: block groups made eligible by the Maryland rule and by the short rule. Black outlines: block groups at least half graded D.}\label{fig:map}
+\end{figure}
+
+\subsection{The redlining clause adds little}
+
+Removing the redlining clause from the Maryland rule lowers reach by 2.0 points \ci{1.2}{3.0} and size by 2.6 points \ci{1.2}{4.1}. The clause is only slightly better than chance: the same number of residents drawn at random would add 1.5 points, a difference of 0.5 \ci{0.0}{1.1}. The 0.70 million residents who qualify only through the clause live in places where 22\% are low-income, against 34\% of all residents, and 27\% of them live in the least shaded quarter, close to the 25\% expected for any group.
+
+Wider readings of the statute raise the figure. If a block group counts when 10\% of its area was graded D, the clause adds 3.3 points, and chance 2.4. If any overlap counts, it adds 4.3 points, and chance 3.1. This exceeds the limit of 3 points that our plan set for calling the clause dispensable, so that conclusion holds for the strict reading only. For finding poorly shaded places, grades add nothing to canopy: the area under the curve is 0.880 with canopy rank alone and 0.880 with grade shares added. With grades alone it is 0.594.
+
+Figure~\ref{fig:where} shows the main reason. Grade D land holds 12.5\% of residents and 20.6\% of target residents, so need is more common there. But 51.4\% of target residents live on land that was never graded, and 21.2\% live on C land. A clause about grade D cannot reach either group. And where poor people do live on D land, the other tests find them: 90\% of low-income residents of D land qualify through income, unemployment or a housing project.
+
+\begin{figure}
+\centering\includegraphics[width=.75\textwidth]{where}
+\caption{Where residents of the locked areas live, by HOLC grade of at least half of the block group. Mixed: graded land without a majority grade.}\label{fig:where}
+\end{figure}
+
+\subsection{With fewer places, income and canopy together rank best}
+
+When 20\% of residents can be eligible, expected need reaches 67.9\% of target residents (Figure~\ref{fig:ranking}). Tree Equity Score 2026 reaches 56.7\%, a difference of 11.2 points \ci{3.6}{16.1}. Low canopy alone reaches 61.4\% (difference 6.5 \ci{4.2}{8.3}), low income alone 42.7\%, social vulnerability 33.8\% and HOLC grade 32.2\%. The order at the top holds at 10\% of residents (44.4\% for expected need against 35.8\% for Tree Equity Score) and at 30\% (82.3\% against 71.6\%). Expected need is ahead of Tree Equity Score in 24 of the 26 urban areas.
+
+\begin{figure}
+\centering\includegraphics[width=.8\textwidth]{ranking}
+\caption{Target residents reached when each municipality makes 20\% of residents eligible, by ranking. Bars are 95\% intervals.}\label{fig:ranking}
+\end{figure}
+
+The advantage comes from the two inputs and not from the fitted curve. Ranking by low income within the lowest quarter of canopy, which needs no model, reaches 67.4\%. We tried this simpler version after the locked areas had been opened. The first score in our plan, low income times canopy shortfall, reached 62.9\%, and its lead over Tree Equity Score was not clear (6.2 points \ci{$-$0.6}{10.5}). That planned test failed.
+
+\subsection{Other outcomes and checks}
+
+Table~\ref{tab:checks} repeats the comparisons with other definitions of need and other samples. The same-size rule stays ahead of the Maryland rule for total shade including buildings, for the hottest quarter, for the least shaded half, for residents of color, and when each municipality counts equally. For the canopy gap used by Tree Equity Score, its lead is small and unclear (3.0 points \ci{$-$0.8}{9.6}). It covers fewer low-income residents overall (72.9\% against 78.6\%), because it gives up some well-shaded poor areas.
+
+\begin{table}
+\caption{Checks in the locked areas. Reach in percent. Rules and curve as chosen in the design areas.}\label{tab:checks}
+\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Rules} & \multicolumn{2}{c}{Top 20\%}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+& Mary- & Same & Short & Expected & Tree Equity\\
+& land & size & rule & need & Score\\
+\midrule
+Main definition & 80.6 & 96.0 & 80.9 & 67.9 & 56.7\\
+\addlinespace
+\emph{Other definitions of need}\\
+Least shaded fifth & 81.1 & 96.8 & 85.3 & 72.5 & 60.7\\
+Least shaded third & 80.6 & 95.1 & 72.6 & 60.7 & 51.2\\
+Least shaded half & 81.1 & 91.1 & 57.9 & 48.6 & 42.2\\
+Total shade, buildings included & 79.8 & 94.3 & 74.9 & 62.2 & 62.0\\
+Hottest quarter (surface temperature) & 82.9 & 88.9 & 60.7 & 54.2 & 39.5\\
+Canopy gap to Tree Equity Score goal & 81.8 & 84.8 & 50.1 & 41.7 & 46.1\\
+Residents of color, least shaded quarter & 75.1 & 94.2 & 77.9 & 55.3 & 52.3\\
+All residents, least shaded quarter & 69.0 & 93.3 & 78.1 & 51.4 & 47.6\\
+All low-income residents & 78.6 & 72.9 & 35.8 & 29.5 & 27.1\\
+\addlinespace
+\emph{Other samples}\\
+Canopy from Google imagery only & 81.6 & 95.2 & 79.2 & 65.5 & 54.9\\
+Without the largest city & 78.1 & 95.6 & 81.1 & 68.3 & 57.2\\
+Every municipality counts equally & 77.5 & 93.8 & 77.4 & 65.6 & 49.8\\
+Graded land only & 94.3 & 97.5 & 82.0 & 66.3 & 54.0\\
+Canopy and shade agree & 81.0 & 98.1 & 84.7 & 72.4 & 58.2\\
+Canopy and shade disagree & 78.7 & 86.4 & 63.5 & 47.1 & 50.0\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\noindent Agree: rank correlation of canopy and tree shade within the municipality above 0.6.
+\end{table}
+
+The narrower options are more sensitive. The short rule reaches fewer people than the Maryland rule when need means heat, canopy gap, or a wider band of low shade, as expected for a rule half the size. Expected need does better than Tree Equity Score on heat, about the same on total shade, and worse on canopy gap, which is the quantity that Tree Equity Score is built on. In municipalities where canopy and modeled shade disagree, all gains shrink, and expected need is no better than Tree Equity Score.
+
+Baltimore, the city in our data to which the law applies, was drawn as a design area. There the Maryland rule makes 87.0\% of residents eligible and reaches 92.8\% of target residents. The short rule reaches 75.7\% with 33.1\% eligible.
+
+\subsection{The grades summarized a landscape that already existed}
+
+The 1930s records suggest a second reason why grades sort poorly. Within the same city and grade, areas whose form mentioned trees or woods have 4.1 points more canopy in 2016 than other areas \ci{2.8}{5.3}. The mean is 20.8\%. The estimate is 2.5 points \ci{0.9}{4.1} in areas that were already at least 60\% built up, so it is not only a matter of woods on open land. Areas in one grade thus differed in tree cover before the maps, and the difference is still visible.
+
+At borders between grades, the lower-graded side has 1.88 points less canopy \ci{$-$2.20}{$-$1.58}. When the two sides are set to equal family income and housing age as recorded in the 1930s, 61\% of this gap is left \ci{40}{80}. In the 54 cities not used before, the figure is 56\% \ci{19}{85}. About two-fifths of the border gap therefore goes with differences in the housing and income of the time. Neither result shows what the maps did or did not cause.
+
+\section{Discussion}
+
+\subsection{What the law asks decides whom it reaches}
+
+A tree planting law that asks about income, jobs, housing projects and 1930s grades reaches low-income people without shade mainly because it makes most city residents eligible. Adding a question about trees, and dropping most of the others, raises reach by 15 points at no cost in size. This is the most stable result of the study. It held in held-out cities, in every redraw of the design areas, and for most definitions of need.
+
+The result may look obvious: a rule that asks about trees finds places without them. But the law in force does not ask, and neither do the federal lists that many programs relied on. The size of the loss was unknown, and so was whether social tests could make up for it. They do so only in part: the best rule without canopy, chosen from all combinations, reaches 86\%, at a slightly larger size.
+
+\subsection{What redlining maps can and cannot do in a statute}
+
+Our results do not say that redlining was harmless or that D areas need no trees. Need is more common on D land than elsewhere. The results say that the grade is a weak instrument for sorting whole cities today. The maps cover the city of the 1930s, while half of the people in need live beyond it. The other clauses already cover nine in ten low-income residents of D land. What the grade adds is largely places that are no longer poor. This extends the argument of \citet{mallach2024} from poverty to trees, and gives it a number for a law in force.
+
+There can be reasons for a redlining clause other than targeting. A legislature may want to acknowledge a public wrong, or give standing to communities that were harmed. Those are legitimate aims that reach and size do not measure. If that is the purpose, it would be clearer to state it as repair, with its own funds, than to use the grade as a sign of present need. The Maryland clause does not exclude anyone, since the four tests are alternatives. Its cost is that it spreads a limited budget more widely.
+
+\subsection{Advice for drafting}
+
+Three practical points follow. First, include a canopy test measured within the municipality. Canopy estimates for block groups are free and updated, and any applicant can look them up. Second, decide on size openly. If wide access matters most, canopy in the lower half of the municipality joined by \emph{or} with a high-unemployment test reaches nearly everyone in the target group. If funds are scarce, canopy in the lowest 30\% or a housing project keeps about the same reach as the Maryland rule with half the eligible residents, but leaves out many poor areas with more trees, and is a poor choice if the goal is heat. Third, for ranking applications, low income within the lowest quarter of canopy is as good as a fitted model and easier to explain. Tree Equity Score remains the better guide where the goal is to close canopy gaps against its own targets.
+
+\subsection{Limitations}
+
+The target combines low income and low shade, so rules that ask about canopy are favored by definition. We think this matches the purpose of a planting law, and shade was modeled from other data than most canopy estimates, but the gains would be smaller for other goals, as Table~\ref{tab:checks} shows. We also could not determine whether any local canopy product used the same lidar surveys as the shade model. The main result holds without those products.
+
+Eligibility is not planting. Which organizations apply, who agrees to host a tree, and whether it survives all matter, and we have no data on them. We tested the Maryland criteria in other states' cities and did not evaluate the Maryland program. Available planting space was not considered.
+
+The coding of the statute involves choices. We used five-year data for tracts, a federal list of public housing, and a threshold for grade D. The shade model covers only large urban areas, uses lidar from 2008 to 2022, and disagrees with canopy in some cities. Income figures for block groups are survey estimates with error. The amendment to our plan was made after the design results, though before the locked analysis. Finally, the appraisers' records are partial. Few forms mention trees, they were written by people who linked trees to white and wealthy residents, and they cannot tell us how much canopy each area had.
+
+\section{Conclusion}
+
+Laws have begun to use redlining maps to decide where trees are planted. In cities with such maps, a rule modeled on Maryland's would make two-thirds of residents eligible and miss one in five low-income residents of the least shaded neighborhoods. A rule of the same size with one question about canopy would miss one in twenty-five. The redlining clause adds two to four points, little more than chance, because half of the people in need live where the maps never reached. The maps are evidence of how cities were judged and by whom. To decide where shade is missing now, a law should ask about the trees.
+
+\section*{Data availability}
+All data are public. Code, plans and derived tables are in a public repository (link withheld for review).
+
+\bibliography{refs,other}
+\end{document}

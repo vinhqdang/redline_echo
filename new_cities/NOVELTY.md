@@ -1,7 +1,7 @@
 # What is already published, checked 22 December 2026
 
 Searched OpenAlex (259 records in eight queries, screened by title and abstract), papers citing Locke et al. 2021 (400),
-Walker et al. 2024 (6) and Markley 2024 (17, screened by keyword), and the web. Most items were read as abstracts only.
+Walker et al. 2024 (6) and Mallach 2024 (17, screened by keyword), and the web. Most items were read as abstracts only.
 
 | Our piece | Closest work | What is left |
 |---|---|---|
