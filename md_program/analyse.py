@@ -116,24 +116,24 @@ def shares():
             z = d[v].astype(float)
             put("redlining test", nm + ": " + v, np.nansum(z * w) / w[z.notna()].sum())
     # rules fixed earlier, and canopy alone at the size of the map
-    s = d[ok].reset_index(drop=True)
-    P, T, t = s["pop"].to_numpy(float), s.target.to_numpy(float), s.groupby("tract10")
-    R = pd.read_csv("md_program/tracts.csv", dtype={"geoid": str}).set_index("geoid").unemp.reindex(s.tract10).to_numpy()
-    size = P[s.on2021 == 1].sum() / P.sum()
-    rules = {"official map": s.on2021 == 1, "canopy lowest 50% or high unemployment": (s.r_canopy <= .5) | (R > 1.5 * STATE_U), "canopy lowest 30% or public housing": (s.r_canopy <= .3) | (s.hud == 1),
-             "canopy alone, size of the map": s.r_canopy <= size}
-    u2, un2 = pd.factorize(s.tract10)
-    C2 = np.array([np.bincount(r.integers(0, len(un2), len(un2)), minlength=len(un2)) for _ in range(DRAWS)])
-    f = lambda m, x: 100 * (C2 @ np.bincount(u2, m * x, len(un2))) / (C2 @ np.bincount(u2, x, len(un2)))
-    b0 = f(rules["official map"].to_numpy(), T)
-    for nm, m in rules.items():
-        m = np.asarray(m)
-        z = f(m, T)
-        put("rules in Maryland", nm + ": reach", 100 * m @ T / T.sum(), *np.percentile(z, [2.5, 97.5]))
-        put("rules in Maryland", nm + ": size", 100 * m @ P / P.sum())
-        put("rules in Maryland", nm + ": reach minus official map", 100 * m @ T / T.sum() - 100 * rules["official map"] @ T / T.sum(), *np.percentile(z - b0, [2.5, 97.5]))
-        for v in ("trees", "sites"):
-            put("rules in Maryland", nm + f": program {v} on land it makes eligible", 100 * s[v][m].sum() / s[v].sum(), n=int(s[v].sum()))
+    for part, s, tcol in (("rules, Baltimore, shade", d[ok].reset_index(drop=True), "dark"), ("rules, State, heat", d[d.heat.notna()].reset_index(drop=True), "hot")):
+        P, T = s["pop"].to_numpy(float), (s["pop"] * s.lowinc.fillna(0) * s[tcol].astype(float)).to_numpy(float)
+        R = pd.read_csv("md_program/tracts.csv", dtype={"geoid": str}).set_index("geoid").unemp.reindex(s.tract10).to_numpy()
+        size = P[s.on2021 == 1].sum() / P.sum()
+        rules = {"official map": s.on2021 == 1, "canopy lowest 50% or high unemployment": (s.r_canopy <= .5) | (R > 1.5 * STATE_U), "canopy lowest 30% or public housing": (s.r_canopy <= .3) | (s.hud == 1),
+                 "canopy alone, size of the map": s.r_canopy <= size}
+        u2, un2 = pd.factorize(s.tract10)
+        C2 = np.array([np.bincount(r.integers(0, len(un2), len(un2)), minlength=len(un2)) for _ in range(DRAWS)])
+        f = lambda m, x: 100 * (C2 @ np.bincount(u2, m * x, len(un2))) / (C2 @ np.bincount(u2, x, len(un2)))
+        b0 = f(rules["official map"].to_numpy(), T)
+        for nm, m in rules.items():
+            m = np.asarray(m)
+            z = f(m, T)
+            put(part, nm + ": reach", 100 * m @ T / T.sum(), *np.percentile(z, [2.5, 97.5]))
+            put(part, nm + ": size", 100 * m @ P / P.sum())
+            put(part, nm + ": reach minus official map", 100 * m @ T / T.sum() - 100 * rules["official map"] @ T / T.sum(), *np.percentile(z - b0, [2.5, 97.5]))
+            for v in ("trees", "sites"):
+                put(part, nm + f": program {v} on land it makes eligible", 100 * s[v][m].sum() / s[v].sum(), n=int(s[v].sum()))
 
 
 if __name__ == "__main__":

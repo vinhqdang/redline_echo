@@ -54,3 +54,10 @@ for Baltimore City, Prince George's, Montgomery and the rest shown one by one.
 Records cover 22,012 of the trees credited to the Trust, while the dashboard total through mid-2026 is 54,897, so later plantings are missing.
 Reporting is by grantees and some points are addresses. Eligibility is by tract, so a planting near a line may be coded wrongly. Planting is not
 survival. Large projects dominate tree counts.
+
+## Added after the data were joined and before any result was computed
+
+- The official map holds 777 shapes for 717 tracts; repeated shapes were merged.
+- Modeled shade exists only for Baltimore City. Shade measures in 2 and the shade target in 4 therefore describe Baltimore City only. For the whole
+  State, question 4 is also answered with heat: low-income residents of the hottest quarter of their county. Heat comes from satellites and is not
+  derived from canopy.
