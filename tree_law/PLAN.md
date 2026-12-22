@@ -73,3 +73,28 @@ Whatever fails is reported as failed. No second choice of rule after the locked 
 The target includes low income and shade, so a rule that asks about income and trees is favoured by design. That is the
 stated purpose of the law, and shade is measured by another instrument, but the size of the gain depends on this choice.
 Shade data are from 2008-2022. Eligibility is not planting. HUD's list is narrower than the State's housing project definition.
+
+---
+
+# Amendment, after the design areas and before the locked areas were opened
+
+What the design areas showed (26 urban areas, 28.9 million residents): the Maryland rule makes 64% of residents eligible
+and reaches 79% of target residents. At that size many rules reach over 95%, so "largest reach at the same size" (test 1)
+picks between near-equal rules and says little. The first score (test 2) was ahead of Tree Equity Score 2026 by 12 points but
+the interval included zero. Both original tests stay and are reported. Two are added.
+
+**1b. Same reach, fewest people eligible.** Smallest rule in design areas that reaches at least as many target residents as the
+Maryland rule; among rules within 2 points of the smallest size, the one with fewest clauses. This gives: *a housing project, or
+canopy in the lowest 30% of the municipality* (design: reach 80.5, size 31.7). In words, it is the Maryland rule with the income, unemployment
+and redlining tests replaced by one test of trees. It holds in locked areas if size is at least 20 points smaller, interval
+excluding zero, and reach is no more than 3 points lower.
+
+**2b. Expected need.** Score = share below 200% of poverty times the chance that the block group is in the least shaded
+quarter, given its canopy rank in the municipality. The chance comes from a logistic curve (cubic spline, 5 knots) fitted to
+design areas. Ten versions (logistic or boosted trees; adding canopy level, goal, heat, HOLC shares) were compared by
+13-fold cross-validation over urban areas. All were within 1 point of each other, so the simplest was taken (70.4 at 20%; Tree
+Equity Score 53.0). It holds in locked areas if it reaches more than **every** comparator at 20%, all intervals above zero.
+
+**Grade as information.** The same curve with and without HOLC shares, fitted in design areas, scored in locked areas (area under the curve).
+
+The headline claim needs 1b, 2b and original test 3. The locked areas are opened once, with this text already public.
