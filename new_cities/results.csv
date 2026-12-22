@@ -1,0 +1,16 @@
+outcome,cities,quantity,estimate,lo,hi,borders,n_cities
+canopy,new cities,raw gap,-1.4342,-1.7484,-1.1019,1702,54
+canopy,new cities,gap at equal income and age,-0.7992,-1.3103,-0.2391,1702,54
+canopy,new cities,share left,0.5573,0.1928,0.8512,1702,54
+canopy,first set,raw gap,-2.4032,-2.9094,-1.9219,1422,52
+canopy,first set,gap at equal income and age,-1.4836,-2.3365,-0.6423,1422,52
+canopy,first set,share left,0.6174,0.2878,0.9089,1422,52
+canopy,together,raw gap,-1.8814,-2.2041,-1.5785,3124,106
+canopy,together,gap at equal income and age,-1.1449,-1.6147,-0.6906,3124,106
+canopy,together,share left,0.6085,0.3997,0.8043,3124,106
+lst,first set,raw gap,0.3652,0.2797,0.4376,1421,52
+lst,first set,gap at equal income and age,0.1990,0.0711,0.3117,1421,52
+lst,first set,share left,0.5449,0.2198,0.7868,1421,52
+lst,together,raw gap,0.3652,0.2797,0.4376,1421,52
+lst,together,gap at equal income and age,0.1990,0.0711,0.3117,1421,52
+lst,together,share left,0.5449,0.2198,0.7868,1421,52
