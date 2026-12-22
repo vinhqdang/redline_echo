@@ -1,0 +1,465 @@
+state,city,label,layout,code
+AL,Birmingham,A1,1937,2
+AL,Birmingham,A2,1937,2
+AL,Birmingham,A3,1937,2
+AL,Birmingham,B1,1937,0
+AL,Birmingham,B12,1937,0
+AL,Birmingham,B5,1937,2
+AL,Birmingham,B7,1937,0
+AL,Mobile,D6,older,0
+AL,Montgomery,A1,older,3
+AL,Montgomery,A2,older,3
+AL,Montgomery,B1,older,3
+AL,Montgomery,B2,older,3
+AL,Montgomery,C1,older,3
+AL,Montgomery,C3,older,3
+AL,Montgomery,C4,older,3
+AL,Montgomery,C5,older,3
+AL,Montgomery,C6,older,3
+AL,Montgomery,D3,older,3
+AL,Montgomery,D5,older,3
+AL,Montgomery,D6,older,3
+AL,Montgomery,D7,older,3
+CA,Oakland,A1,older,2
+CA,Oakland,A10,older,0
+CA,Oakland,A2,older,0
+CA,Oakland,A3,older,1
+CA,Oakland,A5,older,2
+CA,Oakland,A6,older,1
+CA,Oakland,A7,older,1
+CA,Oakland,B12,older,2
+CA,Oakland,B13,older,1
+CA,Oakland,B14,older,1
+CA,Oakland,B15,older,2
+CA,Oakland,B17,older,1
+CA,Oakland,B38,older,0
+CA,Oakland,B42,older,1
+CA,Oakland,B43,older,0
+CA,Oakland,B7,older,2
+CA,Oakland,B9,older,1
+CA,Oakland,C10,older,1
+CA,Oakland,C13,older,1
+CA,Oakland,C16,older,1
+CA,Sacramento,B1,1937,1
+CA,Sacramento,B10,1937,0
+CA,San Jose,A1,older,0
+CA,San Jose,B2,older,0
+CA,San Jose,C1,older,0
+CA,San Jose,C7,older,0
+CA,San Jose,D1,older,0
+CA,San Jose,D6,older,0
+CA,San Jose,D8,older,0
+CA,Stockton,B12,1937,1
+CA,Stockton,B13,1937,1
+CA,Stockton,B4,1937,1
+CA,Stockton,C1,1937,0
+CA,Stockton,D1,1937,1
+CO,Denver,A1,1937,2
+CO,Denver,A4,1937,2
+CO,Denver,B7,1937,1
+CT,Bridgeport and Fairfield,A1,older,2
+CT,Bridgeport and Fairfield,A2,older,1
+CT,Bridgeport and Fairfield,A3,older,1
+CT,Bridgeport and Fairfield,A4,older,1
+CT,Bridgeport and Fairfield,A5,older,1
+CT,Bridgeport and Fairfield,B10,older,3
+CT,Bridgeport and Fairfield,B12,older,1
+CT,Bridgeport and Fairfield,B14,older,1
+CT,Bridgeport and Fairfield,B16,older,1
+CT,Bridgeport and Fairfield,B17,older,1
+CT,Bridgeport and Fairfield,B2,older,1
+CT,Bridgeport and Fairfield,B3,older,1
+CT,Bridgeport and Fairfield,B4,older,1
+CT,Bridgeport and Fairfield,B5,older,1
+CT,Bridgeport and Fairfield,B9,older,1
+CT,Bridgeport and Fairfield,C1,older,1
+CT,Bridgeport and Fairfield,C15,older,3
+CT,Hartford,A1,1937,1
+CT,Hartford,A4,1937,1
+CT,Hartford,A5,1937,1
+CT,Hartford,A6,1937,1
+CT,Hartford,A7,1937,1
+CT,Hartford,A8,1937,2
+CT,Hartford,B1,1937,1
+CT,Hartford,C1,1937,1
+CT,Hartford,C10,1937,1
+CT,Hartford,C2,1937,1
+CT,New Britain,A1,older,2
+CT,New Britain,A2,older,2
+CT,New Haven,A1,older,2
+CT,New Haven,A2,older,2
+CT,New Haven,A3,older,2
+CT,New Haven,A4,older,2
+CT,New Haven,A6,older,1
+CT,New Haven,A7,older,1
+CT,New Haven,A8,older,1
+CT,New Haven,B10,older,1
+CT,New Haven,B2,older,1
+CT,New Haven,B4,older,1
+CT,New Haven,B6,older,1
+CT,New Haven,B8,older,1
+CT,New Haven,B9,older,1
+CT,New Haven,C1,older,1
+CT,New Haven,C12,older,3
+CT,New Haven,C14,older,1
+CT,New Haven,C16,older,1
+CT,New Haven,C18,older,1
+CT,New Haven,C20,older,1
+CT,New Haven,C5,older,1
+CT,New Haven,C7,older,1
+CT,New Haven,C8,older,1
+CT,New Haven,D4,older,1
+CT,New Haven,D7,older,1
+CT,"Stamford, Darien, and New Canaan",A2,older,1
+CT,"Stamford, Darien, and New Canaan",A3,older,1
+CT,"Stamford, Darien, and New Canaan",A5,older,1
+CT,"Stamford, Darien, and New Canaan",A6,older,1
+CT,"Stamford, Darien, and New Canaan",A7,older,1
+CT,"Stamford, Darien, and New Canaan",A8,older,1
+CT,"Stamford, Darien, and New Canaan",B1,older,1
+CT,"Stamford, Darien, and New Canaan",B10,older,1
+CT,"Stamford, Darien, and New Canaan",B2,older,1
+CT,"Stamford, Darien, and New Canaan",B4,older,1
+CT,"Stamford, Darien, and New Canaan",B5,older,1
+CT,"Stamford, Darien, and New Canaan",B6,older,1
+CT,"Stamford, Darien, and New Canaan",B7,older,1
+CT,"Stamford, Darien, and New Canaan",B8,older,1
+CT,"Stamford, Darien, and New Canaan",B9,older,1
+CT,"Stamford, Darien, and New Canaan",C1,older,1
+CT,"Stamford, Darien, and New Canaan",C2,older,1
+CT,"Stamford, Darien, and New Canaan",C6,older,1
+CT,"Stamford, Darien, and New Canaan",D3,older,1
+CT,Waterbury,A1,older,2
+CT,Waterbury,B3,older,2
+CT,Waterbury,B4,older,2
+CT,Waterbury,B5,older,2
+FL,Miami,A1,1937,2
+FL,Miami,A15,1937,2
+FL,Miami,B15,1937,2
+FL,Miami,C4,1937,0
+FL,Miami,D9,1937,0
+GA,Atlanta,A1,1937,1
+GA,Atlanta,A2,1937,1
+GA,Atlanta,A3,1937,1
+GA,Atlanta,A4,1937,1
+GA,Atlanta,A5,1937,1
+GA,Atlanta,A6,1937,1
+GA,Atlanta,A7,1937,1
+GA,Atlanta,A8,1937,1
+GA,Atlanta,A9,1937,1
+GA,Atlanta,B12,1937,0
+GA,Atlanta,B14,1937,1
+GA,Atlanta,B15,1937,1
+GA,Atlanta,B16,1937,1
+GA,Atlanta,B17,1937,1
+GA,Atlanta,B18,1937,1
+GA,Atlanta,B19,1937,1
+GA,Atlanta,B20,1937,1
+GA,Atlanta,B22,1937,1
+GA,Atlanta,B26,1937,1
+GA,Atlanta,B27,1937,1
+GA,Atlanta,B28,1937,1
+GA,Atlanta,B3,1937,1
+GA,Atlanta,B5,1937,1
+GA,Atlanta,B6,1937,1
+GA,Atlanta,B8,1937,1
+GA,Atlanta,C1,1937,1
+GA,Atlanta,C17,1937,1
+GA,Atlanta,C19,1937,2
+GA,Atlanta,C2,1937,1
+GA,Atlanta,C22,1937,0
+GA,Atlanta,C3,1937,3
+GA,Atlanta,C4,1937,1
+GA,Atlanta,C5,1937,1
+GA,Atlanta,C9,1937,0
+GA,Augusta,A1,older,3
+GA,Augusta,B1,older,1
+GA,Augusta,B4,older,3
+GA,Columbus,A1,older,2
+GA,Columbus,A2,older,2
+GA,Columbus,A3,older,2
+GA,Columbus,A4,older,2
+GA,Columbus,C8,older,0
+GA,Columbus,C9,older,0
+GA,Macon,C1,older,0
+GA,Macon,C2,older,0
+GA,Macon,C3,older,0
+IL,Aurora,A1,1937,1
+IL,Aurora,C2,1937,1
+IL,Decatur,A1,older,1
+IL,Decatur,A2,older,1
+IL,Decatur,B5,older,1
+IL,Joliet,A1,older,1
+IL,Joliet,B6,older,1
+IL,Joliet,C7,older,1
+IL,Joliet,C8,older,0
+IL,Peoria,B1,1937,2
+IL,Peoria,C3,1937,0
+IL,Peoria,C4,1937,0
+IL,Rockford,A2,1937,1
+IL,Rockford,A3,1937,1
+IL,Rockford,A6,1937,1
+IL,Rockford,B6,1937,1
+IN,Evansville,B1,older,0
+IN,Fort Wayne,A2,older,1
+IN,Fort Wayne,A4,older,1
+IN,Fort Wayne,A5,older,1
+IN,Fort Wayne,B15,older,1
+IN,Fort Wayne,B3,older,1
+IN,Fort Wayne,B8,older,1
+IN,Fort Wayne,C10,older,1
+IN,Fort Wayne,C16,older,1
+IN,Fort Wayne,C4,older,1
+IN,Indianapolis,A2,older,1
+IN,Indianapolis,B14,older,1
+IN,Indianapolis,C14,older,0
+IN,Indianapolis,C15,older,0
+IN,Indianapolis,C2,older,0
+IN,Indianapolis,C8,older,1
+IN,Indianapolis,D15,older,0
+IN,Indianapolis,D6,older,0
+IN,South Bend,A3,older,0
+IN,Terre Haute,A1,1937,1
+IN,Terre Haute,A2,1937,3
+IN,Terre Haute,A3,1937,1
+IN,Terre Haute,B1,1937,0
+KS,Wichita,B5,older,0
+KS,Wichita,C4,older,0
+MA,Belmont,B5,1937,0
+MA,Belmont,B6,1937,0
+MA,Boston,C13,1937,0
+MA,Boston,C14,1937,0
+MA,Boston,C16,1937,0
+MA,Brockton,A1,older,2
+MA,Brockton,A2,older,0
+MA,Brockton,B1,older,1
+MA,Brockton,B2,older,1
+MA,Brockton,B3,older,1
+MA,Brockton,C10,older,0
+MA,Brockton,C3,older,0
+MA,Brockton,C4,older,1
+MA,Brookline,B1,1937,1
+MA,Dedham,B1,1937,1
+MA,Haverhill,C2,older,0
+MA,Lawrence,B4,older,1
+MA,Lawrence,C2,older,0
+MA,Lexington,A2,1937,1
+MA,Lexington,A4,1937,1
+MA,Lexington,B4,1937,1
+MA,Needham,B3,1937,1
+MA,Newton,B3,1937,0
+MD,Baltimore,B2,older,1
+MI,Battle Creek,C2,older,0
+MI,Battle Creek,D7,older,0
+MI,Flint,B2,older,0
+MI,Grand Rapids,A1,1937,1
+MI,Grand Rapids,A3,1937,1
+MI,Grand Rapids,A5,1937,1
+MI,Grand Rapids,A6,1937,1
+MI,Grand Rapids,B12,1937,1
+MI,Grand Rapids,B15,1937,1
+MI,Grand Rapids,B16,1937,1
+MI,Grand Rapids,B20,1937,1
+MI,Grand Rapids,C15,1937,1
+MI,Grand Rapids,C16,1937,1
+MI,Grand Rapids,C21,1937,1
+MI,Kalamazoo,A1,older,1
+MI,Kalamazoo,D2,older,0
+MI,Pontiac,B5,older,1
+MI,Saginaw,B4,older,0
+MO,Springfield,C10,1937,0
+NC,Asheville,A2,older,0
+NC,Asheville,A3,older,0
+NC,Asheville,B4,older,0
+NC,Durham,C3,older,0
+NC,Greensboro,B2,older,0
+NC,Greensboro,B3,older,0
+NH,Manchester,B1,older,1
+NH,Manchester,C1,older,1
+NH,Manchester,C11,older,0
+NH,Manchester,C2,older,1
+NH,Manchester,D9,older,0
+NJ,Camden,A1,older,2
+NJ,Camden,A2,older,2
+NJ,Camden,A4,older,2
+NJ,Perth Amboy,A1,older,1
+NJ,Perth Amboy,B1,older,1
+NJ,Perth Amboy,B2,older,1
+NY,Albany,C7,1937,0
+NY,Brooklyn,A1,1937,2
+NY,Brooklyn,B11,1937,1
+NY,Brooklyn,B12,1937,2
+NY,Brooklyn,B13,1937,1
+NY,Brooklyn,B17,1937,1
+NY,Brooklyn,B7,1937,1
+NY,Brooklyn,B8,1937,1
+NY,Brooklyn,C21,1937,0
+NY,Buffalo,A1,older,2
+NY,Buffalo,A2,older,2
+NY,Buffalo,A6,older,2
+NY,Buffalo,B4,older,0
+NY,Elmira,A1,1937,2
+NY,Elmira,B2,1937,1
+NY,Elmira,B4,1937,1
+NY,Elmira,B5,1937,1
+NY,Jamestown,A1,older,2
+NY,Jamestown,A2,older,2
+NY,Jamestown,A3,older,2
+NY,Niagara Falls,B4,older,1
+NY,Niagara Falls,B6,older,1
+NY,Niagara Falls,B7,older,1
+NY,Niagara Falls,D1,older,3
+NY,Niagara Falls,D2,older,3
+NY,Queens,B12,1937,1
+NY,Queens,B14,1937,1
+NY,Queens,C55,1937,0
+NY,Queens,C56,1937,0
+NY,Queens,C57,1937,0
+NY,Queens,C58,1937,0
+NY,Queens,C59,1937,0
+NY,Schenectady,A1,1937,1
+NY,Schenectady,A2,1937,1
+NY,Schenectady,B1,1937,1
+NY,Schenectady,B3,1937,1
+NY,Schenectady,B4,1937,1
+NY,Schenectady,C7,1937,1
+NY,Staten Island,A1,1937,1
+NY,Staten Island,A3,1937,1
+NY,Staten Island,B1,1937,0
+NY,Staten Island,B12,1937,1
+NY,Staten Island,B15,1937,1
+NY,Staten Island,B3,1937,0
+NY,Staten Island,B5,1937,1
+NY,Staten Island,B6,1937,0
+NY,Staten Island,B8,1937,1
+NY,Staten Island,B9,1937,1
+NY,Staten Island,C12,1937,1
+NY,Staten Island,C21,1937,1
+NY,Staten Island,C22,1937,1
+NY,Staten Island,C23,1937,3
+NY,Staten Island,C3,1937,1
+NY,Staten Island,C5,1937,0
+NY,Staten Island,C6,1937,0
+NY,Staten Island,C7,1937,1
+NY,Staten Island,D10,1937,0
+NY,Staten Island,D11,1937,3
+NY,Staten Island,D12,1937,0
+NY,Staten Island,D13,1937,0
+NY,Staten Island,D17,1937,1
+NY,Staten Island,D7,1937,0
+NY,Staten Island,D9,1937,0
+NY,Troy,B1,1937,2
+NY,Troy,B10,1937,1
+NY,Troy,B11,1937,1
+NY,Troy,B5,1937,1
+NY,Troy,B6,1937,1
+NY,Troy,B7,1937,1
+NY,Troy,B9,1937,1
+NY,Troy,C9,1937,1
+OH,Canton,B2,1937,1
+OH,Dayton,A3,older,1
+OH,Dayton,A4,older,1
+OH,Dayton,A5,older,1
+OH,Dayton,A7,older,1
+OH,Dayton,B11,older,1
+OH,Dayton,C14,older,1
+OH,Dayton,C7,older,1
+OH,Lorain,B2,older,2
+OH,Lorain,D5,older,1
+OH,Toledo,A1,1937,1
+OH,Toledo,A3,1937,2
+OH,Toledo,A6,1937,0
+OH,Toledo,A9,1937,1
+OH,Toledo,B11,1937,1
+OH,Toledo,B13,1937,1
+OH,Toledo,B22,1937,1
+OH,Toledo,C1,1937,1
+OH,Warren,A1,older,1
+OH,Warren,B2,older,1
+OH,Warren,B4,older,0
+OH,Warren,B5,older,1
+OH,Warren,B6,older,1
+OH,Warren,C1,older,1
+OH,Warren,C2,older,0
+OH,Youngstown,A2,1937,0
+OH,Youngstown,A4,1937,1
+OH,Youngstown,B3,1937,2
+OH,Youngstown,C11,1937,0
+OH,Youngstown,C12,1937,1
+OH,Youngstown,D6,1937,0
+OR,Portland,A11,1937,1
+OR,Portland,A14,1937,1
+OR,Portland,A4,1937,1
+OR,Portland,A8,1937,1
+OR,Portland,B19,1937,0
+OR,Portland,B25,1937,1
+OR,Portland,B28,1937,1
+OR,Portland,B9,1937,1
+PA,Erie,B7,older,0
+PA,Erie,C13,older,0
+PA,Johnstown,C6,older,0
+PA,New Castle,A1,older,1
+PA,Philadelphia,A5,older,1
+PA,Philadelphia,B1,older,1
+PA,Philadelphia,B19,older,0
+PA,Philadelphia,B3,older,0
+PA,Philadelphia,D21,older,0
+PA,Pittsburgh,B16,older,0
+PA,Pittsburgh,B23,older,1
+SC,Columbia,A1,1937,2
+SC,Columbia,A2,1937,3
+SC,Columbia,A3,1937,1
+SC,Columbia,A4,1937,3
+SC,Columbia,A5,1937,1
+SC,Columbia,A6,1937,3
+SC,Columbia,B2,1937,1
+SC,Columbia,B4,1937,1
+SC,Columbia,B5,1937,1
+SC,Columbia,B6,1937,0
+SC,Columbia,C1,1937,1
+SC,Columbia,C5,1937,0
+SC,Columbia,D3,1937,0
+TX,Dallas,A2,1937,1
+TX,Dallas,A7,1937,2
+TX,Dallas,A8,1937,2
+TX,Dallas,C11,1937,0
+TX,Dallas,C2,1937,0
+TX,Dallas,C5,1937,0
+TX,Dallas,C9,1937,0
+VA,Richmond,A6,older,1
+VA,Richmond,B1,older,1
+VA,Richmond,B2,older,1
+VA,Richmond,B3,older,1
+VA,Richmond,B8,older,1
+VA,Richmond,B9,older,1
+VA,Richmond,D3,older,1
+VA,Richmond,D4,older,0
+VA,Roanoke,C1,older,0
+VA,Roanoke,C7,older,0
+VA,Roanoke,C8,older,0
+VA,Roanoke,D4,older,0
+WA,Spokane,A6,1937,2
+WA,Spokane,A8,1937,2
+WA,Spokane,B10,1937,2
+WA,Spokane,B11,1937,2
+WA,Spokane,C2,1937,1
+WA,Spokane,D7,1937,0
+WA,Tacoma,C22,1937,0
+WI,Kenosha,B4,1937,0
+WI,Kenosha,C5,1937,0
+WI,Kenosha,C7,1937,1
+WI,Madison,A4,older,0
+WI,Madison,C11,older,0
+WI,Madison,C12,older,0
+WI,Oshkosh,B1,1937,1
+WI,Oshkosh,C4,1937,0
+WI,Racine,B3,1937,1
+WI,Racine,B4,1937,0
+WI,Racine,B8,1937,1
+WV,Charleston,B4,1937,1
+WV,Charleston,B7,1937,1
+WV,Huntington,A1,1937,1
+WV,Huntington,A7,1937,1
+WV,Wheeling,A1,1937,0
+WV,Wheeling,B3,1937,0
+WV,Wheeling,C9,1937,0
