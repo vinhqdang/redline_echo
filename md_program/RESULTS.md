@@ -1,6 +1,6 @@
 # Results: Maryland's eligibility map and planting program
 
-Follows `PLAN.md`. Order: `fetch.py`, `build.py`, `analyse.py`, `space.py`, `checks.py`, `figures.py`. Point records stay in `data/` (not in git).
+Follows `PLAN.md`. Order: `fetch.py`, `build.py`, `analyse.py`, `space.py`, `checks.py`, `housing.py`, `names.py`, `figures.py` (`ways.py` holds what the comparisons share). Point records stay in `data/` (not in git).
 Records are only read: the State's service would also accept edits.
 
 **Corrections.** 18 program records entered twice (693 trees) are now dropped. Surface temperature is relative to each urban area, so results on
@@ -41,3 +41,15 @@ Maryland's tests on four of five measures and level on one; ahead of Tree Equity
 
 **A version with thresholds** (tried last, not tested elsewhere): the law's tests with unemployment at 1.5 times the lowest qualifying rate, or the
 least canopy quarter of tracts, covers 46% of residents and reaches 11.8 points more low-income residents of hot places than the map.
+
+**The fourth test** (`housing.py`, `housing.csv`). The tract map leaves out housing projects, which the State shows as points. An earlier version of the
+paper tested federal public housing only and called the omission small; that was wrong. With the State's 836 multifamily sites as well, land within
+250 / 500 m raises the map's reach among low-income residents of hot places from 70.5 to 73.2 / 77.6% and the size from 48.3 to 49.9 / 53.1%.
+
+**Same share per county** (added last). If every county keeps its share of eligible residents, the equal-weight ranking leads the map by 10.7 to 18.3
+points among low-income residents of hot places (three definitions of hot, with and without housing), and by 3.5 to 4.0 among all low-income residents;
+Tree Equity Score by 3.4 to 4.6 and about 3. Baltimore City keeps 93% of its low-income residents eligible (map: 95%). In the 51 other urban areas the
+same version is ahead of Maryland's tests on five of five measures; against Tree Equity Score ahead on three, level on one, behind on one.
+
+**Planned rates.** The plan named trees and sites per 1,000 residents. On that scale no jump is clear (2.9 [-5.8, 11.2]; 0.9 [-0.3, 1.9]). The inverse
+hyperbolic sine, on which both rise, was not planned.

@@ -3,6 +3,8 @@ map check,tracts where the official map agrees with the two tests and redlining,
 "jump, both tests","any program planting, points, bandwidth x0.5",12.9100,-7.3760,33.6493,377.0000
 "jump, both tests","any program planting, points",12.8384,-1.8755,28.3062,718.0000
 "jump, both tests","any program planting, points, bandwidth x2",13.0201,0.4906,23.7839,1219.0000
+"jump, both tests","trees per 1,000",2.8982,-5.8033,11.1788,545.0000
+"jump, both tests","sites per 1,000",0.8513,-0.2516,1.8629,509.0000
 "jump, both tests","trees per 1,000 (asinh), bandwidth x0.5",0.4575,-0.0857,1.0098,347.0000
 "jump, both tests","trees per 1,000 (asinh)",0.4859,0.0678,0.9078,658.0000
 "jump, both tests","trees per 1,000 (asinh), bandwidth x2",0.5085,0.1868,0.8398,1139.0000
@@ -16,6 +18,8 @@ map check,tracts where the official map agrees with the two tests and redlining,
 "jump, income test","any program planting, points, bandwidth x0.5",7.7383,-34.3044,44.0675,76.0000
 "jump, income test","any program planting, points",5.5591,-21.0170,33.2922,134.0000
 "jump, income test","any program planting, points, bandwidth x2",7.1190,-15.1796,27.4025,239.0000
+"jump, income test","trees per 1,000",5.3830,-5.1049,18.4699,127.0000
+"jump, income test","sites per 1,000",-0.0487,-0.3892,0.3892,104.0000
 "jump, income test","trees per 1,000 (asinh), bandwidth x0.5",0.3571,-0.9528,1.6224,78.0000
 "jump, income test","trees per 1,000 (asinh)",0.3220,-0.5651,1.2180,134.0000
 "jump, income test","trees per 1,000 (asinh), bandwidth x2",0.3583,-0.3832,0.9687,241.0000
@@ -29,6 +33,8 @@ map check,tracts where the official map agrees with the two tests and redlining,
 "jump, unemployment test","any program planting, points, bandwidth x0.5",16.5073,-13.6914,44.6739,218.0000
 "jump, unemployment test","any program planting, points",16.8469,-2.2593,39.9285,422.0000
 "jump, unemployment test","any program planting, points, bandwidth x2",14.8057,-1.1979,30.3198,760.0000
+"jump, unemployment test","trees per 1,000",3.0541,-7.9064,13.6134,345.0000
+"jump, unemployment test","sites per 1,000",1.4641,-0.0296,3.0930,354.0000
 "jump, unemployment test","trees per 1,000 (asinh), bandwidth x0.5",0.5173,-0.1764,1.1486,223.0000
 "jump, unemployment test","trees per 1,000 (asinh)",0.5856,0.0964,1.1375,438.0000
 "jump, unemployment test","trees per 1,000 (asinh), bandwidth x2",0.5659,0.1648,0.9836,768.0000

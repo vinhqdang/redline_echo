@@ -9,7 +9,8 @@ residents, all residents of the least shaded quarter. The same three with the ho
 Changed after the first run (commit db0e2ce). 1. The State makes only the D land eligible and not its tract, so D now counts by area; the first
 run counted whole tracts. 2. The law chooses tracts, the ranking chose block groups, which are finer. The main comparison now ranks tracts on
 canopy and on the tract median income that Maryland's income test uses; the comparison of block groups is kept, with the first correction.
-Washington, D.C. is not in these data.
+3. Added last: every municipality keeps the share of residents it has
+under Maryland's tests. Washington, D.C. is not in these data.
 """
 import numpy as np
 import pandas as pd
@@ -54,6 +55,20 @@ C = np.array([np.bincount(g.integers(0, len(un), len(un)), minlength=len(un)) fo
 f = lambda m, x: 100 * (C @ np.bincount(u, m * x, len(un))) / (C @ np.bincount(u, x, len(un)))
 out = []
 print("urban areas", len(un), "municipalities", d.muni.nunique(), "residents, million", round(P.sum() / 1e6, 1), "size", round(100 * size, 1))
+# the version found last in Maryland: every municipality keeps the share of residents it has under Maryland's tests
+tie = np.random.default_rng(3).random(len(p))
+
+
+def by_muni(z):
+    out = np.zeros(len(p))
+    want = pd.Series(P * law).groupby(d.muni.to_numpy()).sum()
+    for g, i in T.reset_index(drop=True).groupby("muni").indices.items():
+        i = i[np.lexsort((tie[i], z[i]))]
+        out[i] = np.clip((want[g] - (np.cumsum(p[i]) - p[i])) / np.maximum(p[i], 1), 0, 1)
+    return out[v]
+
+
+units["tracts, same share per municipality"] = {"Maryland's tests": law, "Tree Equity Score": by_muni(q["tes"]), "low canopy": by_muni(q["canopy"]), "low income": by_muni(q["income"]), "equal weight": by_muni(q["income"] + q["canopy"])}
 for unit, ways in units.items():
     for k, m in ways.items():
         out.append((unit, "all", "size", k, "reach", 100 * m @ P / P.sum(), np.nan, np.nan))

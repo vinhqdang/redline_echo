@@ -17,7 +17,7 @@ DOIS = {
     "roman2018": "10.1016/j.ufug.2018.03.004", "winling2021": "10.1093/jahist/jaab066", "stuhlmacher2026": "10.1016/j.landurbplan.2025.105576", "minano2025": "10.2139/ssrn.5209954",
     "flanagan2011": "10.2202/1547-7355.1792", "salazar2024": "10.1038/s44284-024-00076-y", "robertson2023": "10.1080/10511482.2022.2026994", "walter2026": "10.1016/j.ufug.2026.129288",
     "watkins2017": "10.1177/0013916516636423", "malatesta2025": "10.1016/j.ufug.2025.128679",
-    "locke2016": "10.1007/s12061-014-9131-1", "danford2014": "10.15365/1932-7048.1123", "chen2025": "10.1016/j.ufug.2025.129039", "turek2020": "10.1371/journal.pone.0240841"}
+    "locke2016": "10.1007/s12061-014-9131-1", "danford2014": "10.15365/1932-7048.1123", "chen2025": "10.1016/j.ufug.2025.129039", "turek2020": "10.1371/journal.pone.0240841", "huynh2024": "10.1038/s42256-024-00793-y"}
 
 # year of the printed issue where the registry gives the online year
 YEAR = {"burghardt2023": 2023, "grove2018": 2018, "robertson2023": 2023, "watkins2017": 2017, "markley2024": 2024, "locke2016": 2016, "walker2024green": 2026}

@@ -333,6 +333,173 @@ block groups,other half,"residents of color, hottest quarter",Maryland's tests,e
 block groups,other half,"residents of color, hottest quarter",Tree Equity Score,equal weight minus this,3.276,0.979,6.337
 block groups,other half,"residents of color, hottest quarter",low canopy,equal weight minus this,-1.061,-2.017,0.528
 block groups,other half,"residents of color, hottest quarter",low income,equal weight minus this,8.365,4.427,14.991
+"tracts, same share per municipality",all,size,Maryland's tests,reach,64.501,,
+"tracts, same share per municipality",all,size,Tree Equity Score,reach,64.501,,
+"tracts, same share per municipality",all,size,low canopy,reach,64.501,,
+"tracts, same share per municipality",all,size,low income,reach,64.501,,
+"tracts, same share per municipality",all,size,equal weight,reach,64.501,,
+"tracts, same share per municipality",all,"low-income, least shaded quarter",Maryland's tests,reach,79.980,75.776,82.945
+"tracts, same share per municipality",all,"low-income, least shaded quarter",Tree Equity Score,reach,92.726,90.492,95.315
+"tracts, same share per municipality",all,"low-income, least shaded quarter",low canopy,reach,93.504,91.710,95.271
+"tracts, same share per municipality",all,"low-income, least shaded quarter",low income,reach,83.317,79.177,86.258
+"tracts, same share per municipality",all,"low-income, least shaded quarter",equal weight,reach,92.648,90.764,93.969
+"tracts, same share per municipality",all,"low-income, least shaded quarter",Maryland's tests,equal weight minus this,12.668,10.524,15.632
+"tracts, same share per municipality",all,"low-income, least shaded quarter",Tree Equity Score,equal weight minus this,-0.078,-2.572,1.943
+"tracts, same share per municipality",all,"low-income, least shaded quarter",low canopy,equal weight minus this,-0.856,-2.580,0.432
+"tracts, same share per municipality",all,"low-income, least shaded quarter",low income,equal weight minus this,9.331,7.279,12.209
+"tracts, same share per municipality",all,all low-income,Maryland's tests,reach,77.570,74.364,79.951
+"tracts, same share per municipality",all,all low-income,Tree Equity Score,reach,73.533,70.047,76.509
+"tracts, same share per municipality",all,all low-income,low canopy,reach,71.622,67.658,74.877
+"tracts, same share per municipality",all,all low-income,low income,reach,81.715,78.599,83.874
+"tracts, same share per municipality",all,all low-income,equal weight,reach,78.960,75.519,81.318
+"tracts, same share per municipality",all,all low-income,Maryland's tests,equal weight minus this,1.390,0.400,2.049
+"tracts, same share per municipality",all,all low-income,Tree Equity Score,equal weight minus this,5.426,3.772,6.850
+"tracts, same share per municipality",all,all low-income,low canopy,equal weight minus this,7.338,5.449,8.937
+"tracts, same share per municipality",all,all low-income,low income,equal weight minus this,-2.756,-3.704,-1.995
+"tracts, same share per municipality",all,"all, least shaded quarter",Maryland's tests,reach,67.961,62.377,71.839
+"tracts, same share per municipality",all,"all, least shaded quarter",Tree Equity Score,reach,88.171,85.181,91.699
+"tracts, same share per municipality",all,"all, least shaded quarter",low canopy,reach,91.023,88.490,93.114
+"tracts, same share per municipality",all,"all, least shaded quarter",low income,reach,66.812,60.665,71.777
+"tracts, same share per municipality",all,"all, least shaded quarter",equal weight,reach,84.833,81.222,87.405
+"tracts, same share per municipality",all,"all, least shaded quarter",Maryland's tests,equal weight minus this,16.872,14.273,20.559
+"tracts, same share per municipality",all,"all, least shaded quarter",Tree Equity Score,equal weight minus this,-3.338,-6.686,-0.885
+"tracts, same share per municipality",all,"all, least shaded quarter",low canopy,equal weight minus this,-6.190,-8.327,-4.680
+"tracts, same share per municipality",all,"all, least shaded quarter",low income,equal weight minus this,18.021,14.401,22.273
+"tracts, same share per municipality",all,"low-income, hottest quarter",Maryland's tests,reach,82.783,80.315,85.417
+"tracts, same share per municipality",all,"low-income, hottest quarter",Tree Equity Score,reach,87.375,85.170,89.725
+"tracts, same share per municipality",all,"low-income, hottest quarter",low canopy,reach,89.507,87.875,91.406
+"tracts, same share per municipality",all,"low-income, hottest quarter",low income,reach,87.649,84.920,89.691
+"tracts, same share per municipality",all,"low-income, hottest quarter",equal weight,reach,91.887,90.674,93.401
+"tracts, same share per municipality",all,"low-income, hottest quarter",Maryland's tests,equal weight minus this,9.104,7.642,10.811
+"tracts, same share per municipality",all,"low-income, hottest quarter",Tree Equity Score,equal weight minus this,4.512,3.005,6.106
+"tracts, same share per municipality",all,"low-income, hottest quarter",low canopy,equal weight minus this,2.380,1.353,3.450
+"tracts, same share per municipality",all,"low-income, hottest quarter",low income,equal weight minus this,4.238,2.611,6.680
+"tracts, same share per municipality",all,"all, hottest quarter",Maryland's tests,reach,73.741,70.434,77.181
+"tracts, same share per municipality",all,"all, hottest quarter",Tree Equity Score,reach,83.658,80.475,86.167
+"tracts, same share per municipality",all,"all, hottest quarter",low canopy,reach,86.719,84.355,89.108
+"tracts, same share per municipality",all,"all, hottest quarter",low income,reach,76.831,72.264,80.011
+"tracts, same share per municipality",all,"all, hottest quarter",equal weight,reach,85.696,83.571,88.046
+"tracts, same share per municipality",all,"all, hottest quarter",Maryland's tests,equal weight minus this,11.956,10.153,14.058
+"tracts, same share per municipality",all,"all, hottest quarter",Tree Equity Score,equal weight minus this,2.039,0.219,4.233
+"tracts, same share per municipality",all,"all, hottest quarter",low canopy,equal weight minus this,-1.023,-2.490,0.221
+"tracts, same share per municipality",all,"all, hottest quarter",low income,equal weight minus this,8.865,6.348,12.763
+"tracts, same share per municipality",all,"residents of color, hottest quarter",Maryland's tests,reach,77.757,74.681,81.355
+"tracts, same share per municipality",all,"residents of color, hottest quarter",Tree Equity Score,reach,87.310,84.570,89.861
+"tracts, same share per municipality",all,"residents of color, hottest quarter",low canopy,reach,88.381,86.437,90.522
+"tracts, same share per municipality",all,"residents of color, hottest quarter",low income,reach,82.378,78.510,85.229
+"tracts, same share per municipality",all,"residents of color, hottest quarter",equal weight,reach,89.043,87.281,91.324
+"tracts, same share per municipality",all,"residents of color, hottest quarter",Maryland's tests,equal weight minus this,11.286,9.590,13.066
+"tracts, same share per municipality",all,"residents of color, hottest quarter",Tree Equity Score,equal weight minus this,1.733,0.176,3.545
+"tracts, same share per municipality",all,"residents of color, hottest quarter",low canopy,equal weight minus this,0.662,-0.362,1.913
+"tracts, same share per municipality",all,"residents of color, hottest quarter",low income,equal weight minus this,6.665,4.637,10.034
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",Maryland's tests,reach,79.210,73.680,82.566
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",Tree Equity Score,reach,91.699,88.391,96.249
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",low canopy,reach,93.109,91.063,95.529
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",low income,reach,82.087,76.893,84.918
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",equal weight,reach,92.364,89.051,94.105
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",Maryland's tests,equal weight minus this,13.155,10.469,16.849
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",Tree Equity Score,equal weight minus this,0.665,-3.082,3.654
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",low canopy,equal weight minus this,-0.744,-3.326,0.729
+"tracts, same share per municipality",design half,"low-income, least shaded quarter",low income,equal weight minus this,10.278,8.071,13.706
+"tracts, same share per municipality",design half,all low-income,Maryland's tests,reach,76.511,70.625,79.433
+"tracts, same share per municipality",design half,all low-income,Tree Equity Score,reach,71.926,67.867,74.597
+"tracts, same share per municipality",design half,all low-income,low canopy,reach,69.822,65.133,72.438
+"tracts, same share per municipality",design half,all low-income,low income,reach,81.016,74.910,83.916
+"tracts, same share per municipality",design half,all low-income,equal weight,reach,78.279,72.464,81.124
+"tracts, same share per municipality",design half,all low-income,Maryland's tests,equal weight minus this,1.768,0.832,2.385
+"tracts, same share per municipality",design half,all low-income,Tree Equity Score,equal weight minus this,6.353,3.128,7.883
+"tracts, same share per municipality",design half,all low-income,low canopy,equal weight minus this,8.457,5.921,9.653
+"tracts, same share per municipality",design half,all low-income,low income,equal weight minus this,-2.737,-3.444,-1.894
+"tracts, same share per municipality",design half,"all, least shaded quarter",Maryland's tests,reach,66.766,59.008,71.357
+"tracts, same share per municipality",design half,"all, least shaded quarter",Tree Equity Score,reach,86.683,81.759,92.942
+"tracts, same share per municipality",design half,"all, least shaded quarter",low canopy,reach,91.173,87.208,93.934
+"tracts, same share per municipality",design half,"all, least shaded quarter",low income,reach,64.776,58.154,68.758
+"tracts, same share per municipality",design half,"all, least shaded quarter",equal weight,reach,84.521,78.297,88.138
+"tracts, same share per municipality",design half,"all, least shaded quarter",Maryland's tests,equal weight minus this,17.755,14.134,22.916
+"tracts, same share per municipality",design half,"all, least shaded quarter",Tree Equity Score,equal weight minus this,-2.163,-7.028,1.317
+"tracts, same share per municipality",design half,"all, least shaded quarter",low canopy,equal weight minus this,-6.652,-9.545,-5.201
+"tracts, same share per municipality",design half,"all, least shaded quarter",low income,equal weight minus this,19.744,16.320,24.431
+"tracts, same share per municipality",design half,"low-income, hottest quarter",Maryland's tests,reach,82.537,78.840,85.790
+"tracts, same share per municipality",design half,"low-income, hottest quarter",Tree Equity Score,reach,86.299,82.993,89.827
+"tracts, same share per municipality",design half,"low-income, hottest quarter",low canopy,reach,88.836,86.442,91.498
+"tracts, same share per municipality",design half,"low-income, hottest quarter",low income,reach,88.021,84.189,90.659
+"tracts, same share per municipality",design half,"low-income, hottest quarter",equal weight,reach,91.378,89.387,93.506
+"tracts, same share per municipality",design half,"low-income, hottest quarter",Maryland's tests,equal weight minus this,8.841,7.186,11.055
+"tracts, same share per municipality",design half,"low-income, hottest quarter",Tree Equity Score,equal weight minus this,5.078,3.039,7.302
+"tracts, same share per municipality",design half,"low-income, hottest quarter",low canopy,equal weight minus this,2.542,1.503,3.462
+"tracts, same share per municipality",design half,"low-income, hottest quarter",low income,equal weight minus this,3.356,1.715,6.497
+"tracts, same share per municipality",design half,"all, hottest quarter",Maryland's tests,reach,73.529,68.410,77.593
+"tracts, same share per municipality",design half,"all, hottest quarter",Tree Equity Score,reach,82.481,75.793,86.290
+"tracts, same share per municipality",design half,"all, hottest quarter",low canopy,reach,85.781,80.912,89.154
+"tracts, same share per municipality",design half,"all, hottest quarter",low income,reach,77.489,71.535,81.090
+"tracts, same share per municipality",design half,"all, hottest quarter",equal weight,reach,84.746,80.501,88.200
+"tracts, same share per municipality",design half,"all, hottest quarter",Maryland's tests,equal weight minus this,11.217,9.261,13.758
+"tracts, same share per municipality",design half,"all, hottest quarter",Tree Equity Score,equal weight minus this,2.265,0.395,5.893
+"tracts, same share per municipality",design half,"all, hottest quarter",low canopy,equal weight minus this,-1.035,-2.211,0.554
+"tracts, same share per municipality",design half,"all, hottest quarter",low income,equal weight minus this,7.257,5.113,11.372
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",Maryland's tests,reach,77.415,72.204,81.950
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",Tree Equity Score,reach,86.790,81.061,90.119
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",low canopy,reach,87.995,83.979,90.930
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",low income,reach,82.871,77.151,86.386
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",equal weight,reach,88.540,85.160,91.592
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",Maryland's tests,equal weight minus this,11.125,8.997,13.655
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",Tree Equity Score,equal weight minus this,1.751,-0.096,5.003
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",low canopy,equal weight minus this,0.545,-0.343,2.014
+"tracts, same share per municipality",design half,"residents of color, hottest quarter",low income,equal weight minus this,5.669,3.663,9.647
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",Maryland's tests,reach,80.760,73.237,85.143
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",Tree Equity Score,reach,93.765,91.622,96.072
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",low canopy,reach,93.904,90.704,96.397
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",low income,reach,84.561,77.134,88.825
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",equal weight,reach,92.935,90.086,94.830
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",Maryland's tests,equal weight minus this,12.175,9.040,17.449
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",Tree Equity Score,equal weight minus this,-0.830,-3.484,0.689
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",low canopy,equal weight minus this,-0.969,-3.450,1.193
+"tracts, same share per municipality",other half,"low-income, least shaded quarter",low income,equal weight minus this,8.374,5.556,13.437
+"tracts, same share per municipality",other half,all low-income,Maryland's tests,reach,78.650,74.223,82.788
+"tracts, same share per municipality",other half,all low-income,Tree Equity Score,reach,75.172,68.697,79.853
+"tracts, same share per municipality",other half,all low-income,low canopy,reach,73.457,66.264,78.408
+"tracts, same share per municipality",other half,all low-income,low income,reach,82.428,78.547,85.975
+"tracts, same share per municipality",other half,all low-income,equal weight,reach,79.654,74.639,83.566
+"tracts, same share per municipality",other half,all low-income,Maryland's tests,equal weight minus this,1.004,-0.787,2.125
+"tracts, same share per municipality",other half,all low-income,Tree Equity Score,equal weight minus this,4.481,3.470,6.076
+"tracts, same share per municipality",other half,all low-income,low canopy,equal weight minus this,6.197,4.254,8.864
+"tracts, same share per municipality",other half,all low-income,low income,equal weight minus this,-2.774,-4.665,-1.623
+"tracts, same share per municipality",other half,"all, least shaded quarter",Maryland's tests,reach,69.221,60.078,74.992
+"tracts, same share per municipality",other half,"all, least shaded quarter",Tree Equity Score,reach,89.737,86.482,93.173
+"tracts, same share per municipality",other half,"all, least shaded quarter",low canopy,reach,90.866,87.033,94.344
+"tracts, same share per municipality",other half,"all, least shaded quarter",low income,reach,68.957,57.314,76.278
+"tracts, same share per municipality",other half,"all, least shaded quarter",equal weight,reach,85.162,79.729,88.678
+"tracts, same share per municipality",other half,"all, least shaded quarter",Maryland's tests,equal weight minus this,15.941,12.323,21.608
+"tracts, same share per municipality",other half,"all, least shaded quarter",Tree Equity Score,equal weight minus this,-4.576,-8.518,-2.022
+"tracts, same share per municipality",other half,"all, least shaded quarter",low canopy,equal weight minus this,-5.704,-9.641,-3.482
+"tracts, same share per municipality",other half,"all, least shaded quarter",low income,equal weight minus this,16.205,11.396,24.091
+"tracts, same share per municipality",other half,"low-income, hottest quarter",Maryland's tests,reach,83.041,79.116,87.590
+"tracts, same share per municipality",other half,"low-income, hottest quarter",Tree Equity Score,reach,88.503,85.095,91.932
+"tracts, same share per municipality",other half,"low-income, hottest quarter",low canopy,reach,90.211,87.698,93.248
+"tracts, same share per municipality",other half,"low-income, hottest quarter",low income,reach,87.259,82.888,90.346
+"tracts, same share per municipality",other half,"low-income, hottest quarter",equal weight,reach,92.421,90.823,94.720
+"tracts, same share per municipality",other half,"low-income, hottest quarter",Maryland's tests,equal weight minus this,9.380,6.761,12.311
+"tracts, same share per municipality",other half,"low-income, hottest quarter",Tree Equity Score,equal weight minus this,3.918,1.502,6.779
+"tracts, same share per municipality",other half,"low-income, hottest quarter",low canopy,equal weight minus this,2.210,0.402,4.419
+"tracts, same share per municipality",other half,"low-income, hottest quarter",low income,equal weight minus this,5.162,2.609,9.093
+"tracts, same share per municipality",other half,"all, hottest quarter",Maryland's tests,reach,73.964,68.433,79.889
+"tracts, same share per municipality",other half,"all, hottest quarter",Tree Equity Score,reach,84.898,81.651,88.756
+"tracts, same share per municipality",other half,"all, hottest quarter",low canopy,reach,87.708,85.302,91.711
+"tracts, same share per municipality",other half,"all, hottest quarter",low income,reach,76.138,68.455,81.326
+"tracts, same share per municipality",other half,"all, hottest quarter",equal weight,reach,86.699,84.360,90.276
+"tracts, same share per municipality",other half,"all, hottest quarter",Maryland's tests,equal weight minus this,12.735,9.550,16.574
+"tracts, same share per municipality",other half,"all, hottest quarter",Tree Equity Score,equal weight minus this,1.800,-1.695,5.018
+"tracts, same share per municipality",other half,"all, hottest quarter",low canopy,equal weight minus this,-1.009,-3.939,0.986
+"tracts, same share per municipality",other half,"all, hottest quarter",low income,equal weight minus this,10.561,6.155,17.348
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",Maryland's tests,reach,78.129,73.709,84.685
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",Tree Equity Score,reach,87.878,85.226,92.059
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",low canopy,reach,88.802,86.825,92.610
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",low income,reach,81.840,75.385,86.641
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",equal weight,reach,89.591,87.506,93.396
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",Maryland's tests,equal weight minus this,11.462,8.369,14.593
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",Tree Equity Score,equal weight minus this,1.713,-0.966,3.687
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",low canopy,equal weight minus this,0.789,-1.319,3.087
+"tracts, same share per municipality",other half,"residents of color, hottest quarter",low income,equal weight minus this,7.751,4.427,13.870
 tracts,all,"low-income, hottest quarter within urban areas",Maryland's tests,reach,83.202,80.606,85.674
 tracts,all,"low-income, hottest quarter within urban areas",Maryland's tests,equal weight minus this,7.279,4.158,11.782
 tracts,all,"low-income, hottest quarter within urban areas",Tree Equity Score,reach,85.646,82.821,89.856

@@ -31,12 +31,13 @@ def discontinuities():
     put("map check", "tracts where the official map agrees with the two tests and redlining", 100 * (t.rule == (t.on2021 == 1)).mean(), n=len(t))
     k = 1000 / t["pop"]
     t["any"], t["rate"], t["srate"] = 100. * (t.sites > 0), np.arcsinh(t.trees * k), np.arcsinh(t.sites * k)
+    t["raw"], t["sraw"] = t.trees * k, t.sites * k
     t["vrate"], t["vany"], t["dens"] = np.arcsinh(t.vtrees * k), 100. * (t.vsites > 0), np.log(t["pop"] / t.area_km2)
     a = t[~hi_u & (t.redlined != 1)].assign(run=lambda d: (line - d.income) / t.income.std(), side="income")
     b = t[~lo_inc & (t.redlined != 1)].assign(run=lambda d: (d.unemp - ue - .05) / t.unemp.std(), side="unemployment")
     s = pd.concat([a, b], ignore_index=True)
     for nm, d in (("both tests", s), ("income test", a), ("unemployment test", b)):
-        for y, lab in (("any", "any program planting, points"), ("rate", "trees per 1,000 (asinh)"), ("srate", "sites per 1,000 (asinh)"), ("vany", "placebo: any voucher tree, points"),
+        for y, lab in (("any", "any program planting, points"), ("raw", "trees per 1,000"), ("sraw", "sites per 1,000"), ("rate", "trees per 1,000 (asinh)"), ("srate", "sites per 1,000 (asinh)"), ("vany", "placebo: any voucher tree, points"),
                        ("vrate", "placebo: voucher trees per 1,000 (asinh)"), ("canopy", "balance: canopy"), ("veg15", "balance: shade"), ("lowinc", "balance: low income"), ("dens", "balance: log density")):
             q = d[d[y].notna()]
             try:

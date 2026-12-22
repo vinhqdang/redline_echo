@@ -1,0 +1,135 @@
+name,estimate,lo,hi
+sites and buildings off the 2021 map,420.0000,,
+"units off the 2021 map, thousand",21.2940,,
+within 250 m | size,49.9322,,
+within 250 m | map with housing | low-income in hottest quarter,73.2214,68.6793,77.5064
+within 250 m | equal weight minus map with housing | low-income in hottest quarter,17.3318,12.9535,22.0117
+within 250 m | Tree Equity Score minus map with housing | low-income in hottest quarter,11.5988,5.1491,17.5086
+within 250 m | map with housing | all low-income,66.3595,63.3384,69.2870
+within 250 m | equal weight minus map with housing | all low-income,-0.4612,-3.8837,3.0445
+within 250 m | Tree Equity Score minus map with housing | all low-income,-4.1920,-8.1771,-0.2050
+within 250 m | map with housing | all in hottest quarter,62.1476,57.6009,66.8091
+within 250 m | equal weight minus map with housing | all in hottest quarter,23.4060,18.2584,28.3140
+within 250 m | Tree Equity Score minus map with housing | all in hottest quarter,19.7309,13.6782,25.6139
+within 250 m | hot within urban area | map with housing,79.7658,75.8638,83.3709
+"within 250 m | hot within urban area | equal weight, ranks within county, minus map with housing",8.2684,3.8877,13.1503
+"within 250 m | hot within urban area | equal weight, ranks within urban area, minus map with housing",12.7393,9.1464,16.6389
+within 250 m | hot within State | map with housing,80.2729,76.4046,83.9342
+"within 250 m | hot within State | equal weight, ranks within county, minus map with housing",6.8241,2.0094,11.7516
+"within 250 m | hot within State | equal weight, ranks within State, minus map with housing",12.7011,9.2696,16.5469
+within 500 m | size,53.0502,,
+within 500 m | map with housing | low-income in hottest quarter,77.5713,73.5209,81.2418
+within 500 m | equal weight minus map with housing | low-income in hottest quarter,15.0904,11.0927,19.2971
+within 500 m | Tree Equity Score minus map with housing | low-income in hottest quarter,10.0206,5.1146,14.9560
+within 500 m | map with housing | all low-income,69.4213,66.5731,72.1541
+within 500 m | equal weight minus map with housing | all low-income,-0.5377,-3.8393,2.8289
+within 500 m | Tree Equity Score minus map with housing | all low-income,-4.2788,-7.9764,-0.3987
+within 500 m | map with housing | all in hottest quarter,67.1756,62.8259,71.4672
+within 500 m | equal weight minus map with housing | all in hottest quarter,21.2779,16.4730,26.0341
+within 500 m | Tree Equity Score minus map with housing | all in hottest quarter,17.3295,11.9075,22.6713
+within 500 m | hot within urban area | map with housing,83.5611,80.2530,86.5776
+"within 500 m | hot within urban area | equal weight, ranks within county, minus map with housing",7.0338,3.1445,11.1556
+"within 500 m | hot within urban area | equal weight, ranks within urban area, minus map with housing",10.9686,7.8481,14.3475
+within 500 m | hot within State | map with housing,83.8948,80.4701,86.9116
+"within 500 m | hot within State | equal weight, ranks within county, minus map with housing",5.7215,1.5665,10.0348
+"within 500 m | hot within State | equal weight, ranks within State, minus map with housing",10.2576,7.0947,13.5897
+residents of projects | size,48.9361,,
+residents of projects | map with housing | low-income in hottest quarter,73.2179,68.5419,77.6089
+residents of projects | equal weight minus map with housing | low-income in hottest quarter,16.6905,12.0589,21.4907
+residents of projects | Tree Equity Score minus map with housing | low-income in hottest quarter,11.2068,4.8142,17.1213
+residents of projects | map with housing | all low-income,67.4367,64.3700,70.3234
+residents of projects | equal weight minus map with housing | all low-income,-2.7279,-6.0630,0.7967
+residents of projects | Tree Equity Score minus map with housing | all low-income,-6.4372,-10.6045,-2.2828
+residents of projects | map with housing | all in hottest quarter,59.6229,54.7818,64.4176
+residents of projects | equal weight minus map with housing | all in hottest quarter,25.2241,19.8802,30.5120
+residents of projects | Tree Equity Score minus map with housing | all in hottest quarter,21.7536,15.4270,27.5705
+residents of projects | hot within urban area | map with housing,79.2641,75.1714,82.9945
+"residents of projects | hot within urban area | equal weight, ranks within county, minus map with housing",7.5211,2.7766,12.4839
+"residents of projects | hot within urban area | equal weight, ranks within urban area, minus map with housing",12.9882,9.2385,17.0031
+residents of projects | hot within State | map with housing,79.7779,75.7492,83.5514
+"residents of projects | hot within State | equal weight, ranks within county, minus map with housing",6.1459,1.3392,11.3060
+"residents of projects | hot within State | equal weight, ranks within State, minus map with housing",12.2612,8.6313,16.2485
+"same share per county, no housing | size",48.3227,,
+"same share per county, no housing | equal weight | low-income in hottest quarter",88.7867,86.2070,91.2385
+"same share per county, no housing | equal weight minus map | low-income in hottest quarter",18.2697,13.5775,23.1709
+"same share per county, no housing | equal weight minus Tree Equity Score | low-income in hottest quarter",3.7265,0.9539,6.9915
+"same share per county, no housing | equal weight | all low-income",68.6854,65.7684,71.7104
+"same share per county, no housing | equal weight minus map | all low-income",4.0165,0.8629,7.0468
+"same share per county, no housing | equal weight minus Tree Equity Score | all low-income",2.9455,0.6602,5.2442
+"same share per county, no housing | equal weight | all in hottest quarter",81.4762,77.9705,84.8584
+"same share per county, no housing | equal weight minus map | all in hottest quarter",22.6666,17.1495,27.9500
+"same share per county, no housing | equal weight minus Tree Equity Score | all in hottest quarter",2.9400,-0.1540,6.2056
+"same share per county, no housing | equal weight | residents of color in hottest quarter",84.0495,80.6238,87.3541
+"same share per county, no housing | equal weight minus map | residents of color in hottest quarter",22.3291,16.4125,28.2061
+"same share per county, no housing | equal weight minus Tree Equity Score | residents of color in hottest quarter",3.4850,0.1526,7.0131
+"same share per county, no housing | equal weight | all residents of color",55.7409,52.2912,59.2085
+"same share per county, no housing | equal weight minus map | all residents of color",-0.4189,-4.1910,3.3221
+"same share per county, no housing | equal weight minus Tree Equity Score | all residents of color",0.5359,-2.0676,2.9623
+"same share per county, no housing | equal weight | worst health quarter in hottest quarter",89.1606,84.3395,93.3529
+"same share per county, no housing | equal weight minus map | worst health quarter in hottest quarter",6.8783,0.7332,13.2026
+"same share per county, no housing | equal weight minus Tree Equity Score | worst health quarter in hottest quarter",2.7352,-2.6064,8.8130
+"same share per county, no housing | equal weight | low-income, hot within urban area",91.2589,89.0314,93.3582
+"same share per county, no housing | equal weight minus map | low-income, hot within urban area",13.9528,9.9304,18.2491
+"same share per county, no housing | equal weight minus Tree Equity Score | low-income, hot within urban area",4.5936,1.9444,7.5240
+"same share per county, no housing | equal weight | low-income, hot within State",92.5693,90.4559,94.5351
+"same share per county, no housing | equal weight minus map | low-income, hot within State",14.6620,10.6953,18.6939
+"same share per county, no housing | equal weight minus Tree Equity Score | low-income, hot within State",4.2039,1.4776,7.2722
+"same share per county, no housing | equal weight | low-income residents of Baltimore City",93.3498,89.7983,96.3961
+"same share per county, no housing | equal weight minus map | low-income residents of Baltimore City",-1.3217,-5.1299,1.9421
+"same share per county, no housing | equal weight minus Tree Equity Score | low-income residents of Baltimore City",1.7355,-2.8575,6.6072
+"same share per county, within 250 m | size",49.9322,,
+"same share per county, within 250 m | equal weight | low-income in hottest quarter",90.0904,87.6696,92.3708
+"same share per county, within 250 m | equal weight minus map | low-income in hottest quarter",16.8690,12.4469,21.3476
+"same share per county, within 250 m | equal weight minus Tree Equity Score | low-income in hottest quarter",4.2770,1.5460,7.4034
+"same share per county, within 250 m | equal weight | all low-income",70.3804,67.5118,73.2215
+"same share per county, within 250 m | equal weight minus map | all low-income",4.0209,1.0025,6.8778
+"same share per county, within 250 m | equal weight minus Tree Equity Score | all low-income",3.0120,0.7933,5.2350
+"same share per county, within 250 m | equal weight | all in hottest quarter",83.4007,80.1982,86.6425
+"same share per county, within 250 m | equal weight minus map | all in hottest quarter",21.2532,16.3314,26.2424
+"same share per county, within 250 m | equal weight minus Tree Equity Score | all in hottest quarter",3.9091,1.2014,6.9052
+"same share per county, within 250 m | equal weight | residents of color in hottest quarter",85.9072,82.5995,89.0590
+"same share per county, within 250 m | equal weight minus map | residents of color in hottest quarter",21.2106,15.8700,26.6189
+"same share per county, within 250 m | equal weight minus Tree Equity Score | residents of color in hottest quarter",4.3681,1.4262,7.6279
+"same share per county, within 250 m | equal weight | all residents of color",57.5503,54.1246,60.9806
+"same share per county, within 250 m | equal weight minus map | all residents of color",-0.0905,-3.7564,3.5342
+"same share per county, within 250 m | equal weight minus Tree Equity Score | all residents of color",0.6037,-2.0125,3.0252
+"same share per county, within 250 m | equal weight | worst health quarter in hottest quarter",90.9683,86.7527,94.6183
+"same share per county, within 250 m | equal weight minus map | worst health quarter in hottest quarter",7.3760,2.0719,13.0978
+"same share per county, within 250 m | equal weight minus Tree Equity Score | worst health quarter in hottest quarter",4.0092,-0.6594,9.4895
+"same share per county, within 250 m | equal weight | low-income, hot within urban area",92.5302,90.5704,94.3913
+"same share per county, within 250 m | equal weight minus map | low-income, hot within urban area",12.7643,9.2521,16.6914
+"same share per county, within 250 m | equal weight minus Tree Equity Score | low-income, hot within urban area",4.4107,1.9977,7.1485
+"same share per county, within 250 m | equal weight | low-income, hot within State",93.8890,91.9620,95.6793
+"same share per county, within 250 m | equal weight minus map | low-income, hot within State",13.6161,10.1167,17.2945
+"same share per county, within 250 m | equal weight minus Tree Equity Score | low-income, hot within State",4.2174,1.7757,7.0253
+"same share per county, within 250 m | equal weight | low-income residents of Baltimore City",95.7273,93.0241,97.8970
+"same share per county, within 250 m | equal weight minus map | low-income residents of Baltimore City",-0.4178,-2.9341,1.7253
+"same share per county, within 250 m | equal weight minus Tree Equity Score | low-income residents of Baltimore City",1.0429,-2.1457,4.1741
+"same share per county, within 500 m | size",53.0502,,
+"same share per county, within 500 m | equal weight | low-income in hottest quarter",91.9929,89.9390,94.0279
+"same share per county, within 500 m | equal weight minus map | low-income in hottest quarter",14.4216,10.6674,18.2760
+"same share per county, within 500 m | equal weight minus Tree Equity Score | low-income in hottest quarter",3.9158,1.2830,6.8384
+"same share per county, within 500 m | equal weight | all low-income",72.9488,70.2539,75.6588
+"same share per county, within 500 m | equal weight minus map | all low-income",3.5275,0.7636,6.2667
+"same share per county, within 500 m | equal weight minus Tree Equity Score | all low-income",2.9763,0.7657,5.2170
+"same share per county, within 500 m | equal weight | all in hottest quarter",85.9963,83.0702,88.9315
+"same share per county, within 500 m | equal weight minus map | all in hottest quarter",18.8207,14.2899,23.4708
+"same share per county, within 500 m | equal weight minus Tree Equity Score | all in hottest quarter",3.8279,1.2586,6.6977
+"same share per county, within 500 m | equal weight | residents of color in hottest quarter",88.3689,85.4626,91.0770
+"same share per county, within 500 m | equal weight minus map | residents of color in hottest quarter",18.8370,14.0845,23.6717
+"same share per county, within 500 m | equal weight minus Tree Equity Score | residents of color in hottest quarter",4.2863,1.5842,7.3702
+"same share per county, within 500 m | equal weight | all residents of color",60.7034,57.2631,64.1646
+"same share per county, within 500 m | equal weight minus map | all residents of color",0.1775,-3.3607,3.7474
+"same share per county, within 500 m | equal weight minus Tree Equity Score | all residents of color",0.8293,-1.8616,3.3514
+"same share per county, within 500 m | equal weight | worst health quarter in hottest quarter",92.8302,89.1537,95.9067
+"same share per county, within 500 m | equal weight minus map | worst health quarter in hottest quarter",6.0851,1.9353,10.7583
+"same share per county, within 500 m | equal weight minus Tree Equity Score | worst health quarter in hottest quarter",3.6152,0.2109,7.6438
+"same share per county, within 500 m | equal weight | low-income, hot within urban area",94.2423,92.5550,95.7551
+"same share per county, within 500 m | equal weight minus map | low-income, hot within urban area",10.6812,7.7151,13.8347
+"same share per county, within 500 m | equal weight minus Tree Equity Score | low-income, hot within urban area",3.9721,1.8702,6.4242
+"same share per county, within 500 m | equal weight | low-income, hot within State",95.4191,93.8100,96.8985
+"same share per county, within 500 m | equal weight minus map | low-income, hot within State",11.5243,8.5345,14.6963
+"same share per county, within 500 m | equal weight minus Tree Equity Score | low-income, hot within State",3.4290,1.2849,5.8816
+"same share per county, within 500 m | equal weight | low-income residents of Baltimore City",97.9644,96.1211,99.2783
+"same share per county, within 500 m | equal weight minus map | low-income residents of Baltimore City",-0.0544,-1.7815,1.3067
+"same share per county, within 500 m | equal weight minus Tree Equity Score | low-income residents of Baltimore City",1.0533,-1.3250,3.5880
