@@ -1,0 +1,177 @@
+check,quantity,estimate,lo,hi,n,urban_areas
+as in the plan,Maryland reach,80.606,73.145,85.020,19991,26
+as in the plan,Maryland size,65.475,59.265,70.208,19991,26
+as in the plan,short reach,80.942,76.586,87.455,19991,26
+as in the plan,short size,31.258,30.646,32.198,19991,26
+as in the plan,"short minus Maryland, reach",0.336,-6.794,12.825,19991,26
+as in the plan,redlining clause adds,2.000,1.202,3.047,19991,26
+as in the plan,same number at random,1.505,0.775,2.321,19991,26
+as in the plan,"expected need, top 20%",67.922,62.747,75.034,19991,26
+as in the plan,"Tree Equity Score, top 20%",56.720,52.080,64.208,19991,26
+as in the plan,expected need minus Tree Equity Score,11.201,3.605,16.097,19991,26
+as in the plan,expected need minus low income x canopy gap,8.733,3.098,13.882,19991,26
+canopy from Google imagery only,Maryland reach,81.566,72.904,85.595,17032,23
+canopy from Google imagery only,Maryland size,66.449,60.204,70.953,17032,23
+canopy from Google imagery only,short reach,79.158,74.305,86.338,17032,23
+canopy from Google imagery only,short size,31.325,30.631,32.442,17032,23
+canopy from Google imagery only,"short minus Maryland, reach",-2.408,-8.988,10.845,17032,23
+canopy from Google imagery only,redlining clause adds,2.136,1.164,3.463,17032,23
+canopy from Google imagery only,same number at random,1.605,0.788,2.554,17032,23
+canopy from Google imagery only,"expected need, top 20%",65.478,59.376,72.544,17032,23
+canopy from Google imagery only,"Tree Equity Score, top 20%",54.863,50.719,63.210,17032,23
+canopy from Google imagery only,expected need minus Tree Equity Score,10.615,0.706,16.130,17032,23
+canopy from Google imagery only,expected need minus low income x canopy gap,8.231,1.204,14.061,17032,23
+redlining clause: any 10% of area in D,Maryland reach,81.950,74.568,86.347,19991,26
+redlining clause: any 10% of area in D,Maryland size,66.951,60.685,71.775,19991,26
+redlining clause: any 10% of area in D,short reach,80.942,76.586,87.455,19991,26
+redlining clause: any 10% of area in D,short size,31.258,30.646,32.198,19991,26
+redlining clause: any 10% of area in D,"short minus Maryland, reach",-1.008,-8.323,11.571,19991,26
+redlining clause: any 10% of area in D,redlining clause adds,3.345,2.404,4.511,19991,26
+redlining clause: any 10% of area in D,same number at random,2.355,1.590,3.379,19991,26
+redlining clause: any 10% of area in D,"expected need, top 20%",67.922,62.747,75.034,19991,26
+redlining clause: any 10% of area in D,"Tree Equity Score, top 20%",56.720,52.080,64.208,19991,26
+redlining clause: any 10% of area in D,expected need minus Tree Equity Score,11.201,3.605,16.097,19991,26
+redlining clause: any 10% of area in D,expected need minus low income x canopy gap,8.733,3.098,13.882,19991,26
+redlining clause: grade in Tree Equity Score,Maryland reach,82.937,75.305,87.404,19991,26
+redlining clause: grade in Tree Equity Score,Maryland size,68.323,61.892,73.068,19991,26
+redlining clause: grade in Tree Equity Score,short reach,80.942,76.586,87.455,19991,26
+redlining clause: grade in Tree Equity Score,short size,31.258,30.646,32.198,19991,26
+redlining clause: grade in Tree Equity Score,"short minus Maryland, reach",-1.995,-9.651,10.860,19991,26
+redlining clause: grade in Tree Equity Score,redlining clause adds,4.331,3.127,5.821,19991,26
+redlining clause: grade in Tree Equity Score,same number at random,3.146,2.309,4.174,19991,26
+redlining clause: grade in Tree Equity Score,"expected need, top 20%",67.922,62.747,75.034,19991,26
+redlining clause: grade in Tree Equity Score,"Tree Equity Score, top 20%",56.720,52.080,64.208,19991,26
+redlining clause: grade in Tree Equity Score,expected need minus Tree Equity Score,11.201,3.605,16.097,19991,26
+redlining clause: grade in Tree Equity Score,expected need minus low income x canopy gap,8.733,3.098,13.882,19991,26
+least shaded fifth,Maryland reach,81.136,73.290,85.574,19991,26
+least shaded fifth,Maryland size,65.475,59.265,70.208,19991,26
+least shaded fifth,short reach,85.336,80.958,91.240,19991,26
+least shaded fifth,short size,31.258,30.646,32.198,19991,26
+least shaded fifth,"short minus Maryland, reach",4.200,-2.582,16.009,19991,26
+least shaded fifth,redlining clause adds,1.751,1.048,2.777,19991,26
+least shaded fifth,same number at random,1.451,0.755,2.261,19991,26
+least shaded fifth,"expected need, top 20%",72.488,66.963,79.193,19991,26
+least shaded fifth,"Tree Equity Score, top 20%",60.682,55.544,69.086,19991,26
+least shaded fifth,expected need minus Tree Equity Score,11.806,3.486,17.444,19991,26
+least shaded fifth,expected need minus low income x canopy gap,10.665,4.589,16.038,19991,26
+least shaded third,Maryland reach,80.594,73.704,84.781,19991,26
+least shaded third,Maryland size,65.475,59.265,70.208,19991,26
+least shaded third,short reach,72.614,69.338,78.454,19991,26
+least shaded third,short size,31.258,30.646,32.198,19991,26
+least shaded third,"short minus Maryland, reach",-7.981,-14.266,3.627,19991,26
+least shaded third,redlining clause adds,1.985,1.229,2.782,19991,26
+least shaded third,same number at random,1.505,0.762,2.323,19991,26
+least shaded third,"expected need, top 20%",60.696,56.817,66.952,19991,26
+least shaded third,"Tree Equity Score, top 20%",51.151,47.565,56.799,19991,26
+least shaded third,expected need minus Tree Equity Score,9.545,4.237,13.343,19991,26
+least shaded third,expected need minus low income x canopy gap,5.038,1.143,9.266,19991,26
+tree shade under 5% of area,Maryland reach,62.449,36.387,69.742,19991,26
+tree shade under 5% of area,Maryland size,65.475,59.265,70.208,19991,26
+tree shade under 5% of area,short reach,72.884,54.866,100.000,19991,26
+tree shade under 5% of area,short size,31.258,30.646,32.198,19991,26
+tree shade under 5% of area,"short minus Maryland, reach",10.435,4.409,55.785,19991,26
+tree shade under 5% of area,redlining clause adds,0.224,0.000,1.237,19991,26
+tree shade under 5% of area,same number at random,2.658,1.131,5.993,19991,26
+tree shade under 5% of area,"expected need, top 20%",46.142,34.082,80.605,19991,26
+tree shade under 5% of area,"Tree Equity Score, top 20%",31.963,23.942,91.074,19991,26
+tree shade under 5% of area,expected need minus Tree Equity Score,14.179,-17.558,18.308,19991,26
+tree shade under 5% of area,expected need minus low income x canopy gap,26.779,-0.005,33.903,19991,26
+"total shade, buildings included",Maryland reach,79.803,72.812,84.199,19991,26
+"total shade, buildings included",Maryland size,65.475,59.265,70.208,19991,26
+"total shade, buildings included",short reach,74.917,70.742,82.281,19991,26
+"total shade, buildings included",short size,31.258,30.646,32.198,19991,26
+"total shade, buildings included","short minus Maryland, reach",-4.885,-12.498,8.519,19991,26
+"total shade, buildings included",redlining clause adds,1.658,1.032,2.248,19991,26
+"total shade, buildings included",same number at random,1.538,0.790,2.263,19991,26
+"total shade, buildings included","expected need, top 20%",62.226,57.312,70.139,19991,26
+"total shade, buildings included","Tree Equity Score, top 20%",61.956,59.007,66.743,19991,26
+"total shade, buildings included",expected need minus Tree Equity Score,0.270,-4.250,4.724,19991,26
+"total shade, buildings included",expected need minus low income x canopy gap,-0.121,-3.848,4.991,19991,26
+hottest quarter,Maryland reach,82.946,78.747,87.263,19991,26
+hottest quarter,Maryland size,65.475,59.265,70.208,19991,26
+hottest quarter,short reach,60.710,54.376,70.831,19991,26
+hottest quarter,short size,31.258,30.646,32.198,19991,26
+hottest quarter,"short minus Maryland, reach",-22.236,-29.346,-10.273,19991,26
+hottest quarter,redlining clause adds,1.926,1.134,3.090,19991,26
+hottest quarter,same number at random,1.335,0.611,1.918,19991,26
+hottest quarter,"expected need, top 20%",54.229,48.066,64.163,19991,26
+hottest quarter,"Tree Equity Score, top 20%",39.550,33.630,49.071,19991,26
+hottest quarter,expected need minus Tree Equity Score,14.679,10.944,19.355,19991,26
+hottest quarter,expected need minus low income x canopy gap,7.619,4.886,11.375,19991,26
+least shaded quarter and hottest half,Maryland reach,83.307,76.160,87.762,19991,26
+least shaded quarter and hottest half,Maryland size,65.475,59.265,70.208,19991,26
+least shaded quarter and hottest half,short reach,86.988,83.169,93.125,19991,26
+least shaded quarter and hottest half,short size,31.258,30.646,32.198,19991,26
+least shaded quarter and hottest half,"short minus Maryland, reach",3.681,-3.470,15.352,19991,26
+least shaded quarter and hottest half,redlining clause adds,1.854,1.175,2.843,19991,26
+least shaded quarter and hottest half,same number at random,1.305,0.671,2.068,19991,26
+least shaded quarter and hottest half,"expected need, top 20%",75.555,71.498,81.508,19991,26
+least shaded quarter and hottest half,"Tree Equity Score, top 20%",59.812,54.295,68.109,19991,26
+least shaded quarter and hottest half,expected need minus Tree Equity Score,15.743,9.304,20.960,19991,26
+least shaded quarter and hottest half,expected need minus low income x canopy gap,13.836,9.756,18.914,19991,26
+"all residents, not only low income",Maryland reach,68.988,59.873,74.705,19991,26
+"all residents, not only low income",Maryland size,65.475,59.265,70.208,19991,26
+"all residents, not only low income",short reach,78.059,73.199,85.199,19991,26
+"all residents, not only low income",short size,31.258,30.646,32.198,19991,26
+"all residents, not only low income","short minus Maryland, reach",9.070,0.769,22.898,19991,26
+"all residents, not only low income",redlining clause adds,2.845,1.692,4.338,19991,26
+"all residents, not only low income",same number at random,2.382,1.205,3.752,19991,26
+"all residents, not only low income","expected need, top 20%",51.376,46.679,55.568,19991,26
+"all residents, not only low income","Tree Equity Score, top 20%",47.639,43.938,53.483,19991,26
+"all residents, not only low income",expected need minus Tree Equity Score,3.738,-2.019,8.031,19991,26
+"all residents, not only low income",expected need minus low income x canopy gap,10.344,6.291,14.174,19991,26
+residents of colour,Maryland reach,75.144,66.823,79.881,19991,26
+residents of colour,Maryland size,65.475,59.265,70.208,19991,26
+residents of colour,short reach,77.923,73.559,85.444,19991,26
+residents of colour,short size,31.258,30.646,32.198,19991,26
+residents of colour,"short minus Maryland, reach",2.779,-4.647,16.641,19991,26
+residents of colour,redlining clause adds,2.340,1.459,3.547,19991,26
+residents of colour,same number at random,1.914,1.001,2.866,19991,26
+residents of colour,"expected need, top 20%",55.285,50.629,61.747,19991,26
+residents of colour,"Tree Equity Score, top 20%",52.296,47.799,60.815,19991,26
+residents of colour,expected need minus Tree Equity Score,2.989,-4.202,7.759,19991,26
+residents of colour,expected need minus low income x canopy gap,9.429,4.486,13.538,19991,26
+without the largest city,Maryland reach,78.113,72.034,83.664,17320,26
+without the largest city,Maryland size,63.862,58.359,69.742,17320,26
+without the largest city,short reach,81.071,75.824,87.482,17320,26
+without the largest city,short size,31.411,30.735,32.221,17320,26
+without the largest city,"short minus Maryland, reach",2.958,-5.792,13.652,17320,26
+without the largest city,redlining clause adds,2.240,1.242,3.196,17320,26
+without the largest city,same number at random,1.703,0.778,2.416,17320,26
+without the largest city,"expected need, top 20%",68.271,62.090,75.039,17320,26
+without the largest city,"Tree Equity Score, top 20%",57.200,51.052,64.208,17320,26
+without the largest city,expected need minus Tree Equity Score,11.071,3.441,17.471,17320,26
+without the largest city,expected need minus low income x canopy gap,9.132,2.975,14.880,17320,26
+every municipality counts the same,Maryland reach,77.541,74.632,84.255,19991,26
+every municipality counts the same,Maryland size,63.094,61.023,70.054,19991,26
+every municipality counts the same,short reach,77.383,73.146,89.418,19991,26
+every municipality counts the same,short size,30.726,30.352,32.233,19991,26
+every municipality counts the same,"short minus Maryland, reach",-0.158,-3.593,11.651,19991,26
+every municipality counts the same,redlining clause adds,1.997,0.908,2.332,19991,26
+every municipality counts the same,same number at random,1.637,0.590,1.948,19991,26
+every municipality counts the same,"expected need, top 20%",65.565,62.047,75.953,19991,26
+every municipality counts the same,"Tree Equity Score, top 20%",49.830,44.607,64.687,19991,26
+every municipality counts the same,expected need minus Tree Equity Score,15.735,9.144,17.683,19991,26
+every municipality counts the same,expected need minus low income x canopy gap,11.862,7.984,13.698,19991,26
+graded land only,Maryland reach,94.264,91.969,96.325,10356,26
+graded land only,Maryland size,78.248,73.598,82.754,10356,26
+graded land only,short reach,81.970,77.427,91.395,10356,26
+graded land only,short size,32.227,30.321,34.122,10356,26
+graded land only,"short minus Maryland, reach",-12.294,-17.177,-2.028,10356,26
+graded land only,redlining clause adds,4.115,2.662,6.340,10356,26
+graded land only,same number at random,2.022,1.183,2.913,10356,26
+graded land only,"expected need, top 20%",66.279,61.092,78.971,10356,26
+graded land only,"Tree Equity Score, top 20%",54.022,48.892,65.395,10356,26
+graded land only,expected need minus Tree Equity Score,12.256,3.021,20.635,10356,26
+graded land only,expected need minus low income x canopy gap,10.470,2.828,18.037,10356,26
+Baltimore (design area),Maryland reach,92.808,92.808,92.808,614,1
+Baltimore (design area),Maryland size,86.975,86.975,86.975,614,1
+Baltimore (design area),short reach,75.716,75.716,75.716,614,1
+Baltimore (design area),short size,33.103,33.103,33.103,614,1
+Baltimore (design area),"short minus Maryland, reach",-17.092,-17.092,-17.092,614,1
+Baltimore (design area),redlining clause adds,4.993,4.993,4.993,614,1
+Baltimore (design area),same number at random,3.463,3.463,3.463,614,1
+Baltimore (design area),"expected need, top 20%",69.988,69.988,69.988,614,1
+Baltimore (design area),"Tree Equity Score, top 20%",35.615,35.615,35.615,614,1
+Baltimore (design area),expected need minus Tree Equity Score,34.373,34.373,34.373,614,1
+Baltimore (design area),expected need minus low income x canopy gap,27.867,27.867,27.867,614,1

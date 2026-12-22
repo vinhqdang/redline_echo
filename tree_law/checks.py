@@ -1,0 +1,63 @@
+"""Checks on the locked-area result (run after analyse.py). Rules and curve stay as chosen. Writes tree_law/checks.csv."""
+import json
+
+import numpy as np
+import pandas as pd
+
+from analyse import Boot, apply, ci, clauses, cum_share, curve, load, maryland, scores, top_share
+
+D = load()
+fit = curve(D[D.design], ["canopy_rank"])
+short = json.load(open("tree_law/chosen.json"))["short"]
+rows = []
+
+
+def run(name, d, target=None, md=None):
+    d = d.reset_index(drop=True)
+    B, c, P = Boot(d), clauses(d), d["pop"].to_numpy(float)
+    T = (d.target if target is None else target(d)).to_numpy(float)
+    m, s = maryland(c) if md is None else md(d, c), apply(short, c)
+    base = c["income75"] | c["unemp1"] | c["housing"]
+    need = d.lowinc.fillna(0) * fit.predict_proba(d[["canopy_rank"]].to_numpy())[:, 1]
+    S = scores(d)
+    w, t, g = (B.share(top_share(d, x, .2), T) for x in (need, S["Tree Equity Score 2026"], d.lowinc.fillna(0) * (d.goal - d.canopy).clip(lower=0)))
+    for q, x in (("Maryland reach", B.share(m, T)), ("Maryland size", B.share(m, P)), ("short reach", B.share(s, T)), ("short size", B.share(s, P)),
+                 ("short minus Maryland, reach", B.share(s, T) - B.share(m, T)), ("redlining clause adds", B.share(m, T) - B.share(base & m, T)),
+                 ("same number at random", 100 * B.sums((m & ~base) * P) * B.sums(~base * T) / B.sums(~base * P) / B.sums(T)),
+                 ("expected need, top 20%", w), ("Tree Equity Score, top 20%", t), ("expected need minus Tree Equity Score", w - t),
+                 ("expected need minus low income x canopy gap", w - g)):
+        rows.append((name, q, *ci(x), len(d), d.ua.nunique()))
+
+
+L = D[~D.design]
+low = lambda d, col, q: d.low_n * (cum_share(d, col) <= q)
+run("as in the plan", L)
+run("canopy from Google imagery only", L[L.source.str.startswith("google")])
+run("redlining clause: any 10% of area in D", L, md=lambda d, c: c["income75"] | c["unemp1"] | c["housing"] | (d.d_share >= .1).to_numpy())
+run("redlining clause: grade in Tree Equity Score", L, md=lambda d, c: c["income75"] | c["unemp1"] | c["housing"] | (d.holc_tes == "D").to_numpy())
+run("least shaded fifth", L, lambda d: low(d, "veg15", .2))
+run("least shaded third", L, lambda d: low(d, "veg15", 1 / 3))
+run("tree shade under 5% of area", L, lambda d: d.low_n * (d.veg15 < (5 if d.veg15.max() > 1 else .05)))
+run("total shade, buildings included", L, lambda d: low(d, "tot15", .25))
+run("hottest quarter", L, lambda d: d.low_n * (cum_share(d, "heat") >= .75))
+run("least shaded quarter and hottest half", L, lambda d: low(d, "veg15", .25) * (cum_share(d, "heat") >= .5))
+run("all residents, not only low income", L, lambda d: d["pop"] * d.dark)
+run("residents of colour", L, lambda d: d["pop"] * d.poc.fillna(0) * d.dark)
+run("without the largest city", L[L.muni != L.groupby("muni")["pop"].sum().idxmax()])
+even = L.copy()
+even["pop"] = even["pop"] / even.groupby("muni")["pop"].transform("sum") * 1e5
+even["low_n"], even["target"] = even["pop"] * even.lowinc.fillna(0), even["pop"] * even.lowinc.fillna(0) * even.dark
+run("every municipality counts the same", even)
+run("graded land only", L[L[["a_share", "b_share", "c_share", "d_share"]].sum(axis=1) >= .5])
+run("Baltimore (design area)", D[D.muni == "Baltimore, MD"])
+R = pd.DataFrame(rows, columns="check quantity estimate lo hi n urban_areas".split())
+R.to_csv("tree_law/checks.csv", index=False, float_format="%.3f")
+print(R.pivot(index="check", columns="quantity", values="estimate").loc[R.check.unique()].round(1).to_string())
+print(R[R.quantity.str.contains("minus|adds")].round(1).to_string(index=False))
+c = clauses(L.reset_index(drop=True)); d = L.reset_index(drop=True)
+r = pd.read_csv("tree_law/design_rules.csv"); r = r[~r.rule.str.contains("canopy")]
+P, T = d["pop"].to_numpy(float), d.target.to_numpy(float)
+for k in (33, 50, 65):
+    b = r[r["size"] <= k].nlargest(1, "reach").iloc[0]; s = apply(b.rule, c)
+    print(f"best rule without trees, size <= {k} in design: {b.rule}; locked reach {100 * s @ T / T.sum():.1f}, size {100 * s @ P / P.sum():.1f}")
+a = apply(short, c); m = maryland(c); print("m residents eligible", (m @ P / 1e6).round(2), (a @ P / 1e6).round(2), "| housing adds to canopy_low30: reach", (100 * (a & ~c["canopy_low30"]) @ T / T.sum()).round(1))
