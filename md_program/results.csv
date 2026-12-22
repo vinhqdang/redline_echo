@@ -39,186 +39,146 @@ map check,tracts where the official map agrees with the two tests and redlining,
 "jump, unemployment test",balance: shade,-0.2073,,,4.0000
 "jump, unemployment test",balance: low income,-0.0542,-0.1113,-0.0180,329.0000
 "jump, unemployment test",balance: log density,-0.5825,-1.0704,-0.1811,302.0000
-where,sites: share on eligible tracts,98.3296,,,8022.0000
-where,trees: share on eligible tracts,94.4770,,,20315.0000
-where,vsites: share on eligible tracts,32.2204,,,4283.0000
-where,vtrees: share on eligible tracts,32.6923,,,6084.0000
-where,residents: share on eligible tracts,50.0824,,,3607.0000
-"eligible, least canopy quarter",share of trees,20.1428,13.2795,29.5554,1943.0000
-"eligible, least canopy quarter",share of residents,29.3735,26.8178,32.1601,1943.0000
-"eligible, least canopy quarter","ratio, trees",0.6857,0.4522,1.0024,1943.0000
-"eligible, least canopy quarter",share of sites,23.4914,15.5266,32.5481,1943.0000
-"eligible, least canopy quarter",share of residents,29.3735,26.8178,32.1601,1943.0000
-"eligible, least canopy quarter","ratio, sites",0.7997,0.5375,1.0917,1943.0000
+where,sites: share on eligible tracts,98.5041,,,8022.0000
+where,trees: share on eligible tracts,94.9545,,,20315.0000
+where,vsites: share on eligible tracts,30.7261,,,4283.0000
+where,vtrees: share on eligible tracts,29.8817,,,6084.0000
+where,residents: share on eligible tracts,48.3227,,,3607.0000
+"eligible, least canopy quarter",share of trees_on,20.3266,13.4708,29.6851,2703.0000
+"eligible, least canopy quarter",share of residents,29.0975,26.4942,31.9210,2703.0000
+"eligible, least canopy quarter","ratio, trees_on",0.6986,0.4646,1.0153,2703.0000
+"eligible, least canopy quarter",share of sites_on,23.4371,15.5342,32.4282,2703.0000
+"eligible, least canopy quarter",share of residents,29.0975,26.4942,31.9210,2703.0000
+"eligible, least canopy quarter","ratio, sites_on",0.8055,0.5392,1.1021,2703.0000
 "voucher, least canopy quarter",share of vtrees,12.2452,8.9369,16.3284,3607.0000
 "voucher, least canopy quarter",share of residents,25.0011,23.0811,26.9869,3607.0000
 "voucher, least canopy quarter","ratio, vtrees",0.4898,0.3610,0.6480,3607.0000
 "voucher, least canopy quarter",share of vsites,12.0009,9.1368,15.3048,3607.0000
 "voucher, least canopy quarter",share of residents,25.0011,23.0811,26.9869,3607.0000
 "voucher, least canopy quarter","ratio, vsites",0.4800,0.3723,0.6026,3607.0000
-"eligible, least shaded quarter",share of trees,19.0465,10.8315,31.1188,568.0000
-"eligible, least shaded quarter",share of residents,26.6961,21.0862,32.1438,568.0000
-"eligible, least shaded quarter","ratio, trees",0.7135,0.4106,1.1429,568.0000
-"eligible, least shaded quarter",share of sites,19.4768,10.6981,32.5669,568.0000
-"eligible, least shaded quarter",share of residents,26.6961,21.0862,32.1438,568.0000
-"eligible, least shaded quarter","ratio, sites",0.7296,0.4090,1.2047,568.0000
+"eligible, least shaded quarter",share of trees_on,18.9523,10.7436,31.0009,599.0000
+"eligible, least shaded quarter",share of residents,25.2970,19.8540,30.7532,599.0000
+"eligible, least shaded quarter","ratio, trees_on",0.7492,0.4400,1.1954,599.0000
+"eligible, least shaded quarter",share of sites_on,19.3622,10.5869,32.4344,599.0000
+"eligible, least shaded quarter",share of residents,25.2970,19.8540,30.7532,599.0000
+"eligible, least shaded quarter","ratio, sites_on",0.7654,0.4300,1.2572,599.0000
 "voucher, least shaded quarter",share of vtrees,6.0914,1.4925,14.0499,614.0000
 "voucher, least shaded quarter",share of residents,24.9148,19.8691,30.0601,614.0000
 "voucher, least shaded quarter","ratio, vtrees",0.2445,0.0645,0.5327,614.0000
 "voucher, least shaded quarter",share of vsites,4.8485,1.6129,10.0594,614.0000
 "voucher, least shaded quarter",share of residents,24.9148,19.8691,30.0601,614.0000
 "voucher, least shaded quarter","ratio, vsites",0.1946,0.0697,0.3760,614.0000
-"eligible, hottest quarter",share of trees,18.5328,12.0857,27.5474,1943.0000
-"eligible, hottest quarter",share of residents,29.7979,26.9675,32.7813,1943.0000
-"eligible, hottest quarter","ratio, trees",0.6219,0.4086,0.9064,1943.0000
-"eligible, hottest quarter",share of sites,21.7039,14.8337,30.2472,1943.0000
-"eligible, hottest quarter",share of residents,29.7979,26.9675,32.7813,1943.0000
-"eligible, hottest quarter","ratio, sites",0.7284,0.5026,0.9967,1943.0000
+"eligible, hottest quarter",share of trees_on,18.7455,12.2536,27.7980,2703.0000
+"eligible, hottest quarter",share of residents,30.4438,27.5418,33.4503,2703.0000
+"eligible, hottest quarter","ratio, trees_on",0.6157,0.4075,0.8915,2703.0000
+"eligible, hottest quarter",share of sites_on,21.7034,14.8788,30.1490,2703.0000
+"eligible, hottest quarter",share of residents,30.4438,27.5418,33.4503,2703.0000
+"eligible, hottest quarter","ratio, sites_on",0.7129,0.4921,0.9770,2703.0000
 "voucher, hottest quarter",share of vtrees,8.5634,6.3727,11.3326,3607.0000
 "voucher, hottest quarter",share of residents,25.0151,23.0470,27.0265,3607.0000
 "voucher, hottest quarter","ratio, vtrees",0.3423,0.2552,0.4421,3607.0000
 "voucher, hottest quarter",share of vsites,9.6661,7.3745,12.3805,3607.0000
 "voucher, hottest quarter",share of residents,25.0151,23.0470,27.0265,3607.0000
 "voucher, hottest quarter","ratio, vsites",0.3864,0.2987,0.4881,3607.0000
-"eligible, lowest Tree Equity Score quarter",share of trees,22.0132,14.9896,31.7376,1943.0000
-"eligible, lowest Tree Equity Score quarter",share of residents,30.3054,27.6445,33.1032,1943.0000
-"eligible, lowest Tree Equity Score quarter","ratio, trees",0.7264,0.4943,1.0394,1943.0000
-"eligible, lowest Tree Equity Score quarter",share of sites,24.6957,17.0451,33.3651,1943.0000
-"eligible, lowest Tree Equity Score quarter",share of residents,30.3054,27.6445,33.1032,1943.0000
-"eligible, lowest Tree Equity Score quarter","ratio, sites",0.8149,0.5695,1.0967,1943.0000
+"eligible, lowest Tree Equity Score quarter",share of trees_on,22.2136,15.1673,32.0273,2703.0000
+"eligible, lowest Tree Equity Score quarter",share of residents,30.9312,28.2859,33.7472,2703.0000
+"eligible, lowest Tree Equity Score quarter","ratio, trees_on",0.7182,0.4933,1.0262,2703.0000
+"eligible, lowest Tree Equity Score quarter",share of sites_on,24.7026,17.0857,33.3419,2703.0000
+"eligible, lowest Tree Equity Score quarter",share of residents,30.9312,28.2859,33.7472,2703.0000
+"eligible, lowest Tree Equity Score quarter","ratio, sites_on",0.7986,0.5584,1.0728,2703.0000
 "voucher, lowest Tree Equity Score quarter",share of vtrees,10.5358,6.7636,15.2082,3607.0000
 "voucher, lowest Tree Equity Score quarter",share of residents,25.2351,23.3776,27.2120,3607.0000
 "voucher, lowest Tree Equity Score quarter","ratio, vtrees",0.4175,0.2729,0.6020,3607.0000
 "voucher, lowest Tree Equity Score quarter",share of vsites,10.4366,7.3137,14.3028,3607.0000
 "voucher, lowest Tree Equity Score quarter",share of residents,25.2351,23.3776,27.2120,3607.0000
 "voucher, lowest Tree Equity Score quarter","ratio, vsites",0.4136,0.2919,0.5666,3607.0000
-"eligible, target",share of trees,10.2077,5.4588,17.2461,
-"eligible, target",share of residents,10.8050,8.3898,13.3044,
-"eligible, target","ratio, trees",0.9447,0.5341,1.5273,
-"eligible, target",share of sites,10.2675,5.3460,17.5696,
-"eligible, target",share of residents,10.8050,8.3898,13.3044,
-"eligible, target","ratio, sites",0.9503,0.5207,1.5899,
-"by county, Baltimore City",share of trees,21.4186,11.9846,34.8552,572.0000
-"by county, Baltimore City",share of residents,26.5549,20.8772,32.3569,572.0000
-"by county, Baltimore City","ratio, trees",0.8066,0.4620,1.2833,572.0000
-"by county, Baltimore City",share of sites,18.9650,10.5536,31.9668,572.0000
-"by county, Baltimore City",share of residents,26.5549,20.8772,32.3569,572.0000
-"by county, Baltimore City","ratio, sites",0.7142,0.4055,1.2012,572.0000
-"by county, Prince George's",share of trees,23.0237,12.8373,37.3698,337.0000
-"by county, Prince George's",share of residents,27.3356,21.6768,33.5670,337.0000
-"by county, Prince George's","ratio, trees",0.8423,0.4850,1.3506,337.0000
-"by county, Prince George's",share of sites,28.1509,14.4013,43.1853,337.0000
-"by county, Prince George's",share of residents,27.3356,21.6768,33.5670,337.0000
-"by county, Prince George's","ratio, sites",1.0298,0.5426,1.5713,337.0000
-"by county, Montgomery",share of trees,3.3732,0.4937,24.3357,228.0000
-"by county, Montgomery",share of residents,30.3867,22.9635,38.4586,228.0000
-"by county, Montgomery","ratio, trees",0.1110,0.0176,0.7792,228.0000
-"by county, Montgomery",share of sites,12.2490,2.5510,28.2157,228.0000
-"by county, Montgomery",share of residents,30.3867,22.9635,38.4586,228.0000
-"by county, Montgomery","ratio, sites",0.4031,0.0894,0.9529,228.0000
-"by county, the rest",share of trees,24.3177,9.0268,45.6541,806.0000
-"by county, the rest",share of residents,31.4023,27.3140,35.5461,806.0000
-"by county, the rest","ratio, trees",0.7744,0.2828,1.4733,806.0000
-"by county, the rest",share of sites,33.8235,12.9740,53.1008,806.0000
-"by county, the rest",share of residents,31.4023,27.3140,35.5461,806.0000
-"by county, the rest","ratio, sites",1.0771,0.4306,1.7028,806.0000
-"eligible, canopy tenth","1: trees per 1,000 residents",3.2096,,,251.0000
-"eligible, canopy tenth","1: sites per 1,000 residents",1.2137,,,251.0000
-"eligible, canopy tenth","2: trees per 1,000 residents",6.6802,,,250.0000
-"eligible, canopy tenth","2: sites per 1,000 residents",3.2262,,,250.0000
-"eligible, canopy tenth","3: trees per 1,000 residents",5.7870,,,215.0000
-"eligible, canopy tenth","3: sites per 1,000 residents",2.7542,,,215.0000
-"eligible, canopy tenth","4: trees per 1,000 residents",4.9984,,,193.0000
-"eligible, canopy tenth","4: sites per 1,000 residents",3.3250,,,193.0000
-"eligible, canopy tenth","5: trees per 1,000 residents",7.9172,,,208.0000
-"eligible, canopy tenth","5: sites per 1,000 residents",3.5458,,,208.0000
-"eligible, canopy tenth","6: trees per 1,000 residents",4.6642,,,181.0000
-"eligible, canopy tenth","6: sites per 1,000 residents",2.4649,,,181.0000
-"eligible, canopy tenth","7: trees per 1,000 residents",9.5942,,,173.0000
-"eligible, canopy tenth","7: sites per 1,000 residents",2.8237,,,173.0000
-"eligible, canopy tenth","8: trees per 1,000 residents",20.0364,,,174.0000
-"eligible, canopy tenth","8: sites per 1,000 residents",4.2932,,,174.0000
-"eligible, canopy tenth","9: trees per 1,000 residents",6.6235,,,154.0000
-"eligible, canopy tenth","9: sites per 1,000 residents",4.0926,,,154.0000
-"eligible, canopy tenth","10: trees per 1,000 residents",4.9812,,,144.0000
-"eligible, canopy tenth","10: sites per 1,000 residents",2.4358,,,144.0000
-redlining test,only redlined: tracts,23.0000,,,
-redlining test,"only redlined: residents, thousand",67.0390,,,
-redlining test,"only redlined: trees per 1,000",0.4028,,,
-redlining test,"only redlined: sites per 1,000",0.4028,,,
-redlining test,only redlined: canopy,0.1119,,,
-redlining test,only redlined: veg15,0.1566,,,
-redlining test,only redlined: lowinc,0.1842,,,
-redlining test,only redlined: heat,13.8219,,,
-redlining test,only redlined: low,0.7266,,,
-redlining test,only redlined: dark,0.6460,,,
-redlining test,other eligible: tracts,667.0000,,,
-redlining test,"other eligible: residents, thousand",2578.4910,,,
-redlining test,"other eligible: trees per 1,000",7.4330,,,
-redlining test,"other eligible: sites per 1,000",3.0487,,,
-redlining test,other eligible: canopy,0.3479,,,
-redlining test,other eligible: veg15,0.2578,,,
-redlining test,other eligible: lowinc,0.2958,,,
-redlining test,other eligible: heat,3.6013,,,
-redlining test,other eligible: low,0.2825,,,
-redlining test,other eligible: dark,0.2146,,,
-redlining test,"redlined, any: tracts",78.0000,,,
-redlining test,"redlined, any: residents, thousand",195.1000,,,
-redlining test,"redlined, any: trees per 1,000",7.0220,,,
-redlining test,"redlined, any: sites per 1,000",4.5618,,,
-redlining test,"redlined, any: canopy",0.1543,,,
-redlining test,"redlined, any: veg15",0.1856,,,
-redlining test,"redlined, any: lowinc",0.3574,,,
-redlining test,"redlined, any: heat",12.9301,,,
-redlining test,"redlined, any: low",0.5061,,,
-redlining test,"redlined, any: dark",0.5135,,,
-redlining test,not eligible: tracts,580.0000,,,
-redlining test,"not eligible: residents, thousand",2636.8240,,,
-redlining test,"not eligible: trees per 1,000",0.4255,,,
-redlining test,"not eligible: sites per 1,000",0.0508,,,
-redlining test,not eligible: canopy,0.4332,,,
-redlining test,not eligible: veg15,0.3862,,,
-redlining test,not eligible: lowinc,0.1501,,,
-redlining test,not eligible: heat,0.6430,,,
-redlining test,not eligible: low,0.2061,,,
-redlining test,not eligible: dark,0.0457,,,
-"rules, Baltimore, shade",official map: reach,98.4982,95.3782,100.0000,
-"rules, Baltimore, shade",official map: size,91.9509,,,
+"eligible, target",share of trees,10.2009,5.4257,17.2461,
+"eligible, target",share of residents,10.9669,8.4724,13.5530,
+"eligible, target","ratio, trees",0.9301,0.5269,1.5161,
+"eligible, target",share of sites,10.2593,5.3304,17.5773,
+"eligible, target",share of residents,10.9669,8.4724,13.5530,
+"eligible, target","ratio, sites",0.9355,0.5116,1.5706,
+"by county, Baltimore City",share of trees,21.3271,11.9014,34.8395,603.0000
+"by county, Baltimore City",share of residents,23.9321,18.4939,29.5123,603.0000
+"by county, Baltimore City","ratio, trees",0.8912,0.5109,1.4189,603.0000
+"by county, Baltimore City",share of sites,18.8497,10.3145,31.7202,603.0000
+"by county, Baltimore City",share of residents,23.9321,18.4939,29.5123,603.0000
+"by county, Baltimore City","ratio, sites",0.7876,0.4528,1.3035,603.0000
+"by county, Prince George's",share of trees,22.9353,12.8532,36.9123,475.0000
+"by county, Prince George's",share of residents,27.8497,22.1972,34.0816,475.0000
+"by county, Prince George's","ratio, trees",0.8235,0.4752,1.3146,475.0000
+"by county, Prince George's",share of sites,28.0707,14.3318,43.0953,475.0000
+"by county, Prince George's",share of residents,27.8497,22.1972,34.0816,475.0000
+"by county, Prince George's","ratio, sites",1.0079,0.5305,1.5461,475.0000
+"by county, Montgomery",share of trees,3.3659,0.4937,24.1344,381.0000
+"by county, Montgomery",share of residents,30.6011,23.1248,38.5547,381.0000
+"by county, Montgomery","ratio, trees",0.1100,0.0174,0.7630,381.0000
+"by county, Montgomery",share of sites,12.2244,2.5423,28.2144,381.0000
+"by county, Montgomery",share of residents,30.6011,23.1248,38.5547,381.0000
+"by county, Montgomery","ratio, sites",0.3995,0.0894,0.9344,381.0000
+"by county, the rest",share of trees,25.2932,10.0770,46.7879,1244.0000
+"by county, the rest",share of residents,31.6580,27.4789,35.7905,1244.0000
+"by county, the rest","ratio, trees",0.7990,0.3283,1.4745,1244.0000
+"by county, the rest",share of sites,34.0984,13.1451,53.0497,1244.0000
+"by county, the rest",share of residents,31.6580,27.4789,35.7905,1244.0000
+"by county, the rest","ratio, sites",1.0771,0.4349,1.6941,1244.0000
+"eligible, canopy tenth","1: trees per 1,000 residents",3.5940,,,391.0000
+"eligible, canopy tenth","1: sites per 1,000 residents",1.2786,,,391.0000
+"eligible, canopy tenth","2: trees per 1,000 residents",6.9000,,,381.0000
+"eligible, canopy tenth","2: sites per 1,000 residents",3.3356,,,381.0000
+"eligible, canopy tenth","3: trees per 1,000 residents",5.9772,,,360.0000
+"eligible, canopy tenth","3: sites per 1,000 residents",2.8503,,,360.0000
+"eligible, canopy tenth","4: trees per 1,000 residents",5.0330,,,347.0000
+"eligible, canopy tenth","4: sites per 1,000 residents",3.3504,,,347.0000
+"eligible, canopy tenth","5: trees per 1,000 residents",8.0992,,,356.0000
+"eligible, canopy tenth","5: sites per 1,000 residents",3.6134,,,356.0000
+"eligible, canopy tenth","6: trees per 1,000 residents",4.8532,,,346.0000
+"eligible, canopy tenth","6: sites per 1,000 residents",2.5666,,,346.0000
+"eligible, canopy tenth","7: trees per 1,000 residents",9.8938,,,341.0000
+"eligible, canopy tenth","7: sites per 1,000 residents",2.9348,,,341.0000
+"eligible, canopy tenth","8: trees per 1,000 residents",20.6833,,,366.0000
+"eligible, canopy tenth","8: sites per 1,000 residents",4.4305,,,366.0000
+"eligible, canopy tenth","9: trees per 1,000 residents",7.0115,,,343.0000
+"eligible, canopy tenth","9: sites per 1,000 residents",4.3323,,,343.0000
+"eligible, canopy tenth","10: trees per 1,000 residents",5.3925,,,376.0000
+"eligible, canopy tenth","10: sites per 1,000 residents",2.6144,,,376.0000
+"rules, Baltimore, shade",official map: reach,95.0928,90.6635,98.3140,
+"rules, Baltimore, shade",official map: size,87.4614,,,
 "rules, Baltimore, shade",official map: reach minus official map,0.0000,0.0000,0.0000,
-"rules, Baltimore, shade",official map: program trees on land it makes eligible,99.6293,,,4316.0000
-"rules, Baltimore, shade",official map: program sites on land it makes eligible,99.9716,,,3518.0000
+"rules, Baltimore, shade",official map: program trees on land it makes eligible,99.5134,,,4316.0000
+"rules, Baltimore, shade",official map: program sites on land it makes eligible,99.8294,,,3518.0000
 "rules, Baltimore, shade",canopy lowest 50% or high unemployment: reach,98.0568,95.1823,100.0000,
 "rules, Baltimore, shade",canopy lowest 50% or high unemployment: size,74.1659,,,
-"rules, Baltimore, shade",canopy lowest 50% or high unemployment: reach minus official map,-0.4414,-3.9983,3.4920,
+"rules, Baltimore, shade",canopy lowest 50% or high unemployment: reach minus official map,2.9640,-1.2481,8.0201,
 "rules, Baltimore, shade",canopy lowest 50% or high unemployment: program trees on land it makes eligible,83.7118,,,4316.0000
 "rules, Baltimore, shade",canopy lowest 50% or high unemployment: program sites on land it makes eligible,83.7408,,,3518.0000
 "rules, Baltimore, shade",canopy lowest 30% or public housing: reach,75.7165,66.5584,83.6330,
 "rules, Baltimore, shade",canopy lowest 30% or public housing: size,33.2571,,,
-"rules, Baltimore, shade",canopy lowest 30% or public housing: reach minus official map,-22.7817,-32.1896,-14.6481,
+"rules, Baltimore, shade",canopy lowest 30% or public housing: reach minus official map,-19.3763,-29.3809,-10.4878,
 "rules, Baltimore, shade",canopy lowest 30% or public housing: program trees on land it makes eligible,28.4986,,,4316.0000
 "rules, Baltimore, shade",canopy lowest 30% or public housing: program sites on land it makes eligible,26.6345,,,3518.0000
 "rules, Baltimore, shade","canopy alone, size of the map: reach",100.0000,100.0000,100.0000,
-"rules, Baltimore, shade","canopy alone, size of the map: size",91.8914,,,
-"rules, Baltimore, shade","canopy alone, size of the map: reach minus official map",1.5018,0.0000,4.6218,
-"rules, Baltimore, shade","canopy alone, size of the map: program trees on land it makes eligible",95.0880,,,4316.0000
-"rules, Baltimore, shade","canopy alone, size of the map: program sites on land it makes eligible",95.0824,,,3518.0000
-"rules, State, heat",official map: reach,71.1870,66.2315,75.7321,
-"rules, State, heat",official map: size,50.0824,,,
+"rules, Baltimore, shade","canopy alone, size of the map: size",87.3492,,,
+"rules, Baltimore, shade","canopy alone, size of the map: reach minus official map",4.9072,1.6860,9.3365,
+"rules, Baltimore, shade","canopy alone, size of the map: program trees on land it makes eligible",90.8248,,,4316.0000
+"rules, Baltimore, shade","canopy alone, size of the map: program sites on land it makes eligible",90.5060,,,3518.0000
+"rules, State, heat",official map: reach,70.5170,65.6115,75.0271,
+"rules, State, heat",official map: size,48.3227,,,
 "rules, State, heat",official map: reach minus official map,0.0000,0.0000,0.0000,
-"rules, State, heat",official map: program trees on land it makes eligible,94.4770,,,20315.0000
-"rules, State, heat",official map: program sites on land it makes eligible,98.3296,,,8022.0000
+"rules, State, heat",official map: program trees on land it makes eligible,94.9545,,,20315.0000
+"rules, State, heat",official map: program sites on land it makes eligible,98.5041,,,8022.0000
 "rules, State, heat",canopy lowest 50% or high unemployment: reach,95.4150,93.3380,97.1577,
 "rules, State, heat",canopy lowest 50% or high unemployment: size,56.8401,,,
-"rules, State, heat",canopy lowest 50% or high unemployment: reach minus official map,24.2280,19.1505,29.5522,
+"rules, State, heat",canopy lowest 50% or high unemployment: reach minus official map,24.8980,19.8621,30.1575,
 "rules, State, heat",canopy lowest 50% or high unemployment: program trees on land it makes eligible,65.6510,,,20315.0000
 "rules, State, heat",canopy lowest 50% or high unemployment: program sites on land it makes eligible,79.9925,,,8022.0000
 "rules, State, heat",canopy lowest 30% or public housing: reach,79.1173,75.5658,82.5065,
 "rules, State, heat",canopy lowest 30% or public housing: size,30.7501,,,
-"rules, State, heat",canopy lowest 30% or public housing: reach minus official map,7.9304,2.3387,13.7327,
+"rules, State, heat",canopy lowest 30% or public housing: reach minus official map,8.6003,3.0314,14.3370,
 "rules, State, heat",canopy lowest 30% or public housing: program trees on land it makes eligible,37.6618,,,20315.0000
 "rules, State, heat",canopy lowest 30% or public housing: program sites on land it makes eligible,31.3637,,,8022.0000
-"rules, State, heat","canopy alone, size of the map: reach",95.0757,92.9847,96.8737,
-"rules, State, heat","canopy alone, size of the map: size",50.0618,,,
-"rules, State, heat","canopy alone, size of the map: reach minus official map",23.8887,18.7756,29.2511,
-"rules, State, heat","canopy alone, size of the map: program trees on land it makes eligible",44.4007,,,20315.0000
-"rules, State, heat","canopy alone, size of the map: program sites on land it makes eligible",52.7425,,,8022.0000
+"rules, State, heat","canopy alone, size of the map: reach",94.4397,92.2848,96.2806,
+"rules, State, heat","canopy alone, size of the map: size",48.3520,,,
+"rules, State, heat","canopy alone, size of the map: reach minus official map",23.9227,18.8527,29.2298,
+"rules, State, heat","canopy alone, size of the map: program trees on land it makes eligible",40.9796,,,20315.0000
+"rules, State, heat","canopy alone, size of the map: program sites on land it makes eligible",49.9252,,,8022.0000

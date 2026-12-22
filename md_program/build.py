@@ -1,5 +1,6 @@
 """Build tracts.csv and blockgroups.csv for the Maryland planting analysis from the inputs in data/."""
 import numpy as np
+import shapely
 import pandas as pd
 import geopandas as gpd
 from scipy.spatial import cKDTree
@@ -74,6 +75,31 @@ def wmean(df, by, w, cols):
 def inside(points, polys):
     j = gpd.sjoin(points[['geometry']], polys[['geometry']], how='inner', predicate='intersects')
     return points.index.isin(j.index)
+
+
+def parts(polys, m, red):
+    """Share of each area on a map: through redlining only, redlining and another test, other tests only, and any."""
+    m = gpd.GeoDataFrame({'red': np.asarray(red)}, geometry=m.geometry.make_valid().values, crs=m.crs)
+    m = pd.concat([m[m.red].explode(), m[~m.red].explode()], ignore_index=True)
+    left, right = m.sindex.query(polys.geometry, predicate='intersects')
+    z = pd.DataFrame({'i': left, 'red': m.red.to_numpy()[right]})
+    z['g'] = shapely.intersection(shapely.make_valid(polys.geometry.values[left]), m.geometry.values[right])
+    out = np.zeros((len(polys), 4))
+    for i, q in z.groupby('i'):
+        r, o, a = (shapely.area(shapely.union_all(x.values, grid_size=.01)) for x in (q.g[q.red], q.g[~q.red], q.g))
+        out[i] = a - o, r + o - a, a - r, a
+    return pd.DataFrame(out, polys.index, ['only', 'both', 'other', 'any']).div(polys.geometry.area, axis=0).clip(0, 1)
+
+
+def stand(pts, m, red):
+    """The part of the map each planting stands on; within 30 m counts, for streets at an edge."""
+    def hit(k, far):
+        q = gpd.sjoin_nearest(pts, m.loc[k, ['geometry']], max_distance=30) if far else gpd.sjoin(pts, m.loc[k, ['geometry']], predicate='within')
+        return pts.index.isin(q.index)
+    r, o = hit(red, False), hit(~red, False)
+    miss = ~(r | o)
+    r, o = r | (miss & hit(red, True)), o | (miss & hit(~red, True))
+    return pd.Series(np.select([r & ~o, r & o, o], ['only', 'both', 'other'], 'none'), pts.index)
 
 
 def main():
@@ -253,15 +279,29 @@ def main():
         'veg15': ret._veg1500, 'tot15': ret._tot1500, 'heat': ret.temp_diff, 'lowinc': ret.pctpov,
         'poc': ret.pctpoc, 'tes': ret.tes, 'holc': ret.holc_grade, 'tract10': ret.tract10,
     }, index=ret.index)
-    b['on2021'] = ret.tract10.isin(mp.index).astype(int)
     b['qualifying'] = ret.tract10.map(mp.Qualifying)
-    b['on2024'] = ret.on2024
-    b['on2026'] = ret.on2026
+    # The redlining test makes only the graded land eligible, not its tract, so eligibility is a share of the area.
+    # Plantings count as eligible where they stand (30 m allowed for streets at an edge).
+    red = m21.Qualifying.str.contains('Redlined')
+    # a shape with both kinds of test in its label counts for both
+    both = m21[red & m21.Qualifying.ne('Redlined')]
+    f21, fr = pd.concat([m21, both]).reset_index(drop=True), np.r_[red.to_numpy(), np.zeros(len(both), bool)]
+    for k, v in parts(ret, f21, fr).items():
+        b['e_' + k] = v
+    for y, m in (('2024', m24), ('2026', m26)):
+        b['e' + y] = parts(ret, m, np.zeros(len(m), bool))['any']
+    rank_of = stand(pts, f21, pd.Series(fr))
+    for k in ('other', 'both', 'only'):
+        for pg, (cs, ct) in (('cbt', ('sites', 'trees')), ('voucher', ('vsites', 'vtrees')), ('any', ('asites', 'atrees'))):
+            z = rank_of.eq(k) & (pl.prog.eq(pg) if pg != 'any' else True)
+            q = pl.trees[z].groupby(pbg[z])
+            b[f'{cs}_{k}'], b[f'{ct}_{k}'] = q.size().reindex(b.geoid).fillna(0).to_numpy(), q.sum().reindex(b.geoid).fillna(0).to_numpy()
     b['hud'] = ret.hud
     tbr = tb.loc[ret.index]
     for c in ['sites', 'trees', 'vsites', 'vtrees', 'osites', 'otrees']:
         b[c] = tbr[c]
     big = pl.prog.eq('cbt') & pl.data_source.eq('Survey123 Polygon')
+    big &= rank_of.ne('none')
     b['ptrees'] = pl.trees[big].groupby(pbg[big]).sum().reindex(b.geoid).fillna(0).to_numpy()
     b['sites'] = b.sites.astype(int)
     b['vsites'] = b.vsites.astype(int)
