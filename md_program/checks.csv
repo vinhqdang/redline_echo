@@ -1,0 +1,118 @@
+name,estimate,lo,hi,n
+listed acres on eligible land,24948.0500,,,
+"share of listed acres in hottest quarter, eligible land",12.0296,,,
+"share of listed acres in least canopy quarter, eligible land",21.1921,,,
+"ratio to residents, hottest quarter, trees",0.6486,0.4187,0.9490,1943.0000
+"ratio to listed acres, hottest quarter, trees",1.6065,1.0083,2.4568,1943.0000
+"ratio to residents, hottest quarter, trees, without Baltimore city",0.5696,0.3063,0.9301,1371.0000
+"ratio to residents, hottest quarter, trees, without Prince George's",0.7486,0.4193,1.1951,1606.0000
+"ratio to residents, hottest quarter, trees, without Montgomery",0.7360,0.4960,1.0306,1715.0000
+"ratio to residents, hottest quarter, sites",0.7289,0.5151,0.9920,1943.0000
+"ratio to listed acres, hottest quarter, sites",1.8056,1.1946,2.6807,1943.0000
+"ratio to residents, hottest quarter, sites, without Baltimore city",0.6316,0.3823,0.9342,1371.0000
+"ratio to residents, hottest quarter, sites, without Prince George's",0.8456,0.5515,1.2540,1606.0000
+"ratio to residents, hottest quarter, sites, without Montgomery",0.7386,0.5150,1.0249,1715.0000
+"ratio to residents, hottest quarter, trees, without the ten block groups with most trees",0.7611,0.5704,0.9946,1935.0000
+"ratio to residents, hottest quarter, trees, only where the State lists space",0.6753,0.3365,1.1525,970.0000
+"ratio to residents, least canopy quarter, trees",0.7181,0.4642,1.0615,1943.0000
+"ratio to listed acres, least canopy quarter, trees",0.9953,0.6227,1.5982,1943.0000
+"ratio to residents, least canopy quarter, trees, without Baltimore city",0.7065,0.4145,1.1406,1371.0000
+"ratio to residents, least canopy quarter, trees, without Prince George's",0.6521,0.3458,1.0826,1606.0000
+"ratio to residents, least canopy quarter, trees, without Montgomery",0.8198,0.5475,1.1538,1715.0000
+"ratio to residents, least canopy quarter, sites",0.8010,0.5449,1.1279,1943.0000
+"ratio to listed acres, least canopy quarter, sites",1.1103,0.7085,1.7122,1943.0000
+"ratio to residents, least canopy quarter, sites, without Baltimore city",0.9047,0.5372,1.3024,1371.0000
+"ratio to residents, least canopy quarter, sites, without Prince George's",0.6756,0.4224,1.0292,1606.0000
+"ratio to residents, least canopy quarter, sites, without Montgomery",0.8315,0.5592,1.1835,1715.0000
+"ratio to residents, least canopy quarter, trees, without the ten block groups with most trees",0.8595,0.6331,1.1114,1935.0000
+"ratio to residents, least canopy quarter, trees, only where the State lists space",0.6854,0.3518,1.1947,970.0000
+"times as many trees per quarter of heat rank, given residents, listed acres, county",0.8221,0.6318,1.0698,1719.0000
+"times as many trees per quarter of canopy rank, given residents, listed acres, county",1.1434,0.9563,1.3672,1719.0000
+"times as many sites per quarter of heat rank, given residents, listed acres, county",0.9223,0.4841,1.7572,1719.0000
+"times as many sites per quarter of canopy rank, given residents, listed acres, county",1.0267,0.8734,1.2069,1719.0000
+official map: share of low-income residents of the hottest quarter,71.1870,66.1439,75.9442,
+official map: minus official map,0.0000,0.0000,0.0000,
+official map: size,50.0824,,,
+official map: share of all low-income residents,66.1908,,,
+canopy alone: share of low-income residents of the hottest quarter,95.0757,92.8871,96.8824,
+canopy alone: minus official map,23.8887,18.8687,29.2555,
+canopy alone: size,50.0618,,,
+canopy alone: share of all low-income residents,59.4157,,,
+Tree Equity Score: share of low-income residents of the hottest quarter,87.5714,84.9498,90.0525,
+Tree Equity Score: minus official map,16.3844,10.9236,21.9910,
+Tree Equity Score: size,50.1052,,,
+Tree Equity Score: share of all low-income residents,61.3224,,,
+low income alone: share of low-income residents of the hottest quarter,88.7488,86.8260,90.5036,
+low income alone: minus official map,17.5618,12.4706,22.6505,
+low income alone: size,50.0070,,,
+low income alone: share of all low-income residents,78.2470,,,
+official map and canopy below the county middle: share of low-income residents of the hottest quarter,67.9923,62.6771,72.6920,
+official map and canopy below the county middle: minus official map,-3.1947,-5.0537,-1.7366,
+official map and canopy below the county middle: size,28.3019,,,
+official map and canopy below the county middle: share of all low-income residents,41.8104,,,
+official map or canopy lowest quarter: share of low-income residents of the hottest quarter,91.4859,88.9853,93.7602,
+official map or canopy lowest quarter: minus official map,20.2989,16.4726,24.5911,
+official map or canopy lowest quarter: size,60.3726,,,
+official map or canopy lowest quarter: share of all low-income residents,75.3686,,,
+only redlined: trees,27.0000,,,
+only redlined: sites,27.0000,,,
+"only redlined: listed acres per 1,000 residents",0.3313,,,
+"other eligible in Baltimore City: listed acres per 1,000 residents",4.6047,,,
+"other eligible in Baltimore City: trees per 1,000",9.4161,,,
+only redlined: share in Baltimore City,96.8198,,,
+correlation of canopy and heat ranks,-0.7982,,,
+Baltimore City residents on eligible land,92.0054,,,
+"ratio to residents, hottest quarter of the State, trees",0.7365,0.4956,1.0242,1943.0000
+hottest quarter by State: official map reach,78.9323,74.6962,82.9640,
+"hottest quarter by State: canopy alone ranked over the State, minus official map",18.5002,14.4712,23.0561,
+"hottest quarter by State: Tree Equity Score ranked over the State, minus official map",10.9623,6.5267,15.6629,
+"hottest quarter by State: low income alone ranked over the State, minus official map",12.9166,9.2522,16.7641,
+"hottest quarter by State: canopy alone ranked within county, minus official map",8.4959,3.3150,13.7801,
+"hottest quarter by State: official map and canopy below the State middle, minus official map",-1.7211,-2.8852,-0.7381,
+"hottest quarter by State: official map and canopy below the State middle, size",31.7344,,,
+hottest quarter by county: official map reach,71.1870,66.1439,75.9442,
+"hottest quarter by county: canopy alone ranked over the State, minus official map",21.1123,16.0493,26.4982,
+"hottest quarter by county: Tree Equity Score ranked over the State, minus official map",19.3442,14.1147,24.4664,
+"hottest quarter by county: low income alone ranked over the State, minus official map",18.5705,14.0921,23.2508,
+"hottest quarter by county: canopy alone ranked within county, minus official map",23.8887,18.8687,29.2555,
+"hottest quarter by county: official map and canopy below the State middle, minus official map",-4.0233,-5.8653,-2.4242,
+"hottest quarter by county: official map and canopy below the State middle, size",31.7344,,,
+share of eligible residents in the hottest quarter of the State,34.1381,,,
+"ratio to listed acres, hottest quarter of the State, trees",2.1840,1.4376,3.2781,1943.0000
+"eligible, least hot half: listed acres per 1,000 residents",14.0816,,,
+"eligible, least hot half: trees per 1,000 residents",9.2883,,,
+"eligible, least hot half: trees per listed acre",0.6596,,,
+"eligible, hottest quarter: listed acres per 1,000 residents",3.8071,,,
+"eligible, hottest quarter: trees per 1,000 residents",4.8712,,,
+"eligible, hottest quarter: trees per listed acre",1.2795,,,
+"reach, hottest quarter by county: canopy alone",95.0757,92.8871,96.8824,
+"reach, hottest quarter by county: Tree Equity Score",87.5714,84.9498,90.0525,
+"reach, hottest quarter by county: low income alone",88.7488,86.8260,90.5036,
+hottest quarter by county: canopy minus Tree Equity Score,7.5043,4.7451,10.3040,
+hottest quarter by county: canopy minus low income,6.3269,3.6216,8.8845,
+"reach, hottest quarter by State: canopy alone",97.4325,96.1851,98.5244,
+"reach, hottest quarter by State: Tree Equity Score",89.8946,87.6159,92.1916,
+"reach, hottest quarter by State: low income alone",91.8489,90.3046,93.2551,
+hottest quarter by State: canopy minus Tree Equity Score,7.5378,5.2898,9.8176,
+hottest quarter by State: canopy minus low income,5.5836,3.7827,7.4793,
+official map and canopy below the county middle: share of eligible land's acres kept,46.3915,,,
+official map and canopy below the county middle: share of eligible land's trees kept,45.6115,,,
+official map and canopy below the county middle: share of eligible land's sites kept,53.0930,,,
+official map and canopy below the county middle: share of eligible low-income residents kept,63.1665,,,
+official map and canopy below the State middle: share of eligible land's acres kept,56.2119,,,
+official map and canopy below the State middle: share of eligible land's trees kept,55.6920,,,
+official map and canopy below the State middle: share of eligible land's sites kept,75.1170,,,
+official map and canopy below the State middle: share of eligible low-income residents kept,74.0289,,,
+tracts on the official map,717.0000,,,
+tracts with program trees,320.0000,,,
+"trees in the largest ten block groups, percent",32.0069,,,
+qualify only through High Unemployment: share of eligible residents,46.0426,,,
+qualify only through High Unemployment: low-income share,19.3384,,,
+qualify only through High Unemployment: heat difference,1.0150,,,
+qualify only through Low Income: share of eligible residents,14.2568,,,
+qualify only through Low Income: low-income share,34.0974,,,
+qualify only through Low Income: heat difference,3.9210,,,
+qualify only through Redlined: share of eligible residents,2.5340,,,
+qualify only through Redlined: low-income share,18.4153,,,
+qualify only through Redlined: heat difference,13.8219,,,
+all urban residents: heat difference,2.2543,,,

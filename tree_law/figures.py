@@ -91,7 +91,8 @@ for a, on, col, t in ((ax[0], m.target > 0, ORANGE, "Least shaded quarter"), (ax
     m[on].plot(ax=a, color=col, ec="white", lw=.15)
     if (m.d_share >= .5).any():
         m[m.d_share >= .5].dissolve().boundary.plot(ax=a, color=INK, lw=.7)
-    a.set_title(t, fontsize=8.5)
+    a.set_title(t, fontsize=8.5, y=1.02)
+    a.set(xlim=m.total_bounds[[0, 2]], ylim=m.total_bounds[[1, 3]])
     a.axis("off")
 print("map:", city)
 fig.savefig("paper/figs/map.pdf", dpi=400)
