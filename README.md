@@ -24,9 +24,9 @@ A boundary design for heat risk across 202 cities already exists
 Jump at the boundary (worse side minus better side): +0.06 C (200 m
 bandwidth), +0.16 C (400 m), +0.22 C (600 m). The rise with bandwidth does
 not show that the gap is a smooth gradient: a real jump blurred over ~50-100 m
-(100 m native thermal pixels, imprecise boundary lines, shared arterial
-corridors) produces the same pattern, so these estimates probably understate
-the difference between the two sides. Placebo cutoffs are near zero (-0.03,
+produces the same pattern. A 10-city pilot (`boundary_pilot/`) finds that the
+gap more than doubles once points within 100 m are dropped, and that neither
+thermal pixel size nor arterial roads explains this. Placebo cutoffs are near zero (-0.03,
 -0.05 C). Elevation is balanced (-0.04 m); NDVI is
 slightly lower on the worse side (-0.013 at 400 m), which is consistent with
 the small temperature jump.
