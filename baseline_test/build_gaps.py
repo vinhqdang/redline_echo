@@ -17,6 +17,7 @@ from shapely.validation import make_valid
 LAYERS = {"canopy": "nlcd_tcc_conus_2016_v2021-4", "imperv": "NLCD_2016_Impervious_L48"}
 WCS = ("https://www.mrlc.gov/geoserver/mrlc_download/wcs?service=WCS&version=2.0.1&request=GetCoverage"
        "&coverageId=mrlc_download__{}&subset=X({},{})&subset=Y({},{})&format=image/geotiff")
+SUFFIX = ""  # separate raster cache for a wider set of areas
 FWD = Transformer.from_crs(4326, 5070, always_xy=True)
 
 
@@ -43,7 +44,7 @@ def city(job):
     P = {k: shapely.transform(g, lambda c: np.column_stack(FWD.transform(c[:, 0], c[:, 1]))) for k, g in geo.items()}
     b = shapely.total_bounds(np.array(list(P.values())))
     box = [int(b[0]) - 600, int(b[2]) + 600, int(b[1]) - 600, int(b[3]) + 600]
-    tag = f"{st}_{name}".replace(" ", "_").replace("/", "_")
+    tag = f"{st}_{name}".replace(" ", "_").replace("/", "_") + SUFFIX
     R = {k: raster(k, tag, box) for k in LAYERS}
     a, tr = R["canopy"]
     with rasterio.open(f"data/nlcd/{tag}_lst.tif") as t:  # from add_temperature.py
