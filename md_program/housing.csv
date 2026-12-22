@@ -133,3 +133,13 @@ residents of projects | hot within State | map with housing,79.7779,75.7492,83.5
 "same share per county, within 500 m | equal weight | low-income residents of Baltimore City",97.9644,96.1211,99.2783
 "same share per county, within 500 m | equal weight minus map | low-income residents of Baltimore City",-0.0544,-1.7815,1.3067
 "same share per county, within 500 m | equal weight minus Tree Equity Score | low-income residents of Baltimore City",1.0533,-1.3250,3.5880
+"same share per county, whole tracts only | size",47.3301,,
+"same share per county, whole tracts only | equal weight minus map | low-income in hottest quarter",17.1660,12.4333,22.1839
+"same share per county, whole tracts only | equal weight minus map | all low-income",2.9597,-0.2444,6.0162
+"same share per county, whole tracts only | equal weight minus map | all in hottest quarter",21.6393,16.0544,26.9515
+"same share per county, whole tracts only | equal weight minus map | residents of color in hottest quarter",21.4060,15.4049,27.2714
+"same share per county, whole tracts only | equal weight minus map | all residents of color",-1.2292,-5.0409,2.4696
+"same share per county, whole tracts only | equal weight minus map | worst health quarter in hottest quarter",5.2268,-1.4620,11.8681
+"same share per county, whole tracts only | equal weight minus map | low-income, hot within urban area",12.9992,8.8829,17.3589
+"same share per county, whole tracts only | equal weight minus map | low-income, hot within State",13.8485,9.9197,17.9750
+"same share per county, whole tracts only | equal weight minus map | low-income residents of Baltimore City",-1.7635,-5.7746,1.7264

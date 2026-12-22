@@ -53,3 +53,6 @@ same version is ahead of Maryland's tests on five of five measures; against Tree
 
 **Planned rates.** The plan named trees and sites per 1,000 residents. On that scale no jump is clear (2.9 [-5.8, 11.2]; 0.9 [-0.3, 1.9]). The inverse
 hyperbolic sine, on which both rise, was not planned.
+
+Counting whole tracts only, never above a county's total, the same-share version covers 47.3% of residents; the lead in hot places stays (17.2 [12.4,
+22.2]) but the gain among all low-income residents is unclear (3.0 [-0.2, 6.0]). The paper says so.

@@ -78,14 +78,14 @@ X = {**c.goals, **{f"low-income, hot within {tl}": c.P * c.li * (c.rank(c.d, "he
      "low-income residents of Baltimore City": c.P * c.li * c.city}
 
 
-def by_county(z, e):
+def by_county(z, e, whole=False):
     """Tracts in order of z within each county, up to the residents of the county on map e; the last tract counts in part."""
     out = np.zeros(len(q))
     for g in c.T.county.unique():
         i = np.flatnonzero(c.T.county == g)
         i = i[np.lexsort((tie[i], z[i]))]
         out[i] = np.clip(((c.P * e)[(c.d.county == g).to_numpy()].sum() - (np.cumsum(q[i]) - q[i])) / np.maximum(q[i], 1), 0, 1)
-    return out[c.u]
+    return (np.floor(out + 1e-9) if whole else out)[c.u]
 
 
 for v, e in {"no housing": c.E, **{k: V[k][0] for k in ("within 250 m", "within 500 m")}}.items():
@@ -95,4 +95,8 @@ for v, e in {"no housing": c.E, **{k: V[k][0] for k in ("within 250 m", "within 
         put(f"same share per county, {v} | equal weight | {n}", 100 * m @ x / x.sum(), *c.pc(c.f(m, x)))
         for l, z in (("map", e), ("Tree Equity Score", s)):
             put(f"same share per county, {v} | equal weight minus {l} | {n}", 100 * (m - z) @ x / x.sum(), *c.pc(c.f(m, x) - c.f(z, x)))
+m = by_county(r["income"] + r["canopy"], c.E, whole=True)
+put("same share per county, whole tracts only | size", 100 * m @ c.P / c.P.sum(), np.nan, np.nan)
+for n, x in X.items():
+    put(f"same share per county, whole tracts only | equal weight minus map | {n}", 100 * (m - c.E) @ x / x.sum(), *c.pc(c.f(m, x) - c.f(c.E, x)))
 pd.DataFrame(OUT, columns="name estimate lo hi".split()).to_csv("md_program/housing.csv", index=False, float_format="%.4f")
