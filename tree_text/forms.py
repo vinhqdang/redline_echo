@@ -37,6 +37,24 @@ def mean_num(x, top):
     return np.mean(n) if n else np.nan
 
 
+WORDS = {w: str(i) for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split(), 1)}
+WORDS.update({"fifteen": "15", "twenty": "20", "thirty": "30", "forty": "40", "fifty": "50"})
+
+
+def age_num(x):
+    """Mean age; ages written as words are read too."""
+    return mean_num(re.sub(r"[a-z]+", lambda m: WORDS.get(m.group(), m.group()), str(x or "").lower()), 120)
+
+
+def share_num(x):
+    """First share on the line, or the middle of a range ("60-70"); later figures describe something else."""
+    m = re.search(r"(\d+(?:\.\d+)?)\s*%?\s*(?:-|to)\s*(\d+(?:\.\d+)?)", str(x or ""))
+    if m and float(m[1]) < float(m[2]) <= 100:
+        return (float(m[1]) + float(m[2])) / 2
+    m = re.search(r"\d+(?:\.\d+)?", str(x or ""))
+    return float(m[0]) if m and float(m[0]) <= 100 else np.nan
+
+
 def income(x):
     n = [float(v.replace(",", "")) * (1000 if m else 1)
          for v, m in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*(M\b)?", str(x or "")) if v.strip(",")]
@@ -72,8 +90,8 @@ if __name__ == "__main__":
                 age, inc, imp = g(a, "3", "c", "1"), g(a, "2", "b"), g(a, "1", "d")
                 text = " | ".join([g(a, "1", "a"), g(a, "1", "b"), g(a, "1", "c"), g(a, "5")])
                 name = ""
-            rows.append(dict(state=st, city=city, label=str(lab).strip(), layout=t, age=mean_num(age, 120), income=income(inc),
-                             improved=mean_num(imp, 100), words=len(re.findall(r"[A-Za-z]+", text)), name=name,
+            rows.append(dict(state=st, city=city, label=str(lab).strip(), layout=t, age=age_num(age), income=income(inc),
+                             improved=share_num(imp), words=len(re.findall(r"[A-Za-z]+", text)), name=name,
                              school=int(bool(re.search(r"\bschool", text, re.I))), match=int(bool(TREE.search(text))), text=text))
     d = pd.DataFrame(rows)
     d.to_csv("data/tree_text/forms.csv", index=False)
