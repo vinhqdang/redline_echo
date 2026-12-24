@@ -16,6 +16,14 @@ effects with city-clustered SEs, housing-policy framing) and submitted to
 *International Journal of Housing Policy* (Taylor & Francis) in Sept 2026;
 rejected 26 Oct 2026 without reviewer comments.
 
+A second, separate manuscript, "Who is eligible for trees? Redlining, income
+and heat in Maryland's tree equity law" (Quang-Vinh Dang and Thi-Hong-Hanh
+Nguyen), was submitted to *Urban Forestry & Urban Greening* (Elsevier) on
+24 Dec 2026 as an Original Paper. Status: submitted; manuscript number
+pending. Double anonymized review, so no preprint before a decision. Files are
+in `paper/` (submitted version: commit `c36065a`); analyses are in
+`md_program/` (Maryland) and `tree_law/` (other cities).
+
 Follow-up analysis (`rd_lst_boundary.py`, results in `rd_results.csv`):
 regression discontinuity in Landsat 8/9 summer land-surface temperature at
 boundaries between adjacent HOLC grades, 68 cities, random-effects pooled.
