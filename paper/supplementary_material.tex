@@ -1,0 +1,80 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{lmodern,booktabs,amsmath,array}
+\usepackage[T1]{fontenc}
+\newcommand{\ci}[2]{[#1, #2]}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{document}
+\noindent\textbf{\large Supplementary material}
+
+\medskip\noindent Who is eligible for trees? Redlining, income and heat in Maryland's tree equity law
+
+\section*{Planned tests and their results}
+
+Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests. There were three studies: the first in 52 urban areas, then Maryland, then the 51 urban areas of Section~5.6 of the article, which are nearly the same places as the first. Comparisons that the plans listed as secondary are in the repository. Maryland's tests are the four in its 2021 law: land graded D (hazardous) by the Home Owners' Loan Corporation (HOLC) in the 1930s, high unemployment, low median household income, or a housing project. Tree Equity Score is American Forests' published index of priority for tree planting.
+
+The first study worked with block groups. It searched 6,852 combinations of legal tests in 26 urban areas and tried the best in the other 26. It also compared scores that order places by need. The first need score multiplies the low-income share by the missing canopy; the second multiplies it by the chance that a place with that canopy lies in the least shaded quarter. The original plan called for a ``strong result'' only if three tests held: the chosen rule beats Maryland's tests, the first need score beats Tree Equity Score, and redlining adds less than 3 points. The second failed. An amendment, written after the first 26 areas were seen and before the others were opened, added two tests: a shorter rule (canopy in the lowest 30\%, or public housing) that should reach as many people with fewer eligible, and the second need score. Both were met, although the interval for the shorter rule allows a loss, and the redlining result depends on coding. The amendment also asked whether HOLC grades improve a prediction of low shade beyond canopy; they did not (area under the curve 0.88 with and without them).
+
+\begin{table}[ht]
+\caption{Planned tests, Maryland. The inverse hyperbolic sine is close to a logarithm but allows zero. Rules in the lower part choose block groups; the group reached is low-income residents of the least shaded or hottest quarter.}\label{tab:p1}
+\scriptsize\linespread{1}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.52\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}
+\toprule
+Test & Result & Outcome\\
+\midrule
+Chance of any program planting rises at the thresholds (main) & 12.8 points \ci{$-$1.9}{28.3} & not shown\\
+\quad half and double bandwidth & \ci{$-$7.4}{33.6}, \ci{0.5}{23.8} & \\
+Trees per 1,000 residents & 2.9 \ci{$-$5.8}{11.2} & not shown\\
+Sites per 1,000 residents & 0.9 \ci{$-$0.3}{1.9} & not shown\\
+Trees per 1,000 residents, inverse hyperbolic sine (not planned) & 0.49 \ci{0.07}{0.91} & rise; unclear at half the bandwidth\\
+\quad half and double bandwidth & \ci{$-$0.09}{1.01}, \ci{0.19}{0.84} & \\
+Sites per 1,000 residents, inverse hyperbolic sine (not planned) & 0.32 \ci{0.08}{0.57} & rise\\
+\quad any planting: income threshold; unemployment threshold & 5.6 \ci{$-$21.0}{33.3}; 16.8 \ci{$-$2.3}{39.9} & not shown\\
+\quad sites, inverse hyperbolic sine: income threshold; unemployment threshold & 0.02 \ci{$-$0.12}{0.22}; 0.48 \ci{0.15}{0.88} & rise at one\\
+Voucher trees, the same (should not change) & 0.01 \ci{$-$0.45}{0.36} & no change\\
+Trees relative to residents, least canopy quarter (main) & 0.70 \ci{0.46}{1.03} & inconclusive\\
+\quad hottest quarter & 0.62 \ci{0.41}{0.90} & below 1\\
+\quad least shaded quarter, Baltimore City & 0.75 \ci{0.44}{1.20} & inconclusive\\
+\quad low-income residents of that quarter & 0.93 \ci{0.53}{1.52} & inconclusive\\
+Canopy lowest 50\% or unemployment over 1.5 times the state rate, minus the map: shade, Baltimore City (size 74.2\%; map 87.5\%) & 3.0 points \ci{$-$1.2}{8.0} & unclear\\
+\quad heat, whole State (size 56.8\%; map 48.3\%) & 24.9 points \ci{19.9}{30.2} & gain, larger size\\
+Canopy lowest 30\% or public housing, minus the map: shade, Baltimore City (size 33.3\%) & $-$19.4 points \ci{$-$29.4}{$-$10.5} & loss\\
+\quad heat, whole State (size 30.8\%) & 8.6 points \ci{3.0}{14.3} & gain\\
+Low canopy alone at the size of the map: shade, Baltimore City & 4.9 points \ci{1.7}{9.3} & gain\\
+\quad heat, whole State & 23.9 points \ci{18.9}{29.2} & gain\\
+Share of planted program trees on land each rule allows, whole State, in the order above & 66\%, 38\%, 41\%; map 95\% & descriptive\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Planned tests, other cities. Upper part: low-income residents of the least shaded quarter in 26 urban areas kept for testing, with block groups at least half D counted as redlined. Lower part: 51 urban areas, groups in the order low-income residents of the least shaded quarter, all low-income residents, all residents of that quarter.}\label{tab:p2}
+\scriptsize\linespread{1}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.52\textwidth}>{\raggedright\arraybackslash}p{.27\textwidth}>{\raggedright\arraybackslash}p{.15\textwidth}@{}}
+\toprule
+Test & Result & Outcome\\
+\midrule
+Rule chosen in the other half (canopy lowest 50\% or unemployment over 1.5 times the state rate), minus Maryland's tests, at 63.5\% against 65.5\% of residents & 15.4 points \ci{10.4}{23.9} & met\\
+\quad Low canopy alone at 65.5\% (not planned) & 15.8 points \ci{9.8}{24.4} & \\
+Planned need score (low-income share weighted by missing canopy), minus Tree Equity Score, at 20\% of residents & 6.2 points \ci{$-$0.6}{10.5} & not met\\
+Redlining adds less than 3 points to Maryland's other tests & 2.0 points \ci{1.2}{3.0} & met, but depends on coding\\
+\quad with D counted from 10\% of a block group, or any overlap & 3.3, 4.3 points & not met\\
+Original condition for a strong result: the chosen rule, the need score and the redlining test all met & & not met\\
+Added before testing: shorter rule (canopy lowest 30\% or public housing), minus Maryland's tests, at 31.3\% of residents & 0.3 points \ci{$-$6.8}{12.8} & met; the interval allows a loss\\
+\quad share of 500 other random halves in which it was met & 71\% & \\
+\quad the same rule, all low-income residents & 36\% against 79\% & much lower\\
+Second need score (low-income share times the chance of low shade given canopy), minus Tree Equity Score, at 20\% of residents (added before testing) & 11.2 points \ci{3.6}{16.1} & met\\
+\quad distance from the canopy goal reached (secondary) & 42\% against 46\% & behind\\
+\midrule
+Equal-weight ranking clearly ahead on three groups, first run (block groups; whole tracts counted as redlined; 68.6\% of residents eligible): Maryland's tests & 15.2, 4.8, 21.0 points & three of three\\
+\quad Tree Equity Score & 2.2, 9.7, $-$0.4 points & two of three\\
+Block groups, redlining by area: Maryland's tests & 17.3, 4.3, 23.5 points & three of three\\
+\quad Tree Equity Score & 2.9, 10.2, $-$0.3 points & two of three\\
+The same with tracts: Maryland's tests & 13.5, 0.3, 19.4 points & two of three\\
+\quad Tree Equity Score & 1.1, 5.9, $-$1.2 points & one of three\\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

@@ -51,7 +51,7 @@ ax[0].plot([x0 + 500, x0 + 5500], [y0 + 1500] * 2, color=INK, lw=1.2)
 ax[0].text(x0 + 3000, y0 + 1800, "5 km", ha="center", fontsize=8)
 ax[0].annotate("N", (x0 + 3000, y0 + 5800), (x0 + 3000, y0 + 3400), ha="center", fontsize=8, arrowprops=dict(arrowstyle="->", lw=.9))
 fig.subplots_adjust(wspace=.02, hspace=.06)
-fig.savefig("paper/figs/baltimore.pdf", dpi=400)
+fig.savefig("paper/figs/Figure_2.pdf", dpi=400)
 
 # two goals at once, for ways that choose the same number of residents
 K = pd.read_csv("md_program/checks.csv").set_index("name")
@@ -79,4 +79,4 @@ ax[1].set(xlim=(58, 92), ylim=(74, 100), title="51 other urban areas, 64.5% of r
 for a in ax:
     a.title.set_fontsize(8.5)
 fig.subplots_adjust(wspace=.3)
-fig.savefig("paper/figs/goals.pdf")
+fig.savefig("paper/figs/Figure_1.pdf")
