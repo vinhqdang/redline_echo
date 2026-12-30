@@ -57,20 +57,24 @@ fig.savefig("paper/figs/Figure_5.pdf", dpi=400)
 K = pd.read_csv("md_program/checks.csv").set_index("name")
 T = pd.read_csv("tree_law/transfer.csv")
 T = T[(T.unit == "tracts") & (T.areas == "all") & (T.what == "reach")].set_index(["way", "target"])
+N = pd.read_csv("tree_law/newareas.csv")
+N = N[N.areas == "new areas"].set_index(["way", "group"])
 fig, ax = plt.subplots(1, 2, figsize=(7.1, 3.1))
+f51, a51 = plt.subplots(figsize=(3.8, 3.1))
 W = [("Map of 2021", "map 2021", "Maryland's tests", INK, (7, -10), "left"), ("Tree Equity\nScore 2026", "Tree Equity Score", "Tree Equity Score", MUTED, (-7, -21), "right"),
      ("Low canopy", "low canopy", "low canopy", MUTED, (-6, 6), "right"), ("Low income", "low income", "low income", MUTED, (7, -10), "left"),
      ("Income and canopy,\nplaces free", "equal weight", "equal weight", BLUE, (-7, 5), "right")]
 R = pd.read_csv("md_program/revision_reach.csv").set_index("group")
-for a, j in zip(ax, (0, 1)):
+for a, j in ((ax[0], 0), (ax[1], 1), (a51, 2)):
     for n, k, v, c, o, ha in W:
         if j == 0:
             x, y = K.loc[f"tracts | {k} | all low-income"], K.loc[f"tracts | {k} | low-income in hottest quarter"]
         else:
-            x, y = T.loc[(v, "all low-income")], T.loc[(v, "low-income, least shaded quarter")]
+            x, y = (N.loc[(v, "all low-income")], N.loc[(v, "low-income, hottest quarter")]) if j == 1 else (T.loc[(v, "all low-income")], T.loc[(v, "low-income, least shaded quarter")])
             n = "Maryland's tests" if n == "Map of 2021" else n
             if k == "equal weight":
-                n, o, ha = "Income and\ncanopy", (7, 5), "left"
+                n, o, ha = ("Income and canopy,\nmunicipal shares kept", (-2, 13), "center") if j == 1 else ("Income and\ncanopy", (7, 5), "left")
+                c = ORANGE if j == 1 else c
         a.plot([x.lo, x.hi], [y.estimate] * 2, color=c, lw=1, alpha=.5)
         a.plot([x.estimate] * 2, [y.lo, y.hi], color=c, lw=1, alpha=.5)
         a.scatter(x.estimate, y.estimate, s=46, color=c, ec="white", lw=1.2, zorder=3)
@@ -84,9 +88,12 @@ for a, j in zip(ax, (0, 1)):
     a.grid(color="#eceae5", lw=.6)
     a.set_axisbelow(True)
 ax[0].set(xlim=(43, 92), ylim=(64, 100), title="Maryland, 48.3% of residents eligible", xlabel="Of all low-income residents, % eligible", ylabel="Of low-income residents of the\nhottest quarter, % eligible")
-ax[1].set(xlim=(58, 92), ylim=(74, 100), title="51 other urban areas, 64.5% of residents eligible", xlabel="Of all low-income residents, % eligible", ylabel="Of low-income residents of the\nleast shaded quarter, % eligible")
-for a in ax:
+e_, u_ = N.loc[("Maryland's tests", "size"), "estimate"], pd.read_csv("tree_law/newareas_by_area.csv").set.eq("new areas").sum()
+ax[1].set(xlim=(43, 92), ylim=(64, 100), title=f"{u_} new urban areas, {e_:.1f}% of residents eligible", xlabel="Of all low-income residents, % eligible", ylabel="Of low-income residents of the\nhottest quarter, % eligible")
+a51.set(xlim=(58, 92), ylim=(74, 100), title="51 urban areas, 64.5% of residents eligible", xlabel="Of all low-income residents, % eligible", ylabel="Of low-income residents of the\nleast shaded quarter, % eligible")
+for a in (*ax, a51):
     a.title.set_fontsize(8.5)
+f51.savefig("paper/figs/goals51.pdf")
 fig.subplots_adjust(wspace=.3)
 fig.savefig("paper/figs/Figure_1.pdf")
 

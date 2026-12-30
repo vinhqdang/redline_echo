@@ -109,8 +109,10 @@ Date & Commit & Step\\
 22 Dec, 23:04 & 0976a8f & County shares kept: the last version added, after the other results\\
 30 Dec, 02:10 & 901435e & Draws of blocks of land and efficiency\\
 30 Dec, 02:48 & 19dd299 & Study 3: rule, outcomes and criteria fixed, with the list of further checks\\
-30 Dec, 02:50 & 66476a3 & Results in 601 new urban areas\\
+30 Dec, 02:50 & 66476a3 & Results in new urban areas (601, with Washington by mistake)\\
 30 Dec, 02:58 & 0407abf & Historical comparison and checks. The comparison with the 2026 map and the count of variants were not in the plan\\
+30 Dec, 03:34 & 7576b25 & Plan for correcting the sample of new areas, and criteria for partial exchanges there\\
+30 Dec, 03:43 & c10b1d0 & Results for both\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -119,7 +121,9 @@ Date & Commit & Step\\
 
 \textbf{Departures in Study 2.} The planting tests, named as main results, were inconclusive and are no longer the lead. Trees and sites per resident were first analyzed on an inverse hyperbolic sine scale that the plan did not mention.
 
-\textbf{Study 3.} Both criteria were met. The plan gave the redlining test no part in the new places. After the results were known we corrected two errors in the code. Block groups in Connecticut had not been matched to public housing, because sources use different county codes there (the lead in hot places was 9.25 before and is 9.24 now). And the check with census blocks had included blocks outside the urban areas (18.2 before, 18.5 now). Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests of Studies 1 and 2.
+\textbf{Study 3.} Both criteria were met. The plan gave the redlining test no part in the new places. After the results were known we corrected four errors in the code. The first concerns the sample. The plan leaves out the Washington area, but the code looked for a name that the source writes in another way, so the area stayed in with its 1.9 million residents. With it the lead in hot places was 9.2 points in 601 areas; without it, as planned, it is 9.0 in 600. The plan did not exclude five smaller areas that lie wholly or partly in Maryland (Bel Air--Aberdeen, Frederick, Hagerstown, Salisbury and Waldorf), although 228 of their block groups, with 364,000 residents, belong to Study 2. A strict sample without them shares no block group with Study 2, which the code now checks; its lead is 8.9. Second, block groups in Connecticut had not been matched to public housing, because sources use different county codes there (this changed the lead by 0.01). Third, the check with census blocks had included blocks outside the urban areas (18.2 before, 18.5 now). Fourth, in the historical comparison five tracts without a median income had been ranked on low income of 2020--2024. With that of 2015--2019 the results are the same to two decimals; the census counted nobody in these tracts for whom poverty status is determined in 2015--2019, so their share is set to zero and they do not enter the outcome.
+
+\textbf{Partial exchanges.} That stopping early might do better than full replacement was first seen in Maryland. Before running exchanges in the new areas we set two criteria: at a gap of 0.20 a clear lead of at least three quarters of the full one, which was met (87\%), and at a gap of 0.05 a reach in hot places clearly above that of full replacement, which was not met (Table~\ref{tab:exnew}). Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests of Studies 1 and 2.
 
 \begin{table}[ht]
 \caption{Planned tests, Maryland. The inverse hyperbolic sine is close to a logarithm but allows zero. Rules in the lower part choose block groups; the group reached is low-income residents of the least shaded or hottest quarter.}\label{tab:p1}
@@ -186,7 +190,7 @@ The same with tracts: Maryland's tests & 13.5, 0.3, 19.4 points & two of three\\
 
 \section{Regression discontinuity}
 
-\textbf{Design.} The two tests with a numeric threshold were used. The running variable for income is the distance of a tract's 2015--2019 median household income below the income line of \$63,604 (75\% of the state median); for unemployment, the distance of the rounded rate above the state rate of 5.1\%, with the cutoff between the two tenths. Each is divided by its standard deviation over all tracts. A tract enters the income sample if it does not have high unemployment and has no redlined land, and the unemployment sample if it is not below the income line and has no redlined land, so that crossing the threshold is what makes it eligible. A tract below both thresholds is in both samples; the pooled sample stacks them, and standard errors are clustered by tract. Land near housing projects may be funded on either side of a threshold. We did not remove such tracts, which would make a true jump look smaller.
+\textbf{Design.} The two tests with a numeric threshold were used. The running variable for income is the distance of a tract's 2015--2019 median household income below the income line of \$63,603.75 (75\% of the state median); for unemployment, the distance of the rounded rate above the state rate of 5.1\%, with the cutoff between the two tenths. Each is divided by its standard deviation over all tracts. A tract enters the income sample if it does not have high unemployment and has no redlined land, and the unemployment sample if it is not below the income line and has no redlined land, so that crossing the threshold is what makes it eligible. A tract below both thresholds is in both samples; the pooled sample stacks them, and standard errors are clustered by tract. Land near housing projects may be funded on either side of a threshold. We did not remove such tracts, which would make a true jump look smaller.
 
 \textbf{Estimation.} Local linear regression with a triangular kernel; bandwidth $h$ chosen to minimize the mean squared error, separately for each outcome and sample, the same on both sides; bias bandwidth $1.5h$; robust bias-corrected intervals \citep{rdrobust}. The density test is that of \citet{rddensity}.
 
@@ -252,7 +256,7 @@ The same with tracts: Maryland's tests & 13.5, 0.3, 19.4 points & two of three\\
 
 \textbf{What is estimated.} Reach in urban Maryland is a description of a full set of places. Draws of tracts ask how much a result depends on the particular tracts that make up the State, if they are thought of as draws from a larger set of like places. Draws of blocks of land ask the same for whole neighborhoods. Neither says anything about other states; Study 3 does.
 
-\textbf{Blocks of land.} Tracts are given to square blocks by their interior point. The correlation of tract values falls to about 0.1 or below beyond 10 km (Table~\ref{tab:corr}), which is why we show blocks of 10 km in the article; Table~\ref{tab:blocks} adds 5 and 20 km. With large blocks there are few independent units, and Baltimore City lies in a handful of them, so these intervals are themselves imprecise.
+\textbf{Blocks of land.} Tracts are given to square blocks by their interior point. The correlation of tract values falls to about 0.1 or less at 10 to 15 km and is mildly negative at 15 to 30 km (Table~\ref{tab:corr}), as rings around a dense center would give. The end of positive likeness is why we show blocks of 10 km in the article; Table~\ref{tab:blocks} adds 5 and 20 km. With large blocks there are few independent units, and Baltimore City lies in a handful of them, so these intervals are themselves imprecise.
 
 \begin{table}[ht]
 \caption{Correlation between the values of two tracts, by the distance between them in km. Unweighted, all pairs in the band.}\label{tab:corr}
@@ -398,12 +402,32 @@ Trees, within the other counties & 0.80 \ci{0.33}{1.47} & \\
 
 \section{Single urban areas}
 
-\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 601 areas. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 98\% of the 62 larger ones.
+\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 600 areas. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 98\% of the 61 larger ones.
 
 \begin{figure}[ht]
 \includegraphics[width=\textwidth]{newareas}
-\caption{Lead of the frozen rule over Maryland's tests in 601 urban areas not used before. The orange line is the median. Values beyond the ends of the axis are drawn at the ends.}\label{fig:new}
+\caption{Lead of the frozen rule over Maryland's tests in 600 new urban areas. The orange line is the median. Values beyond the ends of the axis are drawn at the ends.}\label{fig:new}
 \end{figure}
+
+In these areas block groups and tracts with equal values were ranked in order of their codes, while in Maryland they share a middle rank. When they share a middle rank here too, for heat as well, the lead is 9.0 points in hot places \ci{7.7}{10.4} and 0.2 among all low-income residents, the same as before.
+
+\begin{table}[ht]
+\caption{Partial exchanges in the 600 new areas: difference in reach from full replacement, in points, with 95\% intervals from draws of urban areas. Leads over Maryland's tests are in the article.}\label{tab:exnew}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Smallest gap & Low-income, hot places & All low-income & All residents, hot places\\
+\midrule
+0.05 & $-$0.2 \ci{$-$0.3}{0.0} & 0.4 \ci{0.3}{0.4} & $-$0.5 \ci{$-$0.8}{$-$0.3}\\
+0.10 & $-$0.5 \ci{$-$0.7}{$-$0.2} & 0.7 \ci{0.5}{0.8} & $-$1.3 \ci{$-$1.7}{$-$0.9}\\
+0.20 & $-$1.2 \ci{$-$1.7}{$-$0.7} & 1.1 \ci{0.9}{1.3} & $-$2.9 \ci{$-$3.6}{$-$2.2}\\
+0.30 & $-$2.7 \ci{$-$3.4}{$-$2.1} & 1.1 \ci{0.9}{1.4} & $-$4.9 \ci{$-$5.8}{$-$4.0}\\
+0.40 & $-$4.4 \ci{$-$5.4}{$-$3.5} & 0.9 \ci{0.6}{1.1} & $-$7.0 \ci{$-$8.2}{$-$5.9}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Without the five areas partly in Maryland, a gap of 0.20 gives a lead over Maryland's tests of 7.8 points in hot places \ci{6.8}{8.9} and 1.3 among all low-income residents \ci{1.0}{1.6}, and a gap of 0.05 differs from full replacement by $-$0.1 points in hot places \ci{$-$0.3}{0.0}.
 
 \textbf{The 51 areas used before.} Figure~\ref{fig:forest} applies the same rule, with every municipality keeping its share, to the areas with HOLC maps. In this figure Maryland's tests include land graded D.
 
@@ -412,7 +436,7 @@ Trees, within the other counties & 0.80 \ci{0.33}{1.47} & \\
 \caption{Lead of the ranking on income and canopy over Maryland's tests in 51 urban areas used before, every municipality keeping its share.}\label{fig:forest}
 \end{figure}
 
-The first comparison in these areas used ranks within municipalities and one total for all. In the 51 other urban areas, Maryland's tests would make 64.5\% of residents eligible. Choosing tracts of the same size, the ranking on income and canopy reached more people than Maryland's tests in four groups, by 8.4 to 19.4 points, and as many of all low-income residents (Table~\ref{tab:other}). It reached more than Tree Equity Score in three groups: low-income residents of hot places, all residents of hot places, and all low-income residents. For the two groups defined by shade the differences were unclear. In no group was it clearly behind either.
+The first comparison in these areas used ranks within municipalities and one total for all. In the 51 other urban areas, Maryland's tests would make 64.5\% of residents eligible. Choosing tracts of the same size, the ranking on income and canopy reached more people than Maryland's tests in four groups, by 8.4 to 19.4 points, and as many of all low-income residents (Table~\ref{tab:other}, Fig.~\ref{fig:goals51}). It reached more than Tree Equity Score in three groups: low-income residents of hot places, all residents of hot places, and all low-income residents. For the two groups defined by shade the differences were unclear. In no group was it clearly behind either.
 
 \begin{table}[ht]
 \caption{Results in 51 urban areas elsewhere (55.2 million residents, 64.5\% eligible in each row; tracts). Percent of each group eligible, and difference in points between the ranking on income and canopy and others, with 95\% intervals.}\label{tab:other}
@@ -437,6 +461,11 @@ Income and canopy & 93.4 & 87.3 & 91.2 & 85.7 & 77.8\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=.55\textwidth]{goals51}
+\caption{Ways to choose the same number of residents in 51 urban areas: all low-income residents and low-income residents of the least shaded quarter. Lines are 95\% intervals.}\label{fig:goals51}
+\end{figure}
 
 Here too the definition of heat matters. With the hottest quarter taken within urban areas, the lead among low-income residents of hot places was 7.3 points over Maryland's tests \ci{4.2}{11.8} and 4.8 over Tree Equity Score \ci{3.0}{6.5}. With one hottest quarter over all 51 areas it was 2.6 \ci{0.6}{7.6} and 7.2 \ci{3.3}{8.7}. Low canopy alone did better than the ranking on income and canopy for all residents of the least shaded and the hottest places, and worse for low-income residents overall.
 
@@ -494,7 +523,7 @@ Ranks within counties, shares free & $-$2.2 & 3.9 & 6.6 & 13.0 & 21.1 & 95\\
 \textbf{Efficiency.} Table~\ref{tab:eff}.
 
 \begin{table}[ht]
-\caption{Efficiency: share of eligible residents who belong to each group, percent, with 95\% intervals. Same size in each row (48.3\% of residents); the hottest quarter is defined within counties. In the lower part every county keeps its share of eligible residents.}\label{tab:eff}
+\caption{Efficiency: share of eligible residents who belong to each group, percent, with 95\% intervals. Each row covers 48.3\% of residents, except low canopy in the upper part (48.2\%, because only whole tracts are taken); the hottest quarter is defined within counties. In the lower part every county keeps its share of eligible residents.}\label{tab:eff}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lccc@{}}
@@ -516,18 +545,22 @@ Income and canopy & 13.8 \ci{12.6}{15.1} & 31.5 \ci{30.2}{32.8} & 42.2 \ci{38.9}
 \end{tabular}
 \end{table}
 
-\textbf{Gain and disruption.} For block group $i$ let $P_i$ be its residents, $G_i$ its low-income residents if it is a hot place and zero otherwise, $x_i^0$ the share eligible on the map and $x_i$ the share eligible after the change. The benchmark solves
+\textbf{Gain and disruption.} The benchmark chooses tracts. For tract $j$, let $A_j$ be its residents who are not eligible on the map and $R_j$ those who are (a tract can hold both, through redlined land); $a_j$ the number of residents added and $r_j$ the number removed; $g_j^+$ and $g_j^-$ the shares of the target group, low-income residents of hot places, among the first and the second; and $\ell_j^+$ and $\ell_j^-$ the same shares for all low-income residents. $C_k$ is the set of tracts of county $k$, and $D$ the largest number of residents allowed to lose eligibility; the tables give it as a percentage of all residents. The benchmark solves
 \begin{equation*}
 \begin{aligned}
-\max_x\;& \sum_i G_i x_i\\
-\text{subject to}\;& \sum_{i\in C_k} P_i x_i = B_k \text{ for every county } k,\\
-& \sum_i P_i \max(x_i^0-x_i,0)\le D,\qquad 0\le x_i\le 1,
+\max_{a,r}\;& \sum_j \left(g_j^+a_j-g_j^-r_j\right)\\
+\text{subject to}\;& \sum_{j\in C_k}(a_j-r_j)=0 \text{ for every county } k,\\
+& \sum_j r_j\le D,\qquad 0\le a_j\le A_j,\qquad 0\le r_j\le R_j.
 \end{aligned}
 \end{equation*}
-where $B_k$ is the number of eligible residents of county $k$ on the map. Block groups of a tract are treated alike within its eligible and its other land, so that the choice remains one of tracts. As totals are fixed, the residents who gain equal those who lose, and total turnover is twice $D$. A variant adds $\sum_i L_i x_i \ge \sum_i L_i x_i^0$, with $L_i$ the low-income residents. Table~\ref{tab:turn} gives both, and the exchanges by rank. For these, let $z_j$ be the mean of tract $j$'s ranks for low income and low canopy within its county (low values are needier). In each county the eligible tract with the highest $z$ and the tract with the lowest $z$ that is not yet eligible exchange as many residents as the smaller of the two holds, and this repeats as long as the difference in $z$ exceeds the set gap. Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
+Residents within the eligible part of a tract are treated alike, and so are those in the rest of it. As many residents gain eligibility as lose it, so $2\sum_j r_j\le 2D$ residents change status, with equality only when the limit binds. A variant forbids a net loss of low-income residents, $\sum_j(\ell_j^+a_j-\ell_j^-r_j)\ge 0$.
+
+Several choices can give the same highest reach $V^*$. We therefore solve two further programs under the same constraints: the first finds the smallest $\sum_j r_j$ that still gives $V^*$ (to within one part in ten million), and the second, among those choices, the highest reach among all low-income residents. Table~\ref{tab:turn} reports the last. With this last step the variant gives the same result at every limit, since the choice found already raises the number of eligible low-income residents. The smallest share of residents who must lose eligibility for the highest reach of all (95.4\%) is 13.0\%.
+
+The table also gives the exchanges by rank. For these, let $z_j$ be the mean of tract $j$'s ranks for low income and low canopy within its county (low values are needier). In each county the eligible tract with the highest $z$ and the tract with the lowest $z$ that is not yet eligible exchange as many residents as the smaller of the two holds, and this repeats as long as the difference in $z$ exceeds the set gap. Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
 
 \begin{table}[ht]
-\caption{Gain and disruption, every county keeping its share. Left column: limit on the residents who lose eligibility (benchmark) or smallest gap in mean rank (exchanges). Residents in percent of all, reach in percent, low-income residents in thousands. The map reaches 70.5\% and 64.7\%. For the benchmark only the reach in hot places is unique; other choices with the same reach can differ in the last three columns.}\label{tab:turn}
+\caption{Gain and disruption, every county keeping its share. Left column: limit on the residents who lose eligibility (benchmark) or smallest gap in mean rank (exchanges). Residents in percent of all, reach in percent, low-income residents in thousands. The map reaches 70.5\% and 64.7\%. The benchmark rows show, among choices with the highest reach in hot places, one with the fewest residents who lose and then the highest reach among all low-income residents.}\label{tab:turn}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lccccc@{}}
@@ -536,21 +569,13 @@ where $B_k$ is the number of eligible residents of county $k$ on the map. Block 
  & who lose & income, hot & low-income & who gain & who lose\\
 \midrule
 \multicolumn{6}{@{}l}{Best possible (linear program)}\\
-\quad 1\% & 1.0 & 75.8 & 64.8 & 22 & 21\\
-\quad 2\% & 2.0 & 79.4 & 65.1 & 39 & 33\\
-\quad 5\% & 5.0 & 87.0 & 65.4 & 77 & 69\\
-\quad 7.5\% & 7.5 & 91.4 & 65.8 & 103 & 90\\
-\quad 10\% & 10.0 & 94.4 & 65.6 & 126 & 115\\
-\quad 12.5\% & 12.5 & 95.3 & 64.6 & 145 & 146\\
-\quad no limit binding & 13.1 & 95.4 & 64.3 & 149 & 153\\
-\multicolumn{6}{@{}l}{Best possible, no net loss of low-income residents}\\
-\quad 1\% & 1.0 & 75.8 & 65.7 & 22 & 11\\
-\quad 2\% & 2.0 & 79.4 & 65.4 & 39 & 30\\
-\quad 5\% & 5.0 & 87.0 & 66.3 & 77 & 57\\
-\quad 7.5\% & 7.5 & 91.4 & 66.6 & 103 & 81\\
-\quad 10\% & 10.0 & 94.4 & 66.4 & 126 & 106\\
-\quad 12.5\% & 12.5 & 95.3 & 65.3 & 145 & 137\\
-\quad no limit binding & 13.1 & 95.4 & 65.2 & 149 & 143\\
+\quad 1\% & 1.0 & 75.8 & 66.3 & 22 & 3\\
+\quad 2\% & 2.0 & 79.4 & 67.3 & 39 & 7\\
+\quad 5\% & 5.0 & 87.0 & 69.1 & 77 & 25\\
+\quad 7.5\% & 7.5 & 91.4 & 69.5 & 103 & 46\\
+\quad 10\% & 10.0 & 94.4 & 69.3 & 126 & 72\\
+\quad 12.5\% & 12.5 & 95.3 & 69.1 & 145 & 93\\
+\quad no limit & 13.0 & 95.4 & 69.0 & 148 & 97\\
 \multicolumn{6}{@{}l}{Exchanges by rank}\\
 \quad 0.50 & 3.2 & 78.4 & 67.2 & 47 & 17\\
 \quad 0.40 & 5.0 & 81.6 & 68.1 & 70 & 30\\

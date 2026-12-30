@@ -73,8 +73,9 @@ shapes, the national tract gazetteer (`data/gaz_tracts.txt`), and for the new ar
 
 | Question | Result (points, 95% interval) |
 |---|---|
-| 601 urban areas not used before, low-income in hot places (test) | +9.2 [7.9, 10.7]: met |
-| The same, all low-income (test: not worse) | +0.3 [-0.1, 0.6]: met |
+| 600 new urban areas, low-income in hot places (test) | +9.0 [7.7, 10.4]: met |
+| The same without five areas partly in Maryland | +8.9 [7.7, 10.4] |
+| The same, all low-income (test: not worse) | +0.2 [-0.1, 0.6]: met, a small loss not excluded |
 | Areas ahead, level, behind | 60%, 21%, 19%; median lead 3.1 |
 | Maryland, nothing observed after 2020 (test) | +14.3 [10.7, 18.2]; 10 km blocks [9.2, 21.0]: met |
 | The same, all low-income | +2.6 [-0.4, 5.5]: unclear |
@@ -88,3 +89,10 @@ shapes, the national tract gazetteer (`data/gaz_tracts.txt`), and for the new ar
 | Same result of the law's numeric tests in 95% of draws of survey error | 40% of residents |
 
 The discontinuity design has unbalanced covariates (low income, density) and is no longer given weight.
+
+**Partial exchange** (`PLAN_exchange.md`). Exchanging only tracts whose mean ranks differ by over 0.20 in the 600 new areas: +7.8 [6.8, 8.9], 87% of the full lead (criterion met), 7.9% of residents lose
+eligibility in place of 13.8%, all low-income +1.3 [1.0, 1.6]. Stopping at 0.05 was not better than full replacement in hot places (-0.2 [-0.3, 0.0], criterion not met); in Maryland +0.8 [-0.6, 2.2].
+The best possible reach in Maryland, 95.4%, needs at least 13.0% of residents to lose eligibility.
+
+**Corrections.** The first run of the new areas kept Washington in by mistake (601 areas, +9.2) and missed public housing in Connecticut; census blocks outside the urban areas were counted; five tracts in the
+historical comparison were ranked on newer low income (no effect).
