@@ -113,6 +113,7 @@ Date & Commit & Step\\
 30 Dec, 02:58 & 0407abf & Historical comparison and checks. The comparison with the 2026 map and the count of variants were not in the plan\\
 30 Dec, 03:34 & 7576b25 & Plan for correcting the sample of new areas, and criteria for partial exchanges there\\
 30 Dec, 03:43 & c10b1d0 & Results for both\\
+30 Dec, 04:09 & 78f701d & Share of gain kept, change outside hot places, areas without change, gap of zero; not planned\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -402,7 +403,7 @@ Trees, within the other counties & 0.80 \ci{0.33}{1.47} & \\
 
 \section{Single urban areas}
 
-\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 600 areas. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 98\% of the 61 larger ones.
+\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 600 areas. Of the 124 areas where the two were level, 43 had no change at all; in the other 81 no low-income resident of a hot place changed status. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 98\% of the 61 larger ones.
 
 \begin{figure}[ht]
 \includegraphics[width=\textwidth]{newareas}
@@ -557,7 +558,36 @@ Residents within the eligible part of a tract are treated alike, and so are thos
 
 Several choices can give the same highest reach $V^*$. We therefore solve two further programs under the same constraints: the first finds the smallest $\sum_j r_j$ that still gives $V^*$ (to within one part in ten million), and the second, among those choices, the highest reach among all low-income residents. Table~\ref{tab:turn} reports the last. With this last step the variant gives the same result at every limit, since the choice found already raises the number of eligible low-income residents. The smallest share of residents who must lose eligibility for the highest reach of all (95.4\%) is 13.0\%.
 
-The table also gives the exchanges by rank. For these, let $z_j$ be the mean of tract $j$'s ranks for low income and low canopy within its county (low values are needier). In each county the eligible tract with the highest $z$ and the tract with the lowest $z$ that is not yet eligible exchange as many residents as the smaller of the two holds, and this repeats as long as the difference in $z$ exceeds the set gap. Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
+Two points matter for reading the benchmark. First, $a_j$ and $r_j$ are continuous, so the program may take part of a tract, and its results are upper limits for real maps. Second, more eligible low-income residents in total does not mean more of them everywhere. With limits of 1, 5, 10 and 12.5\% and with no limit, 1,000, 13,000, 41,000, 47,000 and 48,000 fewer low-income residents outside hot places are eligible than on the map. For exchanges with gaps of 0.40, 0.20 and 0.10 the numbers are 4,000, 9,000 and 20,000, and for the full rule 26,000.
+
+\textbf{Whole tracts.} The county-share rule counts part of the last tract in each county. If only tracts that fit wholly within the county's share are taken, the rule covers 47.3\% of residents, one point less than the map. It still leads the map by 17.2 points among low-income residents of hot places \ci{12.4}{22.2}, and by 3.0 among all low-income residents \ci{$-$0.2}{6.0}.
+
+\textbf{Share of the gain kept.} Table~\ref{tab:kept} gives intervals for the share of the full gain that partial exchanges keep, from the same draws for both. The share is a ratio of two uncertain numbers, so we also give the difference between the partial gain and three quarters of the full one.
+
+\begin{table}[ht]
+\caption{Gain among low-income residents of hot places that partial exchanges keep. Share of the full gain in percent, and partial gain less three quarters of the full gain in points, with 95\% intervals from draws of tracts (Maryland) or urban areas. Added after the results were known.}\label{tab:kept}
+\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Smallest gap & 0.05 & 0.10 & 0.20\\
+\midrule
+\multicolumn{4}{@{}l}{Share of the full gain, \%}\\
+\quad Maryland & 105 \ci{97}{114} & 99 \ci{90}{110} & 86 \ci{74}{100}\\
+\quad Maryland, data before the map & 99 \ci{96}{104} & 99 \ci{93}{107} & 91 \ci{80}{102}\\
+\quad 600 new urban areas & 98 \ci{96}{100} & 95 \ci{92}{98} & 87 \ci{83}{91}\\
+\quad \quad without areas partly in Maryland & 98 \ci{97}{100} & 95 \ci{93}{98} & 87 \ci{83}{92}\\
+\multicolumn{4}{@{}l}{Less three quarters of the full gain, points}\\
+\quad Maryland & 5.4 \ci{3.8}{7.0} & 4.3 \ci{2.6}{6.1} & 2.1 \ci{$-$0.1}{4.2}\\
+\quad Maryland, data before the map & 3.5 \ci{2.5}{4.5} & 3.5 \ci{2.4}{4.7} & 2.2 \ci{0.7}{3.8}\\
+\quad 600 new urban areas & 2.1 \ci{1.8}{2.4} & 1.8 \ci{1.5}{2.1} & 1.1 \ci{0.7}{1.4}\\
+\quad \quad without areas partly in Maryland & 2.1 \ci{1.8}{2.4} & 1.8 \ci{1.5}{2.1} & 1.1 \ci{0.7}{1.4}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:turn} also gives the exchanges by rank. For these, let $z_j$ be the mean of tract $j$'s ranks for low income and low canopy within its county (low values are needier). In each county the eligible tract with the highest $z$ and the tract with the lowest $z$ that is not yet eligible exchange as many residents as the smaller of the two holds, and this repeats as long as the difference in $z$ exceeds the set gap. Full replacement in the article is the county-share rule itself, which fills each county's share in order of $z$, and all differences are taken from it. Exchanges down to a gap of zero give nearly the same choice but not exactly the same. Exchanges stop at tied values of $z$, while the full rule breaks ties in a fixed random order; and in the last tract of a county, which is chosen in part, exchanges keep residents who are already eligible, while the full rule counts the same fraction of everyone. These two reasons account for the whole difference: once ties are broken in the same way, both choose the same number of residents in every tract. The status of 0.03\% of residents differs in Maryland and of 0.27\% in the new areas, and reach in hot places differs by 0.02 and 0.03 points.
+
+Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
 
 \begin{table}[ht]
 \caption{Gain and disruption, every county keeping its share. Left column: limit on the residents who lose eligibility (benchmark) or smallest gap in mean rank (exchanges). Residents in percent of all, reach in percent, low-income residents in thousands. The map reaches 70.5\% and 64.7\%. The benchmark rows show, among choices with the highest reach in hot places, one with the fewest residents who lose and then the highest reach among all low-income residents.}\label{tab:turn}

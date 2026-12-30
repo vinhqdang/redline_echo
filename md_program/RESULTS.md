@@ -96,3 +96,7 @@ The best possible reach in Maryland, 95.4%, needs at least 13.0% of residents to
 
 **Corrections.** The first run of the new areas kept Washington in by mistake (601 areas, +9.2) and missed public housing in Connecticut; census blocks outside the urban areas were counted; five tracts in the
 historical comparison were ranked on newer low income (no effect).
+
+**Added after these results.** Share of the full gain kept at a gap of 0.20: Maryland 86% [74, 100], new areas 87% [83, 91]; above three quarters of the full gain by 2.1 [-0.1, 4.2] and 1.1 [0.7, 1.4] points.
+Low-income residents outside hot places lose reach: full rule -3.3 [-6.9, 0.2] points in Maryland, -3.5 [-4.2, -2.9] in the new areas; gap 0.20 -1.1 [-3.3, 1.2] and -1.5 [-1.9, -1.1].
+Exchanges down to a gap of zero differ from full replacement only through ties and the partly chosen last tract.
