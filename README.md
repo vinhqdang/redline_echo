@@ -23,7 +23,9 @@ Nguyen), was submitted to *Urban Forestry & Urban Greening* (Elsevier) on
 2026 on journal policy grounds, without peer review. The current files in `paper/`
 are prepared for *Applied Spatial Analysis and Policy* (Springer), not yet submitted (version sent to
 *Urban Forestry & Urban Greening*: commit `c36065a`); analyses are in
-`md_program/` (Maryland) and `tree_law/` (other cities).
+`md_program/` (Maryland) and `tree_law/` (other cities). The rule from Maryland was then
+frozen and tested in 601 urban areas not used before and with Maryland data from
+before the map was drawn; it led in both (`md_program/RESULTS.md`, last section).
 
 Follow-up analysis (`rd_lst_boundary.py`, results in `rd_results.csv`):
 regression discontinuity in Landsat 8/9 summer land-surface temperature at

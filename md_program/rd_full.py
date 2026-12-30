@@ -121,7 +121,7 @@ def figure(S, sd_inc, sd_u, rows):
     plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42})
     fig, axes = plt.subplots(1, 2, figsize=(7.1, 2.8))
     panels = [("income", sd_inc / 1000, "Thousand dollars below the income line", "Income test"),
-              ("unemployment", sd_u, "Percentage points above the state rate", "Unemployment test")]
+              ("unemployment", sd_u, "Percentage points above the threshold", "Unemployment test")]
     for ax, (sample, scale, xlab, title) in zip(axes, panels):
         q = S[sample]
         q = q[q["any"].notna()]

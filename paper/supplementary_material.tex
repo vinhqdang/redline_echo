@@ -1,19 +1,125 @@
 \documentclass[11pt]{article}
 \usepackage[margin=2.5cm]{geometry}
-\usepackage{lmodern,booktabs,amsmath,array}
+\usepackage{lmodern,booktabs,amsmath,array,graphicx,longtable}
 \usepackage[T1]{fontenc}
+\usepackage[labelfont=bf,labelsep=space,figurename=Fig.]{caption}
+\usepackage[natbibapa]{apacite}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\renewcommand{\doiprefix}{}
+\AtBeginDocument{\urlstyle{same}\renewcommand{\doi}[1]{\url{https://doi.org/#1}}}
+\bibliographystyle{apacite}
+\graphicspath{{figs/}}
 \newcommand{\ci}[2]{[#1, #2]}
 \renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{\Alph{section}}
 \begin{document}
 \noindent\textbf{\large Supplementary material}
 
-\medskip\noindent Who is eligible for trees? Spatial targeting by redlining, income and heat in Maryland's tree equity law
+\medskip\noindent Targeting urban tree equity without redistributing eligibility across counties: Evidence from Maryland
 
-\section*{Planned tests and their results}
+\section{Data, definitions and years of observation}
 
-Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests. There were three studies: the first in 52 urban areas, then Maryland, then the 51 urban areas of Section~5.7 of the article, which are nearly the same places as the first. Comparisons that the plans listed as secondary are in the repository. Maryland's tests are the four in its 2021 law: land graded D (hazardous) by the Home Owners' Loan Corporation (HOLC) in the 1930s, high unemployment, low median household income, or a housing project. Tree Equity Score is American Forests' published index of priority for tree planting.
+Table~1 of the article gives the year of each measure. This section adds what is needed to rebuild them.
 
-The first study worked with block groups. It searched 6,852 combinations of legal tests in 26 urban areas and tried the best in the other 26. It also compared scores that order places by need. The first need score multiplies the low-income share by the missing canopy; the second multiplies it by the chance that a place with that canopy lies in the least shaded quarter. The original plan called for a ``strong result'' only if three tests held: the chosen rule beats Maryland's tests, the first need score beats Tree Equity Score, and redlining adds less than 3 points. The second failed. An amendment, written after the first 26 areas were seen and before the others were opened, added two tests: a shorter rule (canopy in the lowest 30\%, or public housing) that should reach as many people with fewer eligible, and the second need score. Both were met, although the interval for the shorter rule allows a loss, and the redlining result depends on coding. The amendment also asked whether HOLC grades improve a prediction of low shade beyond canopy; they did not (area under the curve 0.88 with and without them).
+\textbf{Tree Equity Score 2026} \citep{tes2026}. Block groups of 2020, clipped to census urban areas. Canopy: for each block group the release names a source and the year it was processed, which may differ from the year of the imagery; most come from Google imagery, updated in 2026 for part of the block groups. Heat: surface temperature from Landsat 8 and 9 (Collection 2, Level 2), summers of 2024--2026; for each pixel the highest value of each summer, averaged over the three years; then the difference between the block group's mean and its urban area's mean. The documentation does not give the unit. Its spread within the Baltimore and Washington areas is about twice that of our own measure in degrees Celsius. This may reflect a Fahrenheit scale, the use of yearly maxima, or both, and we do not convert it. Low income: share of residents below 200\% of the poverty line, American Community Survey (ACS) 2020--2024.
+
+\textbf{Absolute surface temperature, 2018--2020} \citep{landsat}. All 141 Landsat~8 Collection 2 Level 2 scenes of Tier 1 over urban Maryland in June to August of 2018, 2019 and 2020 with less than 60\% cloud. Pixels flagged as fill, cloud, dilated cloud, cirrus, cloud shadow or snow were removed, as were values outside 0 to 75~$^\circ$C. We read the scenes at 60~m, took the median of each pixel over scenes, and averaged pixels within block groups. The median pixel had 8 clear scenes and 90\% had between 5 and 21. The mean over urban residents is 36.7~$^\circ$C. The quarter of residents with the highest values starts at 38.7~$^\circ$C.
+
+\textbf{Canopy, 2019} \citep{nlcd}. National Land Cover Database tree canopy cover, 30~m, version 2021-4, averaged within block groups. Its rank correlation with the canopy of Tree Equity Score within counties is 0.67.
+
+\textbf{Income and unemployment.} Tract estimates of the ACS for 2015--2019 (2010 tracts), with their margins of error, and for 2018--2022 (2020 tracts) for the comparison with the 2026 map and for other cities. The historical comparison counts low-income residents with tract shares of 2015--2019.
+
+\textbf{Tests in other cities.} Tract median household income at or below 75\% of the state median; tract unemployment above the state rate; a federal public housing development in the block group.
+
+\section{The State's map and how closely it can be rebuilt}
+
+The map in force from July 2021 to May 2024 is layer 8 of the State's map service. Applying the two numeric tests and the State's redlining flag to ACS 2015--2019 reproduces the status of 99.9\% of tracts. Partial tracts occur only through the redlining test, which makes the graded land itself eligible. In the rebuilt data the map covers 48.3\% of urban residents, 1,792 square kilometers of urban land.
+
+Housing projects appear on the map as points without a stated distance. Table~\ref{tab:share} counts land within 250 or 500 meters of a point as eligible in both the map and the rule.
+
+\begin{table}[ht]
+\caption{Income and canopy with every county keeping the share of residents it has on the 2021 map: difference in points, without and with land near housing projects counted as eligible. ``Hot'' is the quarter of residents with the highest relative surface temperature within the area named.}\label{tab:share}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Tracts and & With land within & With land within\\
+ & D land only & 250 m of housing & 500 m of housing\\
+\midrule
+\multicolumn{4}{@{}l}{Minus the 2021 map:}\\
+Low-income, hot in county & 18.3 \ci{13.6}{23.2} & 16.9 \ci{12.4}{21.3} & 14.4 \ci{10.7}{18.3}\\
+Low-income, hot in urban area & 14.0 \ci{9.9}{18.2} & 12.8 \ci{9.3}{16.7} & 10.7 \ci{7.7}{13.8}\\
+Low-income, hot in State & 14.7 \ci{10.7}{18.7} & 13.6 \ci{10.1}{17.3} & 11.5 \ci{8.5}{14.7}\\
+All low-income & 4.0 \ci{0.9}{7.0} & 4.0 \ci{1.0}{6.9} & 3.5 \ci{0.8}{6.3}\\
+All residents, hot in county & 22.7 \ci{17.1}{27.9} & 21.3 \ci{16.3}{26.2} & 18.8 \ci{14.3}{23.5}\\
+Low-income, Baltimore City & $-$1.3 \ci{$-$5.1}{1.9} & $-$0.4 \ci{$-$2.9}{1.7} & $-$0.1 \ci{$-$1.8}{1.3}\\
+\midrule
+\multicolumn{4}{@{}l}{Minus Tree Equity Score, chosen in the same way:}\\
+Low-income, hot in county & 3.7 \ci{1.0}{7.0} & 4.3 \ci{1.5}{7.4} & 3.9 \ci{1.3}{6.8}\\
+Low-income, hot in urban area & 4.6 \ci{1.9}{7.5} & 4.4 \ci{2.0}{7.1} & 4.0 \ci{1.9}{6.4}\\
+Low-income, hot in State & 4.2 \ci{1.5}{7.3} & 4.2 \ci{1.8}{7.0} & 3.4 \ci{1.3}{5.9}\\
+All low-income & 2.9 \ci{0.7}{5.2} & 3.0 \ci{0.8}{5.2} & 3.0 \ci{0.8}{5.2}\\
+All residents, hot in county & 2.9 \ci{$-$0.2}{6.2} & 3.9 \ci{1.2}{6.9} & 3.8 \ci{1.3}{6.7}\\
+Low-income, Baltimore City & 1.7 \ci{$-$2.9}{6.6} & 1.0 \ci{$-$2.1}{4.2} & 1.1 \ci{$-$1.3}{3.6}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Residents, blocks and tracts}
+
+The main analysis places a block group's residents on eligible land in proportion to area. The check uses the 2020 census population of blocks: 52,346 inhabited blocks lie in the study area. A block cut by an eligibility line is divided by area, so that a small error remains along the edge of redlined land. Block groups of 2020 were given to the 2010 tract that holds most of their residents. For two block groups this differs from the match by interior point, and 99.9\% of residents live in the tract to which their block group was given. Reach and leads hardly change (Table~\ref{tab:blockpop}). For land eligible through redlining only, the number of residents rises from 40,000 to 45,400, the low-income share falls from 20.7\% to 19.6\%, trees per 1,000 residents fall from 0.50 to 0.44, and the reach that this land adds among all low-income residents goes from 0.71 to 0.76 points.
+
+\begin{table}[ht]
+\caption{Residents placed by area and by census block. Percent eligible on the 2021 map, and lead of the county-share rule in points, with 95\% intervals from draws of tracts.}\label{tab:blockpop}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Map} & \multicolumn{2}{c}{Lead of the rule}\\
+ & by area & by blocks & by area & by blocks\\
+\midrule
+Low-income, hot in county & 70.5 & 70.8 & 18.3 \ci{13.6}{23.2} & 18.2 \ci{13.4}{23.1}\\
+Low-income, hot in urban area & 77.3 & 77.6 & 14.0 \ci{9.9}{18.2} & 13.7 \ci{9.7}{18.0}\\
+Low-income, highest anomaly in State & 77.9 & 78.2 & 14.7 \ci{10.7}{18.7} & 14.6 \ci{10.7}{18.6}\\
+All low-income & 64.7 & 65.1 & 4.0 \ci{0.9}{7.0} & 4.0 \ci{0.9}{7.0}\\
+All residents, hot in county & 58.8 & 59.0 & 22.7 \ci{17.1}{27.9} & 22.8 \ci{17.4}{28.1}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Plans, departures and planned tests}
+
+Plans were committed to a version-controlled repository before the results they concern. They were not registered with an outside body. Table~\ref{tab:plans} gives the order. Times are those of the commits, in 2026.
+
+\begin{table}[ht]
+\caption{Order of the work. Identifiers are those of the commits in the public repository.}\label{tab:plans}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.17\textwidth}>{\raggedright\arraybackslash}p{.13\textwidth}>{\raggedright\arraybackslash}p{.62\textwidth}@{}}
+\toprule
+Date & Commit & Step\\
+\midrule
+22 Dec, 13:52 & 9fa3c02 & Study 1: plan for the search of rules in half of the urban areas and the test in the other half\\
+22 Dec, 14:01 & 45de532 & Amendment, after the first half was seen and before the second was opened\\
+22 Dec, 14:02 & 3f9f956 & Results in the second half\\
+22 Dec, 14:22 & 072d02f & Study 2: plan for Maryland, with the discontinuity and planting measures as main tests\\
+22 Dec, 14:28 & b39a81d & Results for Maryland; the comparison of ways to choose places grows out of them\\
+22 Dec, 14:43 & 89b7324 & Test of the ranking on income and canopy in 51 urban areas written down, before it was run\\
+22 Dec, 23:04 & 0976a8f & County shares kept: the last version added, after the other results\\
+30 Dec, 02:10 & 901435e & Draws of blocks of land and efficiency\\
+30 Dec, 02:48 & 19dd299 & Study 3: rule, outcomes and criteria fixed, with the list of further checks\\
+30 Dec, 02:50 & 66476a3 & Results in 601 new urban areas\\
+30 Dec, 02:58 & 0407abf & Historical comparison and checks. The comparison with the 2026 map and the count of variants were not in the plan\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Study 1.} The first study worked with block groups. It searched 6,852 combinations of legal tests in 26 urban areas and tried the best in the other 26. It also compared scores that order places by need. The first need score multiplies the low-income share by the missing canopy; the second multiplies it by the chance that a place with that canopy lies in the least shaded quarter. The original plan called for a ``strong result'' only if three tests held: the chosen rule beats Maryland's tests, the first need score beats Tree Equity Score, and redlining adds less than 3 points. The second failed. An amendment, written after the first 26 areas were seen and before the others were opened, added two tests: a shorter rule (canopy in the lowest 30\%, or public housing) that should reach as many people with fewer eligible, and the second need score. Both were met, although the interval for the shorter rule allows a loss, and the redlining result depends on coding. The amendment also asked whether HOLC grades improve a prediction of low shade beyond canopy; they did not (area under the curve 0.88 with and without them).
+
+\textbf{Departures in Study 2.} The planting tests, named as main results, were inconclusive and are no longer the lead. Trees and sites per resident were first analyzed on an inverse hyperbolic sine scale that the plan did not mention.
+
+\textbf{Study 3.} Both criteria were met. The plan foresaw nothing that we did not run, and gave the redlining test no part in the new places. Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests of Studies 1 and 2.
 
 \begin{table}[ht]
 \caption{Planned tests, Maryland. The inverse hyperbolic sine is close to a logarithm but allows zero. Rules in the lower part choose block groups; the group reached is low-income residents of the least shaded or hottest quarter.}\label{tab:p1}
@@ -32,7 +138,7 @@ Trees per 1,000 residents, inverse hyperbolic sine (not planned) & 0.49 \ci{0.07
 Sites per 1,000 residents, inverse hyperbolic sine (not planned) & 0.32 \ci{0.08}{0.57} & rise\\
 \quad any planting: income threshold; unemployment threshold & 5.6 \ci{$-$21.0}{33.3}; 16.8 \ci{$-$2.3}{39.9} & not shown\\
 \quad sites, inverse hyperbolic sine: income threshold; unemployment threshold & 0.02 \ci{$-$0.12}{0.22}; 0.48 \ci{0.15}{0.88} & rise at one\\
-Voucher trees, the same (should not change) & 0.01 \ci{$-$0.45}{0.36} & no change\\
+Voucher trees, the same (should not change) & 0.01 \ci{$-$0.45}{0.36} & no clear evidence of a change\\
 Trees relative to residents, least canopy quarter (main) & 0.70 \ci{0.46}{1.03} & inconclusive\\
 \quad hottest quarter & 0.62 \ci{0.41}{0.90} & below 1\\
 \quad least shaded quarter, Baltimore City & 0.75 \ci{0.44}{1.20} & inconclusive\\
@@ -59,7 +165,7 @@ Test & Result & Outcome\\
 Rule chosen in the other half (canopy lowest 50\% or unemployment over 1.5 times the state rate), minus Maryland's tests, at 63.5\% against 65.5\% of residents & 15.4 points \ci{10.4}{23.9} & met\\
 \quad Low canopy alone at 65.5\% (not planned) & 15.8 points \ci{9.8}{24.4} & \\
 Planned need score (low-income share weighted by missing canopy), minus Tree Equity Score, at 20\% of residents & 6.2 points \ci{$-$0.6}{10.5} & not met\\
-Redlining adds less than 3 points to Maryland's other tests & 2.0 points \ci{1.2}{3.0} & met, but depends on coding\\
+Redlining adds less than 3 points to Maryland's other tests (criterion on the estimate, not on the interval) & 2.0 points \ci{1.2}{3.0} & met, but depends on coding\\
 \quad with D counted from 10\% of a block group, or any overlap & 3.3, 4.3 points & not met\\
 Original condition for a strong result: the chosen rule, the need score and the redlining test all met & & not met\\
 Added before testing: shorter rule (canopy lowest 30\% or public housing), minus Maryland's tests, at 31.3\% of residents & 0.3 points \ci{$-$6.8}{12.8} & met; the interval allows a loss\\
@@ -78,12 +184,94 @@ The same with tracts: Maryland's tests & 13.5, 0.3, 19.4 points & two of three\\
 \end{tabular}
 \end{table}
 
-\section*{Intervals that allow for neighboring tracts}
+\section{Regression discontinuity}
 
-Table~\ref{tab:blocks} repeats the main comparisons in Maryland with bootstrap draws of square blocks of land. The estimates are the same in every column; only the intervals change. Tracts are assigned to blocks by their interior point. With large blocks there are few independent units, and Baltimore City lies in a handful of them, so these intervals are themselves imprecise.
+\textbf{Design.} The two tests with a numeric threshold were used. The running variable for income is the distance of a tract's 2015--2019 median household income below the income line of \$63,604 (75\% of the state median); for unemployment, the distance of the rounded rate above the state rate of 5.1\%, with the cutoff between the two tenths. Each is divided by its standard deviation over all tracts. A tract enters the income sample if it does not have high unemployment and has no redlined land, and the unemployment sample if it is not below the income line and has no redlined land, so that crossing the threshold is what makes it eligible. A tract below both thresholds is in both samples; the pooled sample stacks them, and standard errors are clustered by tract. Land near housing projects may be funded on either side of a threshold. We did not remove such tracts, which would make a true jump look smaller.
+
+\textbf{Estimation.} Local linear regression with a triangular kernel; bandwidth $h$ chosen to minimize the mean squared error, separately for each outcome and sample, the same on both sides; bias bandwidth $1.5h$; robust bias-corrected intervals \citep{rdrobust}. The density test is that of \citet{rddensity}.
+
+\textbf{Results.} Table~\ref{tab:rd} and Fig.~\ref{fig:rd}. No planned outcome changes clearly, in either sample or pooled. The density of tracts does not jump. But two traits that eligibility cannot have changed do differ at the unemployment threshold and in the pooled sample: tracts just above have fewer low-income residents and are less dense; at the unemployment threshold they are also slightly cooler. The design therefore does not cleanly isolate eligibility, and with 92 eligible tracts in the income sample it has little power. We draw no conclusion from it.
+
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lcccc@{}}
+\caption{Discontinuities at the thresholds. Conventional estimate with robust bias-corrected 95\% interval and $p$-value; $h$ in standard deviations of the running variable; tracts within the bandwidth on each side.}\label{tab:rd}\\
+\toprule
+ & Estimate & $p$ & $h$ & Within $h$\\
+\midrule
+\endfirsthead
+\toprule
+ & Estimate & $p$ & $h$ & Within $h$\\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{5}{@{}l}{Both thresholds (1,158 tract records below, 377 above; density test $p=0.66$)}\\
+\quad Any program planting, points & 12.8 \ci{$-$1.9}{28.3} & 0.086 & 0.53 & 454, 264\\
+\quad Trees per 1,000 residents & 2.9 \ci{$-$5.8}{11.2} & 0.535 & 0.38 & 319, 226\\
+\quad Sites per 1,000 residents & 0.9 \ci{$-$0.3}{1.9} & 0.135 & 0.36 & 299, 210\\
+\quad Any planting, half the bandwidth & 12.9 \ci{$-$7.4}{33.6} & 0.209 & 0.27 & 210, 167\\
+\quad Any planting, twice the bandwidth & 13.0 \ci{0.5}{23.8} & 0.041 & 1.07 & 875, 344\\
+\quad Any planting, without tracts within 0.05 SD & 14.6 \ci{$-$8.0}{41.0} & 0.187 & 0.45 & 337, 206\\
+\quad Canopy, points & $-$1.8 \ci{$-$6.2}{2.8} & 0.454 & 0.58 & 500, 277\\
+\quad Low-income share, points & $-$4.9 \ci{$-$10.8}{$-$1.6} & 0.008 & 0.35 & 295, 210\\
+\quad People of color, points & $-$5.3 \ci{$-$16.5}{3.9} & 0.224 & 0.57 & 490, 273\\
+\quad Relative heat & $-$0.3 \ci{$-$2.5}{1.1} & 0.427 & 0.64 & 565, 291\\
+\quad Log population density & $-$0.3 \ci{$-$0.8}{$-$0.0} & 0.036 & 0.36 & 303, 213\\
+\multicolumn{5}{@{}l}{Income threshold (579 tract records below, 92 above; density test $p=0.83$)}\\
+\quad Any program planting, points & 5.6 \ci{$-$21.0}{33.3} & 0.658 & 0.28 & 77, 57\\
+\quad Trees per 1,000 residents & 5.4 \ci{$-$5.1}{18.5} & 0.267 & 0.25 & 70, 57\\
+\quad Sites per 1,000 residents & $-$0.0 \ci{$-$0.4}{0.4} & 1.000 & 0.21 & 56, 48\\
+\quad Any planting, half the bandwidth & 7.7 \ci{$-$34.3}{44.1} & 0.807 & 0.14 & 40, 36\\
+\quad Any planting, twice the bandwidth & 7.1 \ci{$-$15.2}{27.4} & 0.574 & 0.57 & 152, 87\\
+\quad Any planting, without tracts within 0.05 SD & 28.5 \ci{$-$19.8}{141.7} & 0.139 & 0.23 & 44, 39\\
+\quad Canopy, points & $-$5.0 \ci{$-$14.9}{3.7} & 0.239 & 0.29 & 77, 57\\
+\quad Low-income share, points & $-$7.8 \ci{$-$18.2}{$-$1.1} & 0.026 & 0.22 & 58, 51\\
+\quad People of color, points & $-$0.4 \ci{$-$20.6}{20.2} & 0.983 & 0.43 & 116, 80\\
+\quad Relative heat & 0.2 \ci{$-$4.0}{3.9} & 0.968 & 0.30 & 83, 58\\
+\quad Log population density & 0.0 \ci{$-$0.7}{0.5} & 0.750 & 0.34 & 94, 67\\
+\multicolumn{5}{@{}l}{Unemployment threshold (579 tract records below, 285 above; density test $p=0.59$)}\\
+\quad Any program planting, points & 16.8 \ci{$-$2.3}{39.9} & 0.080 & 0.45 & 258, 164\\
+\quad Trees per 1,000 residents & 3.1 \ci{$-$7.9}{13.6} & 0.603 & 0.36 & 203, 142\\
+\quad Sites per 1,000 residents & 1.5 \ci{$-$0.0}{3.1} & 0.054 & 0.37 & 209, 145\\
+\quad Any planting, half the bandwidth & 16.5 \ci{$-$13.7}{44.7} & 0.298 & 0.23 & 118, 100\\
+\quad Any planting, twice the bandwidth & 14.8 \ci{$-$1.2}{30.3} & 0.070 & 0.90 & 521, 239\\
+\quad Any planting, without tracts within 0.05 SD & 27.8 \ci{$-$23.2}{86.8} & 0.257 & 0.26 & 101, 84\\
+\quad Canopy, points & 0.4 \ci{$-$5.5}{6.7} & 0.837 & 0.38 & 215, 151\\
+\quad Low-income share, points & $-$5.4 \ci{$-$11.1}{$-$1.8} & 0.007 & 0.35 & 194, 135\\
+\quad People of color, points & $-$8.5 \ci{$-$21.7}{4.9} & 0.216 & 0.41 & 234, 157\\
+\quad Relative heat & $-$2.1 \ci{$-$5.0}{$-$0.1} & 0.045 & 0.34 & 194, 135\\
+\quad Log population density & $-$0.6 \ci{$-$1.1}{$-$0.2} & 0.006 & 0.32 & 179, 123\\
+\end{longtable}}
+
+\begin{figure}[ht]
+\includegraphics[width=\textwidth]{rd}
+\caption{Share of tracts with any program planting on each side of the thresholds. Points are means of 20 groups of equal size on each side, within two standard deviations; lines are linear fits within the bandwidth. Tracts to the right of zero are eligible.}\label{fig:rd}
+\end{figure}
+
+\section{Uncertainty}
+
+\textbf{What is estimated.} Reach in urban Maryland is a description of a full set of places. Draws of tracts ask how much a result depends on the particular tracts that make up the State, if they are thought of as draws from a larger set of like places. Draws of blocks of land ask the same for whole neighborhoods. Neither says anything about other states; Study 3 does.
+
+\textbf{Blocks of land.} Tracts are given to square blocks by their interior point. The correlation of tract values falls to about 0.1 or below beyond 10 km (Table~\ref{tab:corr}), which is why we show blocks of 10 km in the article; Table~\ref{tab:blocks} adds 5 and 20 km. With large blocks there are few independent units, and Baltimore City lies in a handful of them, so these intervals are themselves imprecise.
 
 \begin{table}[ht]
-\caption{Lead of the equal-weight ranking in reach, in points, with 95\% intervals from draws of single tracts and of square blocks of land. Map as drawn, without housing projects; 48.3\% of residents eligible in each case.}\label{tab:blocks}
+\caption{Correlation between the values of two tracts, by the distance between them in km. Unweighted, all pairs in the band.}\label{tab:corr}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.33\textwidth}ccccccc@{}}
+\toprule
+ & 0--2 & 2--5 & 5--10 & 10--15 & 15--20 & 20--30 & 30--50\\
+\midrule
+Canopy & 0.67 & 0.49 & 0.28 & 0.11 & $-$0.08 & $-$0.23 & $-$0.05\\
+Relative heat & 0.74 & 0.53 & 0.23 & 0.05 & $-$0.10 & $-$0.17 & $-$0.06\\
+Low-income share & 0.50 & 0.31 & 0.18 & 0.03 & $-$0.07 & $-$0.16 & $-$0.04\\
+Gain of the rule in low-income residents of hot places & 0.09 & 0.04 & 0.02 & 0.00 & $-$0.01 & 0.00 & $-$0.00\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Lead of the ranking on income and canopy in reach, in points, with 95\% intervals from draws of single tracts and of square blocks of land. Map as drawn, without housing projects; 48.3\% of residents eligible in each case.}\label{tab:blocks}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lcccc@{}}
@@ -118,4 +306,274 @@ Units drawn & 1,270 & 391 & 165 & 72\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\textbf{Choosing anew.} In a further 2,000 draws, each tract's median income is its estimate plus a normal error with the published standard error (margin of error divided by 1.645; the median coefficient of variation is 9\%). Tracts or blocks are redrawn, county quotas and ranks are recomputed, and tracts are chosen again (Table~\ref{tab:choice}). Ten tracts with an income but no margin of error were given the median coefficient of variation. The estimates are already affected by survey error, and the draws add error to them, so the leads are a little lower than in the main analysis. The intervals for all low-income residents are narrower than with fixed places, because each draw sets the counties' totals anew. The low-income share and canopy were not varied.
+
+\begin{table}[ht]
+\caption{Lead of the county-share rule over the 2021 map in points: mean and 95\% interval of 2,000 draws in which tracts are chosen anew.}\label{tab:choice}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Income error & Income error & Income error\\
+ & only & and tracts & and 10 km blocks\\
+\midrule
+Low-income, hot in county & 17.8 \ci{16.8}{18.6} & 17.0 \ci{12.9}{21.2} & 16.9 \ci{10.9}{23.1}\\
+Low-income, hot in urban area & 13.7 \ci{12.8}{14.5} & 13.3 \ci{9.7}{17.0} & 13.5 \ci{7.5}{20.4}\\
+Low-income, highest anomaly in State & 14.3 \ci{13.5}{15.2} & 13.7 \ci{10.1}{17.5} & 14.3 \ci{8.1}{21.9}\\
+All low-income & 3.7 \ci{3.3}{4.2} & 3.6 \ci{2.0}{5.1} & 3.5 \ci{1.8}{5.4}\\
+All residents, hot in county & 22.1 \ci{21.1}{23.2} & 21.1 \ci{16.9}{25.3} & 20.7 \ci{14.8}{27.1}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Under income error alone, 81\% of residents live in tracts chosen in at least 95\% of draws or in at most 5\%. For the law's tests we varied income and the unemployment rate, the latter with the standard error of a proportion from the published margins. In 40\% of cases, weighted by residents, the result of the two tests together was the same in 95\% of draws. Tracts that qualify through unemployment alone passed that test in 74\% of draws on average.
+
+\section{Counties, and where trees went}
+
+Table~\ref{tab:counties} gives eligibility by county, and Table~\ref{tab:ratio} the ratios of planting to residents. The State lists large open sites on land eligible under its 2026 map. On land eligible under both maps, the hottest quarter has 1.9 listed hectares per 1,000 residents and the cooler half 9.1. But the list did not predict planting: listed area and trees per resident had a rank correlation of $-0.12$. The program often plants single trees along streets and in yards, which the list leaves out. We cannot say how much of the pattern space explains. Over all urban land the voucher program was further from proportional than the grants, by 0.35 for canopy \ci{0.03}{0.77} and 0.44 for heat \ci{0.16}{0.79}.
+
+{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}lccccccccc@{}}
+\caption{Counties: urban residents in thousands, and percent eligible under the 2021 map and rankings on income and canopy that cover the same number of residents in the State. The county-share rule makes as many residents eligible in each county as the map does; the last column gives the percent of residents who lose eligibility under it.}\label{tab:counties}\\
+\toprule
+ & & \multicolumn{3}{c}{All residents} & \multicolumn{4}{c}{Low-income residents} & \\
+ & Residents & Map & Within & State & Map & County & Within & State & Lose\\
+ & & & counties & ranks & & share & counties & ranks & \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Montgomery & 1,034 & 35 & 49 & 29 & 49 & 53 & 67 & 46 & 16\\
+Prince George's & 944 & 61 & 49 & 52 & 69 & 78 & 68 & 71 & 17\\
+Baltimore County & 794 & 55 & 50 & 63 & 66 & 71 & 67 & 79 & 13\\
+Baltimore City & 586 & 88 & 48 & 95 & 95 & 93 & 60 & 98 & 6\\
+Anne Arundel & 544 & 31 & 47 & 23 & 41 & 48 & 62 & 35 & 14\\
+Howard & 293 & 19 & 47 & 3 & 20 & 30 & 65 & 6 & 17\\
+Harford & 206 & 31 & 46 & 31 & 43 & 50 & 62 & 49 & 16\\
+Frederick & 197 & 33 & 47 & 64 & 49 & 52 & 70 & 85 & 17\\
+Charles & 119 & 17 & 54 & 9 & 25 & 26 & 65 & 17 & 11\\
+Washington & 105 & 73 & 36 & 94 & 82 & 81 & 55 & 100 & 13\\
+Carroll & 100 & 17 & 55 & 55 & 24 & 27 & 71 & 71 & 12\\
+Wicomico & 76 & 82 & 36 & 98 & 88 & 89 & 49 & 99 & 13\\
+Cecil & 54 & 41 & 40 & 50 & 48 & 49 & 47 & 57 & 5\\
+St. Mary's & 49 & 28 & 46 & 2 & 42 & 34 & 60 & 2 & 18\\
+Allegany & 44 & 79 & 47 & 80 & 86 & 88 & 60 & 89 & 9\\
+Calvert & 35 & 14 & 51 & 0 & 8 & 11 & 42 & 0 & 3\\
+Worcester & 31 & 51 & 45 & 60 & 56 & 65 & 59 & 72 & 17\\
+Queen Anne's & 20 & 0 & 69 & 57 & 0 & 0 & 66 & 61 & 0\\
+Talbot & 18 & 68 & 71 & 89 & 83 & 85 & 87 & 96 & 17\\
+Dorchester & 15 & 92 & 83 & 100 & 94 & 95 & 91 & 100 & 7\\
+Kent & 6 & 88 & 0 & 100 & 93 & 90 & 0 & 100 & 8\\
+Caroline & 5 & 97 & 1 & 100 & 98 & 98 & 0 & 100 & 3\\
+Garrett & 5 & 88 & 62 & 100 & 86 & 86 & 56 & 100 & 12\\
+Somerset & 4 & 84 & 78 & 100 & 84 & 88 & 84 & 100 & 9\\
+\end{longtable}}
+
+\begin{table}[ht]
+\caption{Trees and sites on eligible land relative to residents. A ratio of 1 means planting in proportion to residents. The ten largest block groups are those with most trees; polygon records are mostly large projects.}\label{tab:ratio}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Least canopy quarter & Hottest quarter\\
+ & (planned main measure) & (secondary)\\
+\midrule
+Trees & 0.70 \ci{0.46}{1.03} & 0.62 \ci{0.41}{0.90}\\
+Sites & 0.81 \ci{0.55}{1.14} & 0.71 \ci{0.50}{0.97}\\
+Trees, Baltimore urban area & 0.80 \ci{0.46}{1.24} & 0.93 \ci{0.59}{1.37}\\
+Trees, Washington urban area & 0.61 \ci{0.32}{1.12} & 0.38 \ci{0.20}{0.72}\\
+Trees, without polygon records & 0.87 \ci{0.62}{1.15} & 0.66 \ci{0.49}{0.88}\\
+Trees, without ten largest block groups & 0.91 \ci{0.68}{1.15} & 0.73 \ci{0.56}{0.94}\\
+Trees, without Baltimore City & 0.66 \ci{0.40}{1.06} & 0.52 \ci{0.30}{0.85}\\
+Trees, without Prince George's County & 0.63 \ci{0.36}{1.03} & 0.71 \ci{0.42}{1.13}\\
+Trees, without Montgomery County & 0.80 \ci{0.54}{1.12} & 0.70 \ci{0.48}{0.98}\\
+\midrule
+Trees, within Baltimore City & 0.89 \ci{0.51}{1.42} & \\
+Trees, within Prince George's County & 0.82 \ci{0.48}{1.31} & \\
+Trees, within Montgomery County & 0.11 \ci{0.02}{0.76} & \\
+Trees, within the other counties & 0.80 \ci{0.33}{1.47} & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Single urban areas}
+
+\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 601 areas. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 97\% of the 62 larger ones.
+
+\begin{figure}[ht]
+\includegraphics[width=\textwidth]{newareas}
+\caption{Lead of the frozen rule over Maryland's tests in 601 urban areas not used before. The orange line is the median. Values beyond the ends of the axis are drawn at the ends.}\label{fig:new}
+\end{figure}
+
+\textbf{The 51 areas used before.} Figure~\ref{fig:forest} applies the same rule, with every municipality keeping its share, to the areas with HOLC maps. In this figure Maryland's tests include land graded D.
+
+\begin{figure}[p]
+\centering\includegraphics[width=.82\textwidth]{forest}
+\caption{Lead of the ranking on income and canopy over Maryland's tests in 51 urban areas used before, every municipality keeping its share.}\label{fig:forest}
+\end{figure}
+
+The first comparison in these areas used ranks within municipalities and one total for all. In the 51 other urban areas, Maryland's tests would make 64.5\% of residents eligible. Choosing tracts of the same size, the ranking on income and canopy reached more people than Maryland's tests in four groups, by 8.4 to 19.4 points, and as many of all low-income residents (Table~\ref{tab:other}). It reached more than Tree Equity Score in three groups: low-income residents of hot places, all residents of hot places, and all low-income residents. For the two groups defined by shade the differences were unclear. In no group was it clearly behind either.
+
+\begin{table}[ht]
+\caption{Results in 51 urban areas elsewhere (55.2 million residents, 64.5\% eligible in each row; tracts). Percent of each group eligible, and difference in points between the ranking on income and canopy and others, with 95\% intervals.}\label{tab:other}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Least shaded quarter} & \multicolumn{2}{c}{Hottest quarter} & All\\
+ & Low-income & All & Low-income & All & low-income\\
+\midrule
+Maryland's tests & 80.0 & 68.0 & 82.8 & 73.7 & 77.6\\
+Tree Equity Score 2026 & 92.3 & 88.6 & 86.5 & 83.6 & 71.9\\
+Low canopy & 93.3 & 92.0 & 89.3 & 87.4 & 69.7\\
+Low income & 82.7 & 67.8 & 87.2 & 77.3 & 80.6\\
+Income and canopy & 93.4 & 87.3 & 91.2 & 85.7 & 77.8\\
+\midrule
+\multicolumn{6}{@{}l}{Income and canopy, minus:}\\
+\quad Maryland's tests & 13.5 & 19.4 & 8.4 & 11.9 & 0.3\\
+ & \ci{10.2}{18.1} & \ci{14.9}{25.7} & \ci{5.8}{12.1} & \ci{8.2}{17.2} & \ci{$-$2.5}{3.7}\\
+\quad Tree Equity Score & 1.1 & $-$1.2 & 4.6 & 2.0 & 5.9\\
+ & \ci{$-$1.6}{3.8} & \ci{$-$4.4}{1.7} & \ci{2.9}{6.4} & \ci{0.2}{4.7} & \ci{3.2}{8.2}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Here too the definition of heat matters. With the hottest quarter taken within urban areas, the lead among low-income residents of hot places was 7.3 points over Maryland's tests \ci{4.2}{11.8} and 4.8 over Tree Equity Score \ci{3.0}{6.5}. With one hottest quarter over all 51 areas it was 2.6 \ci{0.6}{7.6} and 7.2 \ci{3.3}{8.7}. Low canopy alone did better than the ranking on income and canopy for all residents of the least shaded and the hottest places, and worse for low-income residents overall.
+
+The version in which every place keeps its share, found last in Maryland, was applied here without change, with municipalities in place of counties. It was ahead of Maryland's tests in all five groups, by 1.4 points among all low-income residents \ci{0.4}{2.0} and by 9.1 to 16.9 points in the others. It was ahead of Tree Equity Score in the two hottest-quarter groups (4.5 \ci{3.0}{6.1} and 2.0 \ci{0.2}{4.2}) and among all low-income residents (5.4 \ci{3.8}{6.9}), level for low-income residents of the least shaded quarter ($-$0.1 \ci{$-$2.6}{1.9}), and behind for all residents of that quarter ($-$3.3 \ci{$-$6.7}{$-$0.9}).
+
+The criterion we set beforehand asked for a clear lead over both on three groups: low-income residents of the least shaded quarter, all low-income residents, and all residents of the least shaded quarter. It was not met in full. In the first run, with block groups, the ranking led Maryland's tests on all three and Tree Equity Score on two. With tracts, the fairer comparison, it led Maryland's tests on two of the three and Tree Equity Score on one.
+
+\section{Other rules, definitions and weights}
+
+\textbf{Definitions of hot places and units for ranks.} Table~\ref{tab:units} varies both, with shares free. ``State'' means the highest anomalies relative to the urban area, not the highest temperatures.
+
+\begin{table}[ht]
+\caption{Lead of the ranking on income and canopy among low-income residents of the hottest quarter, in points, when hot places (rows) and ranks (columns) are defined within counties, urban areas or all of urban Maryland. Same size as the 2021 map.}\label{tab:units}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Hottest quarter & Map, & Ranks within & Ranks within & Ranks over\\
+within & \% eligible & county & urban area & the State\\
+\midrule
+\multicolumn{5}{@{}l}{Minus the 2021 map:}\\
+County & 70.5 & 19.1 \ci{14.1}{24.2} & 16.3 \ci{11.7}{21.0} & 14.8 \ci{10.2}{19.8}\\
+Urban area & 77.3 & 9.0 \ci{4.2}{14.2} & 14.7 \ci{10.8}{18.9} & 12.6 \ci{8.6}{16.9}\\
+State & 77.9 & 7.6 \ci{2.5}{12.9} & 13.0 \ci{8.9}{17.2} & 13.5 \ci{9.8}{17.7}\\
+\midrule
+\multicolumn{5}{@{}l}{Minus Tree Equity Score, ranked in the same way:}\\
+County & & 6.1 \ci{2.6}{10.1} & 3.6 \ci{$-$0.1}{7.2} & 3.9 \ci{$-$0.0}{7.9}\\
+Urban area & & 7.4 \ci{3.4}{11.8} & 6.5 \ci{3.3}{10.0} & 6.9 \ci{3.1}{10.8}\\
+State & & 6.2 \ci{2.0}{10.4} & 5.5 \ci{2.0}{8.9} & 7.8 \ci{4.1}{11.5}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{All combinations.} We computed the lead over the 2021 map among low-income residents of hot places for every combination of: three ways to treat counties; canopy from Tree Equity Score 2026 or NLCD 2019; a weight of canopy of 0.3, 0.4, 0.5, 0.6 or 0.7; heat of 2024--2026 or 2018--2020; hot places within counties, urban areas or the State; the hottest fifth, quarter or third; and low income of 2020--2024 or 2015--2019 (Table~\ref{tab:spec}, Fig.~\ref{fig:spec}).
+
+\begin{table}[ht]
+\caption{Lead over the 2021 map in points among low-income residents of hot places, over 360 combinations for each version.}\label{tab:spec}
+\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & Lowest & Quartile & Median & Quartile & Highest & Above zero, \%\\
+\midrule
+County shares kept & 5.8 & 10.7 & 12.1 & 13.8 & 19.6 & 100\\
+Ranks over the State, shares free & 5.8 & 9.6 & 10.7 & 12.1 & 15.8 & 100\\
+Ranks within counties, shares free & $-$2.2 & 3.9 & 6.6 & 13.0 & 21.1 & 95\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[ht]
+\includegraphics[width=\textwidth]{speccurve}
+\caption{The same results in order of size.}\label{fig:spec}
+\end{figure}
+
+\textbf{Efficiency.} Table~\ref{tab:eff}.
+
+\begin{table}[ht]
+\caption{Efficiency: share of eligible residents who belong to each group, percent, with 95\% intervals. Same size in each row (48.3\% of residents); the hottest quarter is defined within counties. In the lower part every county keeps its share of eligible residents.}\label{tab:eff}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Low-income, & All & All residents,\\
+ & hottest quarter & low-income & hottest quarter\\
+\midrule
+Map of July 2021 & 11.0 \ci{9.7}{12.3} & 29.7 \ci{28.2}{31.0} & 30.4 \ci{27.4}{33.4}\\
+Tree Equity Score 2026 & 13.0 \ci{11.8}{14.2} & 27.8 \ci{26.4}{29.2} & 41.7 \ci{38.6}{44.8}\\
+Low canopy & 13.7 \ci{12.4}{14.9} & 26.3 \ci{24.9}{27.8} & 44.5 \ci{41.4}{47.7}\\
+Low income & 12.5 \ci{11.3}{13.8} & 30.4 \ci{29.0}{31.8} & 37.4 \ci{34.2}{40.4}\\
+Income and canopy & 14.0 \ci{12.7}{15.2} & 29.5 \ci{28.1}{30.9} & 43.8 \ci{40.5}{46.9}\\
+\midrule
+Tree Equity Score 2026 & 13.3 \ci{12.0}{14.5} & 30.2 \ci{28.7}{31.6} & 40.7 \ci{37.4}{43.7}\\
+Low canopy & 13.0 \ci{11.8}{14.3} & 29.1 \ci{27.8}{30.5} & 41.0 \ci{37.8}{44.2}\\
+Low income & 12.9 \ci{11.6}{14.1} & 32.6 \ci{31.4}{33.8} & 35.9 \ci{32.8}{39.0}\\
+Income and canopy & 13.8 \ci{12.6}{15.1} & 31.5 \ci{30.2}{32.8} & 42.2 \ci{38.9}{45.4}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Gain and disruption.} For block group $i$ let $P_i$ be its residents, $G_i$ its low-income residents if it is a hot place and zero otherwise, $x_i^0$ the share eligible on the map and $x_i$ the share eligible after the change. The benchmark solves
+\begin{equation*}
+\begin{aligned}
+\max_x\;& \sum_i G_i x_i\\
+\text{subject to}\;& \sum_{i\in C_k} P_i x_i = B_k \text{ for every county } k,\\
+& \sum_i P_i \max(x_i^0-x_i,0)\le D,\qquad 0\le x_i\le 1,
+\end{aligned}
+\end{equation*}
+where $B_k$ is the number of eligible residents of county $k$ on the map. Block groups of a tract are treated alike within its eligible and its other land, so that the choice remains one of tracts. As totals are fixed, the residents who gain equal those who lose, and total turnover is twice $D$. A variant adds $\sum_i L_i x_i \ge \sum_i L_i x_i^0$, with $L_i$ the low-income residents. Table~\ref{tab:turn} gives both, and the exchanges by rank. Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
+
+\begin{table}[ht]
+\caption{Gain and disruption, every county keeping its share. Left column: limit on the residents who lose eligibility (benchmark) or smallest gap in mean rank (exchanges). Residents in percent of all, reach in percent, low-income residents in thousands. The map reaches 70.5\% and 64.7\%.}\label{tab:turn}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & Residents & Reach, low- & Reach, all & Low-income & Low-income\\
+ & who lose & income, hot & low-income & who gain & who lose\\
+\midrule
+\multicolumn{6}{@{}l}{Best possible (linear program)}\\
+\quad 1\% & 1.0 & 75.8 & 64.8 & 22 & 21\\
+\quad 2\% & 2.0 & 79.4 & 65.1 & 39 & 33\\
+\quad 5\% & 5.0 & 87.0 & 65.4 & 77 & 69\\
+\quad 7.5\% & 7.5 & 91.4 & 65.8 & 103 & 90\\
+\quad 10\% & 10.0 & 94.4 & 65.6 & 126 & 115\\
+\quad 12.5\% & 12.5 & 95.3 & 64.6 & 145 & 146\\
+\quad no limit binding & 13.1 & 95.4 & 64.3 & 149 & 153\\
+\multicolumn{6}{@{}l}{Best possible, no net loss of low-income residents}\\
+\quad 1\% & 1.0 & 75.8 & 65.7 & 22 & 11\\
+\quad 2\% & 2.0 & 79.4 & 65.4 & 39 & 30\\
+\quad 5\% & 5.0 & 87.0 & 66.3 & 77 & 57\\
+\quad 7.5\% & 7.5 & 91.4 & 66.6 & 103 & 81\\
+\quad 10\% & 10.0 & 94.4 & 66.4 & 126 & 106\\
+\quad 12.5\% & 12.5 & 95.3 & 65.3 & 145 & 137\\
+\quad no limit binding & 13.1 & 95.4 & 65.2 & 149 & 143\\
+\multicolumn{6}{@{}l}{Exchanges by rank}\\
+\quad 0.50 & 3.2 & 78.4 & 67.2 & 47 & 17\\
+\quad 0.40 & 5.0 & 81.6 & 68.1 & 70 & 30\\
+\quad 0.30 & 7.2 & 84.5 & 68.8 & 93 & 45\\
+\quad 0.20 & 8.8 & 86.3 & 69.3 & 113 & 59\\
+\quad 0.10 & 11.3 & 88.5 & 69.1 & 138 & 86\\
+\quad 0.05 & 12.8 & 89.6 & 69.1 & 155 & 104\\
+\quad 0.00 & 14.0 & 88.8 & 68.7 & 168 & 121\\
+\multicolumn{6}{@{}l}{Exchanges by rank, tracts under the income line keep eligibility}\\
+\quad 0.50 & 3.2 & 78.4 & 67.2 & 47 & 17\\
+\quad 0.40 & 4.9 & 81.5 & 68.1 & 69 & 29\\
+\quad 0.30 & 7.1 & 84.5 & 68.7 & 92 & 45\\
+\quad 0.20 & 8.7 & 86.2 & 69.3 & 111 & 57\\
+\quad 0.10 & 10.8 & 88.7 & 69.4 & 133 & 77\\
+\quad 0.05 & 12.1 & 89.5 & 69.5 & 146 & 90\\
+\quad 0.00 & 13.2 & 88.9 & 69.2 & 159 & 106\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Equal land.} Eligible land area per county fixed in place of residents: the rule covers 55.4\% of residents and reaches 92.2\% of low-income residents of hot places. Missing canopy is the canopy goal of Tree Equity Score less present canopy, times land area. The State's list of open sites covers only land eligible under its own later map, so equal plantable area could not be tested.
+
+\textbf{Tests with thresholds.} Adding to the law's tests a further way to qualify, being among the tracts with the least canopy that together hold a quarter of the county's residents, would raise reach among low-income residents of hot places from 71\% to 88\%, and size from 48\% to 59\%. If at the same time unemployment had to be 1.5 times the lowest rate that qualified on the 2021 map, 46\% of residents would be covered, and the map would reach 11.8 points more low-income residents of hot places \ci{7.2}{16.8} and as many low-income residents overall ($-$0.8 \ci{$-$3.6}{2.1}). We tried these versions after seeing the other results and did not test them elsewhere.
+
+\bibliography{refs,other}
 \end{document}

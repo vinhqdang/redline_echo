@@ -64,3 +64,27 @@ of those eligible on the map, 29.5% under the equal-weight ranking and 31.5% wit
 square blocks of 5, 10 and 20 km in place of tracts, the lead of the same-share version over the map in hot places stays above zero in all three definitions of
 hot. Its gain among all low-income residents does not at 10 km (4.0 [-0.5, 8.4]). The ranking without fixed shares is no longer clearly ahead of the map where
 hot places are defined within urban areas or the State. These intervals were computed only for the map as drawn, without housing projects.
+
+## Revision (30 December 2026)
+
+Follows `PLAN_revision.md`, pushed before the results. Order: `landsat.py`, `blocks.py`, `revision.py`, `rd_full.py`, `figures.py`; new urban areas in `tree_law/newareas.py`. The rule is the mean rank of low income and low
+canopy with every county (or municipality) keeping its share of eligible residents. Inputs besides those of `fetch.py`: ACS 2015-2019 table C17002, NLCD canopy 2016 and 2019, 2020 census blocks, 2019 tract and 2020 block group
+shapes, the national tract gazetteer (`data/gaz_tracts.txt`), and for the new areas the files named in `newareas.py`.
+
+| Question | Result (points, 95% interval) |
+|---|---|
+| 601 urban areas not used before, low-income in hot places (test) | +9.3 [7.9, 10.7]: met |
+| The same, all low-income (test: not worse) | +0.3 [-0.1, 0.6]: met |
+| Areas ahead, level, behind | 60%, 21%, 19%; median lead 3.1 |
+| Maryland, nothing observed after 2020 (test) | +14.3 [10.7, 18.2]; 10 km blocks [9.2, 21.0]: met |
+| The same, all low-income | +2.6 [-0.4, 5.5]: unclear |
+| Against the 2026 map (not in the plan) | +14.3 [10.0, 18.7] |
+| Canopy added to income | +6.1 [3.1, 9.0] in hot places, -2.3 [-4.5, 0.0] for all low-income |
+| Income and heat in place of income and canopy | no clear difference on the other heat measure |
+| Tracts chosen anew, income error, 10 km blocks | +16.9 [10.9, 23.1] |
+| Residents by census block | +18.2 [13.4, 23.1] |
+| Equal land in place of equal residents | +21.7 [17.1, 26.5], 55.4% of residents eligible |
+| Exchange only tracts whose mean ranks differ by over 0.20 | +15.8 [11.6, 20.1]; 8.8% of residents lose eligibility in place of 14.0% |
+| Same result of the law's numeric tests in 95% of draws of survey error | 40% of residents |
+
+The discontinuity design has unbalanced covariates (low income, density) and is no longer given weight.

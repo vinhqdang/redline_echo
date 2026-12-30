@@ -7,7 +7,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 DOIS = {
-    "rdrobust": "10.3982/ECTA11757", "locke2021": "10.1038/s42949-021-00022-0", "hoffman2020": "10.3390/cli8010012", "nardone2021": "10.1289/EHP7495", "namin2020": "10.1016/j.socscimed.2019.112758",
+    "rdrobust": "10.3982/ECTA11757", "rddensity": "10.1080/01621459.2019.1635480", "locke2021": "10.1038/s42949-021-00022-0", "hoffman2020": "10.3390/cli8010012", "nardone2021": "10.1289/EHP7495", "namin2020": "10.1016/j.socscimed.2019.112758",
     "nowak2022": "10.1016/j.landurbplan.2022.104370", "burghardt2023": "10.1002/ecy.3881", "walker2024green": "10.1177/26349825241254127", "walker2024cov": "10.1016/j.landurbplan.2024.105019",
     "markley2024": "10.1177/00420980231182336", "mallach2024": "10.1080/10511482.2024.2321226", "fishback2024": "10.1016/j.jue.2022.103462", "aaronson2021": "10.1257/pol.20190414",
     "hillier2003": "10.1177/0096144203029004002", "ajibade2026": "10.1073/pnas.2422760122", "swope2022": "10.1007/s11524-022-00665-z", "gallo2026": "10.1002/fee.70056",

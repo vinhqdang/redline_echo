@@ -304,6 +304,11 @@ def other():
             put(f"{n} | reach | {k}", reach(m, v))
     for k, v in G.items():
         lead(f"rule, equal land, minus map | {k}", m2, E, v)
+    # reach with intervals, for the first figure and the tables
+    rows = []
+    for k, v in G.items():
+        rows.append((k, reach(EQ, v), *np.percentile(100 * (CT @ agg(EQ * v)) / (CT @ agg(v)), [2.5, 97.5])))
+    pd.DataFrame(rows, columns="group estimate lo hi".split()).to_csv("md_program/revision_reach.csv", index=False, float_format="%.3f")
     # counties
     size = P @ E / P.sum()
 
