@@ -104,7 +104,7 @@ def compare(d, law, out, by, ties="code"):
     rg, ag, z = np.bincount(v, P * law, len(vn)), np.bincount(v, P * (1 - law), len(vn)), (r["income"] + r["canopy"]) / 2
     munis = T.reset_index(drop=True).groupby("muni").indices
 
-    def exch(gap):
+    def exch(gap, z=z):
         up, dn, A_, B_ = np.zeros(len(vn)), np.zeros(len(vn)), ag.copy(), rg.copy()
         for g, i in munis.items():
             I, J = i[np.lexsort((tie[i], z[i]))], i[np.lexsort((-tie[i], -z[i]))]
@@ -128,9 +128,28 @@ def compare(d, law, out, by, ties="code"):
         out.append((by, "low-income residents who gain, thousand", tag, (P * li) @ gain / 1e3, np.nan, np.nan))
     e0 = W["equal weight"]
     flows("equal weight", e0)
+    x2 = P * li * ~hot  # low-income residents outside the hottest quarter
+    rr = lambda q, x: 100 * (C @ s(q * x)) / (C @ s(x))
+
+    def outside(tag, m):
+        out.append((by, "low-income residents not in hottest quarter, net change from law, thousand", tag, (x2 @ (m - law)) / 1e3, np.nan, np.nan))
+
+    def outside_reach(tag, m):
+        out.append((by, "low-income, not hottest quarter", f"{tag} minus Maryland's tests", 100 * (m - law) @ x2 / x2.sum(), *np.percentile(rr(m, x2) - rr(law, x2), [2.5, 97.5])))
+    outside("equal weight", e0)
+    outside_reach("equal weight", e0)
     for gap in (0, .05, .1, .2, .3, .4):
         ex, tag = exch(gap), f"exchange, gap {gap:.2f}"
         flows(tag, ex)
+        outside(tag, ex)
+        if gap == .2:
+            outside_reach(tag, ex)
+        if gap in (.05, .1, .2):
+            x = G["low-income, hottest quarter"]
+            dx, df = rr(ex, x) - rr(law, x), rr(e0, x) - rr(law, x)
+            px, pf = 100 * (ex - law) @ x / x.sum(), 100 * (e0 - law) @ x / x.sum()
+            out.append((by, "low-income, hottest quarter", f"{tag}, share of the full gain kept, %", 100 * px / pf, *np.percentile(100 * dx / df, [2.5, 97.5])))
+            out.append((by, "low-income, hottest quarter", f"{tag}, gain minus three quarters of the full gain", px - .75 * pf, *np.percentile(dx - .75 * df, [2.5, 97.5])))
         for t, x in G.items():
             f = lambda q: 100 * (C @ s(q * x)) / (C @ s(x))
             out.append((by, t, tag, 100 * ex @ x / x.sum(), *np.percentile(f(ex), [2.5, 97.5])))
@@ -138,6 +157,40 @@ def compare(d, law, out, by, ties="code"):
                 out.append((by, t, f"{tag} minus {k}", 100 * (ex - m) @ x / x.sum(), *np.percentile(f(ex) - f(m), [2.5, 97.5])))
         if gap == 0:
             print(by, "| sanity: gap 0 and equal weight, residents who lose %", [float(round(100 * P @ (law * (1 - y_)) / P.sum(), 2)) for y_ in (ex, e0)], "reach, three groups", [[float(round(100 * y_ @ g_ / g_.sum(), 2)) for g_ in G.values()] for y_ in (ex, e0)])
+
+    # zero gap against full replacement, by municipality; tract totals are by tract within municipality
+    def zg(tag, a_, b_):
+        out.append((by, "zero gap against full replacement", f"residents whose eligibility differs{tag}, %", 100 * (P * np.abs(a_ - b_)).sum() / P.sum(), np.nan, np.nan))
+        out.append((by, "zero gap against full replacement", f"difference in tract totals{tag}, %", 100 * np.abs(np.bincount(v, P * (a_ - b_), len(vn))).sum() / P.sum(), np.nan, np.nan))
+    ex0 = exch(0)
+    zg("", ex0, e0)
+    zb = z + 1e-9 * (np.argsort(np.argsort(tie)) / (len(T) - 1))  # both ways on the same scores without ties; sums of ranks that tie can differ in the last digit
+    zg(", tie-broken", exch(0, zb), keep(zb))
+    mg = (e0 > 0) & (e0 < 1)  # the marginal tract of each municipality
+    out.append((by, "zero gap against full replacement", "residents differing in marginal tracts, %", 100 * (P * np.abs(ex0 - e0))[mg].sum() / P.sum(), np.nan, np.nan))
+    out.append((by, "zero gap against full replacement", "residents differing in all other tracts, %", 100 * (P * np.abs(ex0 - e0))[~mg].sum() / P.sum(), np.nan, np.nan))
+
+    # room to change: urban areas and municipalities, law against equal weight
+    mm = pd.DataFrame({"ua": u, "muni": d.muni.to_numpy(), "P": P, "L": P * law}).groupby(["ua", "muni"]).sum()
+    flat = ((mm.L / mm.P <= 1e-9) | (mm.L / mm.P >= 1 - 1e-9)).groupby(level=0).all()
+    sP, a_ = s(P), A["low-income, hottest quarter | minus Maryland's tests"].to_numpy()
+    dl, hc = s(P * np.abs(e0 - law)), s(P * li * hot * np.abs(e0 - law))
+    someone, lv = dl >= 1e-6 * sP, np.abs(a_) <= 1e-9
+    nb = lambda name, val: out.append((by, "room to change", name, val, np.nan, np.nan))
+    nb("urban areas, number", len(un))
+    nb("urban areas, law at 0% or 100% in every municipality, number", int(flat.sum()))
+    nb("urban areas, equal weight equal to law for all residents, number", int((~someone).sum()))
+    nb("level areas in low-income, hottest quarter, number", int(lv.sum()))
+    nb("level areas, nobody changes, number", int((lv & ~someone).sum()))
+    nb("level areas, no low-income hottest-quarter residents change status although others change, number", int((lv & someone & (hc < 1e-6 * sP)).sum()))
+    nb("level areas, offsetting changes, number", int((lv & someone & (hc >= 1e-6 * sP)).sum()))
+    nb("areas where someone changes, number", int(someone.sum()))
+    nb("areas where someone changes, ahead, %", 100 * np.mean(a_[someone] > 1e-9))
+    nb("areas where someone changes, behind, %", 100 * np.mean(a_[someone] < -1e-9))
+    qf, pm_ = pd.Series(P * law).groupby(d.muni.to_numpy()).sum() / pd.Series(P).groupby(d.muni.to_numpy()).sum(), pd.Series(P).groupby(d.muni.to_numpy()).sum()
+    fl = (qf <= 1e-9) | (qf >= 1 - 1e-9)
+    nb("municipalities with quota 0% or 100%, number", int(fl.sum()))
+    nb("municipalities with quota 0% or 100%, residents, %", 100 * pm_[fl].sum() / P.sum())
     return A.assign(set=by)
 
 

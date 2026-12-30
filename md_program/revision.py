@@ -236,6 +236,8 @@ def turnover():
     f = lambda k, e: agg(k * e)
     ga, gr = f(v, 1 - E) / np.maximum(a, 1e-9), f(v, E) / np.maximum(r, 1e-9)
     la, lr = f(L, 1 - E) / np.maximum(a, 1e-9), f(L, E) / np.maximum(r, 1e-9)
+    vo = P * li * (1 - hot("heat", "county"))  # low-income residents outside hot places
+    go, ro = f(vo, 1 - E) / np.maximum(a, 1e-9), f(vo, E) / np.maximum(r, 1e-9)
     n, N, base = cty.max() + 1, P.sum(), reach(E, v)
     K = np.zeros((n, 2 * nt))
     K[cty, np.arange(nt)], K[cty, nt + np.arange(nt)] = 1, -1
@@ -247,6 +249,37 @@ def turnover():
         put(f"{name} | reach, all low-income", reach(E, L) + 100 * (up @ la - dn @ lr) / L.sum())
         put(f"{name} | low-income residents who lose, thousand", dn @ lr / 1e3)
         put(f"{name} | low-income residents who gain, thousand", up @ la / 1e3)
+
+    def net(name, up, dn):
+        put(f"{name} | net change, low-income residents outside hot places, thousand", (up @ go - dn @ ro) / 1e3)
+        put(f"{name} | net change, low-income residents of hot places, thousand", (up @ ga - dn @ gr) / 1e3)
+
+    def full(name, e):
+        """The rule as a block-group eligibility e, against the map E; the same rows as report()."""
+        put(f"{name} | residents who lose, %", 100 * (P * E * (1 - e)).sum() / N)
+        put(f"{name} | reach, low-income in hot places", reach(e, v))
+        put(f"{name} | reach, all low-income", reach(e, L))
+        put(f"{name} | low-income residents who lose, thousand", (L * E * (1 - e)).sum() / 1e3)
+        put(f"{name} | low-income residents who gain, thousand", (L * (1 - E) * e).sum() / 1e3)
+        put(f"{name} | net change, low-income residents outside hot places, thousand", (vo * (e - E)).sum() / 1e3)
+        put(f"{name} | net change, low-income residents of hot places, thousand", (v * (e - E)).sum() / 1e3)
+
+    def kept(pre, x, full_, w, k):
+        """Share of the full gain over the map that x keeps, and x's gain minus three quarters of it; paired draws as in lead()."""
+        dx, df = reach(x, w) - reach(E, w), reach(full_, w) - reach(E, w)
+        ps, ts = [], []
+        for C in (CT, CB):
+            den, m = C @ agg(w), 100 * (C @ agg(E * w)) / (C @ agg(w))
+            gx, gf = 100 * (C @ agg(x * w)) / den - m, 100 * (C @ agg(full_ * w)) / den - m
+            ps.append(100 * gx / gf)
+            ts.append(gx - .75 * gf)
+        pc = lambda y: [*np.percentile(y[0], [2.5, 97.5]), *np.percentile(y[1], [2.5, 97.5])]
+        put(f"{pre} | share of the full gain kept, % | {k}", 100 * dx / df, *pc(ps))
+        put(f"{pre} | gain minus three quarters of the full gain | {k}", dx - .75 * df, *pc(ts))
+
+    def zg(tag, e1, e2):
+        put(f"zero gap against full replacement | residents whose eligibility differs{tag}, %", 100 * (P * np.abs(e1 - e2)).sum() / N)
+        put(f"zero gap against full replacement | difference in tract totals{tag}, %", 100 * np.abs(agg(P * e1) - agg(P * e2)).sum() / N)
 
     def lp(c, A, b):
         s = linprog(c, A_ub=np.array(A), b_ub=np.array(b), A_eq=K, b_eq=np.zeros(n), bounds=list(zip(np.zeros(2 * nt), np.r_[a, r])), method="highs")
@@ -269,6 +302,8 @@ def turnover():
             assert gain @ s.x >= V * (1 - 1e-6) - 1e-9
             report(f"{tag} | limit {D}%", s.x[:nt], s.x[nt:])
             put(f"{tag} | limit {D}% | fewest residents who lose for the highest reach, %", 100 * L2.fun / N)
+            if not extra:
+                net(f"{tag} | limit {D}%", s.x[:nt], s.x[nt:])
 
     def swap(z, gap, can_lose):
         up, dn = np.zeros(nt), np.zeros(nt)
@@ -296,6 +331,8 @@ def turnover():
         for gap in (0, .1, .2, .3, .4, .5, .6, .8, 1.):
             S[tag, gap] = swap(z, gap, ok)
             report(f"{tag} | gap in mean rank above {gap / 2:.2f}", *S[tag, gap])
+            if tag == "swap by rank":
+                net(f"{tag} | gap {gap / 2:.2f}", *S[tag, gap])
     EX = {k: expand(*x) for k, x in S.items()}
     for (tag, gap), e in EX.items():
         if gap in (0, .1, .2, .4, .8):
@@ -304,8 +341,28 @@ def turnover():
         if gap:
             for k, vv in G.items():
                 lead(f"{tag} | gap {gap / 2:.2f} | minus full exchange | {k}", e, EX[tag, 0], vv)
+        if tag == "swap by rank":
+            for k, vv in G.items():
+                lead(f"{tag} | gap {gap / 2:.2f} | minus full replacement | {k}", e, EQ, vv)
+            if gap == .4:
+                lead(f"{tag} | gap {gap / 2:.2f} | minus map | low-income, not hot in county", e, E, vo)
+    full("full replacement", EQ)
+    for k, vv in G.items():
+        lead(f"full replacement | minus map | {k}", EQ, E, vv)
+    lead("full replacement | minus map | low-income, not hot in county", EQ, E, vo)
+    for gap in (.1, .2, .4):
+        kept(f"swap by rank | gap {gap / 2:.2f}", EX["swap by rank", gap], EQ, G["low-income, hot in county"], "low-income, hot in county")
+    # zero gap against full replacement, Maryland: the same exchange with ties broken by a tiny position term
+    z0, top, zb = EX["swap by rank", 0], keep(z), z + 1e-9 * (np.argsort(np.argsort(tie)) / (nt - 1))
+    e_tb = expand(*swap(zb, 0, np.ones(nt, bool)))
+    mg = ((top > 0) & (top < 1))[u]
+    zg("", z0, EQ)
+    zg(", tie-broken", e_tb, keep(zb)[u])
+    put("zero gap against full replacement | residents differing in marginal tracts, %", 100 * (P * np.abs(z0 - EQ))[mg].sum() / N)
+    put("zero gap against full replacement | residents differing in all other tracts, %", 100 * (P * np.abs(z0 - EQ))[~mg].sum() / N)
     # the same exchange by rank on the data before 2021: income 2015-2019 and canopy 2019 (NLCD); eligibility starts from the 2021 map
     zh = inc19 + R["tcc"]
+    EHQ = keep(zh)[u]
     HG = {"low-income, hot 2018-2020 in county": P * li19 * hot("lst", "county"), "all low-income, 2015-2019": P * li19}
     EH = {}
     for gap in (0, .1, .2, .4):
@@ -319,6 +376,9 @@ def turnover():
             lead(f"{tag} | minus map | {k}", e, E, vv)
             if gap:
                 lead(f"{tag} | minus full exchange | {k}", e, EH[0], vv)
+            lead(f"{tag} | minus full replacement | {k}", e, EHQ, vv)
+    for gap in (.1, .2, .4):
+        kept(f"swap by rank, data before 2021 | gap {gap / 2:.2f}", EH[gap], EHQ, HG["low-income, hot 2018-2020 in county"], "low-income, hot 2018-2020 in county")
 
 
 def other():

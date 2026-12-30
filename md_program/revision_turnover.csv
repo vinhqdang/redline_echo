@@ -5,6 +5,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 1% | low-income residents who lose, thousand",2.824,,,,
 "best possible | limit 1% | low-income residents who gain, thousand",22.275,,,,
 "best possible | limit 1% | fewest residents who lose for the highest reach, %",1.000,,,,
+"best possible | limit 1% | net change, low-income residents outside hot places, thousand",-1.421,,,,
+"best possible | limit 1% | net change, low-income residents of hot places, thousand",20.872,,,,
 "best possible, no net loss of low-income residents | limit 1% | residents who lose, %",1.000,,,,
 "best possible, no net loss of low-income residents | limit 1% | reach, low-income in hot places",75.763,,,,
 "best possible, no net loss of low-income residents | limit 1% | reach, all low-income",66.330,,,,
@@ -17,6 +19,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 2% | low-income residents who lose, thousand",7.448,,,,
 "best possible | limit 2% | low-income residents who gain, thousand",38.743,,,,
 "best possible | limit 2% | fewest residents who lose for the highest reach, %",2.000,,,,
+"best possible | limit 2% | net change, low-income residents outside hot places, thousand",-4.034,,,,
+"best possible | limit 2% | net change, low-income residents of hot places, thousand",35.330,,,,
 "best possible, no net loss of low-income residents | limit 2% | residents who lose, %",2.000,,,,
 "best possible, no net loss of low-income residents | limit 2% | reach, low-income in hot places",79.396,,,,
 "best possible, no net loss of low-income residents | limit 2% | reach, all low-income",67.342,,,,
@@ -29,6 +33,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 3% | low-income residents who lose, thousand",12.537,,,,
 "best possible | limit 3% | low-income residents who gain, thousand",51.917,,,,
 "best possible | limit 3% | fewest residents who lose for the highest reach, %",3.000,,,,
+"best possible | limit 3% | net change, low-income residents outside hot places, thousand",-7.343,,,,
+"best possible | limit 3% | net change, low-income residents of hot places, thousand",46.723,,,,
 "best possible, no net loss of low-income residents | limit 3% | residents who lose, %",3.000,,,,
 "best possible, no net loss of low-income residents | limit 3% | reach, low-income in hot places",82.259,,,,
 "best possible, no net loss of low-income residents | limit 3% | reach, all low-income",68.033,,,,
@@ -41,6 +47,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 4% | low-income residents who lose, thousand",17.634,,,,
 "best possible | limit 4% | low-income residents who gain, thousand",64.485,,,,
 "best possible | limit 4% | fewest residents who lose for the highest reach, %",4.000,,,,
+"best possible | limit 4% | net change, low-income residents outside hot places, thousand",-9.949,,,,
+"best possible | limit 4% | net change, low-income residents of hot places, thousand",56.800,,,,
 "best possible, no net loss of low-income residents | limit 4% | residents who lose, %",4.000,,,,
 "best possible, no net loss of low-income residents | limit 4% | reach, low-income in hot places",84.792,,,,
 "best possible, no net loss of low-income residents | limit 4% | reach, all low-income",68.671,,,,
@@ -53,6 +61,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 5% | low-income residents who lose, thousand",24.834,,,,
 "best possible | limit 5% | low-income residents who gain, thousand",77.047,,,,
 "best possible | limit 5% | fewest residents who lose for the highest reach, %",5.000,,,,
+"best possible | limit 5% | net change, low-income residents outside hot places, thousand",-13.402,,,,
+"best possible | limit 5% | net change, low-income residents of hot places, thousand",65.616,,,,
 "best possible, no net loss of low-income residents | limit 5% | residents who lose, %",5.000,,,,
 "best possible, no net loss of low-income residents | limit 5% | reach, low-income in hot places",87.007,,,,
 "best possible, no net loss of low-income residents | limit 5% | reach, all low-income",69.129,,,,
@@ -65,6 +75,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 7.5% | low-income residents who lose, thousand",46.403,,,,
 "best possible | limit 7.5% | low-income residents who gain, thousand",103.008,,,,
 "best possible | limit 7.5% | fewest residents who lose for the highest reach, %",7.500,,,,
+"best possible | limit 7.5% | net change, low-income residents outside hot places, thousand",-26.394,,,,
+"best possible | limit 7.5% | net change, low-income residents of hot places, thousand",82.998,,,,
 "best possible, no net loss of low-income residents | limit 7.5% | residents who lose, %",7.500,,,,
 "best possible, no net loss of low-income residents | limit 7.5% | reach, low-income in hot places",91.376,,,,
 "best possible, no net loss of low-income residents | limit 7.5% | reach, all low-income",69.504,,,,
@@ -77,6 +89,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 10% | low-income residents who lose, thousand",72.388,,,,
 "best possible | limit 10% | low-income residents who gain, thousand",126.059,,,,
 "best possible | limit 10% | fewest residents who lose for the highest reach, %",10.000,,,,
+"best possible | limit 10% | net change, low-income residents outside hot places, thousand",-41.421,,,,
+"best possible | limit 10% | net change, low-income residents of hot places, thousand",95.092,,,,
 "best possible, no net loss of low-income residents | limit 10% | residents who lose, %",10.000,,,,
 "best possible, no net loss of low-income residents | limit 10% | reach, low-income in hot places",94.415,,,,
 "best possible, no net loss of low-income residents | limit 10% | reach, all low-income",69.253,,,,
@@ -89,6 +103,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 12.5% | low-income residents who lose, thousand",92.930,,,,
 "best possible | limit 12.5% | low-income residents who gain, thousand",144.673,,,,
 "best possible | limit 12.5% | fewest residents who lose for the highest reach, %",12.500,,,,
+"best possible | limit 12.5% | net change, low-income residents outside hot places, thousand",-47.054,,,,
+"best possible | limit 12.5% | net change, low-income residents of hot places, thousand",98.797,,,,
 "best possible, no net loss of low-income residents | limit 12.5% | residents who lose, %",12.500,,,,
 "best possible, no net loss of low-income residents | limit 12.5% | reach, low-income in hot places",95.346,,,,
 "best possible, no net loss of low-income residents | limit 12.5% | reach, all low-income",69.089,,,,
@@ -101,6 +117,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 15% | low-income residents who lose, thousand",97.183,,,,
 "best possible | limit 15% | low-income residents who gain, thousand",147.840,,,,
 "best possible | limit 15% | fewest residents who lose for the highest reach, %",13.020,,,,
+"best possible | limit 15% | net change, low-income residents outside hot places, thousand",-48.272,,,,
+"best possible | limit 15% | net change, low-income residents of hot places, thousand",98.929,,,,
 "best possible, no net loss of low-income residents | limit 15% | residents who lose, %",13.020,,,,
 "best possible, no net loss of low-income residents | limit 15% | reach, low-income in hot places",95.380,,,,
 "best possible, no net loss of low-income residents | limit 15% | reach, all low-income",68.996,,,,
@@ -113,6 +131,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 20% | low-income residents who lose, thousand",97.183,,,,
 "best possible | limit 20% | low-income residents who gain, thousand",147.840,,,,
 "best possible | limit 20% | fewest residents who lose for the highest reach, %",13.020,,,,
+"best possible | limit 20% | net change, low-income residents outside hot places, thousand",-48.272,,,,
+"best possible | limit 20% | net change, low-income residents of hot places, thousand",98.929,,,,
 "best possible, no net loss of low-income residents | limit 20% | residents who lose, %",13.020,,,,
 "best possible, no net loss of low-income residents | limit 20% | reach, low-income in hot places",95.380,,,,
 "best possible, no net loss of low-income residents | limit 20% | reach, all low-income",68.996,,,,
@@ -125,6 +145,8 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "best possible | limit 100% | low-income residents who lose, thousand",97.183,,,,
 "best possible | limit 100% | low-income residents who gain, thousand",147.840,,,,
 "best possible | limit 100% | fewest residents who lose for the highest reach, %",13.020,,,,
+"best possible | limit 100% | net change, low-income residents outside hot places, thousand",-48.272,,,,
+"best possible | limit 100% | net change, low-income residents of hot places, thousand",98.929,,,,
 "best possible, no net loss of low-income residents | limit 100% | residents who lose, %",13.020,,,,
 "best possible, no net loss of low-income residents | limit 100% | reach, low-income in hot places",95.380,,,,
 "best possible, no net loss of low-income residents | limit 100% | reach, all low-income",68.996,,,,
@@ -136,46 +158,64 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "swap by rank | gap in mean rank above 0.00 | reach, all low-income",68.685,,,,
 "swap by rank | gap in mean rank above 0.00 | low-income residents who lose, thousand",120.781,,,,
 "swap by rank | gap in mean rank above 0.00 | low-income residents who gain, thousand",167.799,,,,
+"swap by rank | gap 0.00 | net change, low-income residents outside hot places, thousand",-25.769,,,,
+"swap by rank | gap 0.00 | net change, low-income residents of hot places, thousand",72.787,,,,
 "swap by rank | gap in mean rank above 0.05 | residents who lose, %",12.752,,,,
 "swap by rank | gap in mean rank above 0.05 | reach, low-income in hot places",89.615,,,,
 "swap by rank | gap in mean rank above 0.05 | reach, all low-income",69.063,,,,
 "swap by rank | gap in mean rank above 0.05 | low-income residents who lose, thousand",103.594,,,,
 "swap by rank | gap in mean rank above 0.05 | low-income residents who gain, thousand",155.037,,,,
+"swap by rank | gap 0.05 | net change, low-income residents outside hot places, thousand",-24.548,,,,
+"swap by rank | gap 0.05 | net change, low-income residents of hot places, thousand",75.991,,,,
 "swap by rank | gap in mean rank above 0.10 | residents who lose, %",11.272,,,,
 "swap by rank | gap in mean rank above 0.10 | reach, low-income in hot places",88.537,,,,
 "swap by rank | gap in mean rank above 0.10 | reach, all low-income",69.108,,,,
 "swap by rank | gap in mean rank above 0.10 | low-income residents who lose, thousand",86.318,,,,
 "swap by rank | gap in mean rank above 0.10 | low-income residents who gain, thousand",138.291,,,,
+"swap by rank | gap 0.10 | net change, low-income residents outside hot places, thousand",-19.730,,,,
+"swap by rank | gap 0.10 | net change, low-income residents of hot places, thousand",71.703,,,,
 "swap by rank | gap in mean rank above 0.15 | residents who lose, %",10.210,,,,
 "swap by rank | gap in mean rank above 0.15 | reach, low-income in hot places",87.449,,,,
 "swap by rank | gap in mean rank above 0.15 | reach, all low-income",69.055,,,,
 "swap by rank | gap in mean rank above 0.15 | low-income residents who lose, thousand",75.040,,,,
 "swap by rank | gap in mean rank above 0.15 | low-income residents who gain, thousand",126.390,,,,
+"swap by rank | gap 0.15 | net change, low-income residents outside hot places, thousand",-16.023,,,,
+"swap by rank | gap 0.15 | net change, low-income residents of hot places, thousand",67.374,,,,
 "swap by rank | gap in mean rank above 0.20 | residents who lose, %",8.753,,,,
 "swap by rank | gap in mean rank above 0.20 | reach, low-income in hot places",86.313,,,,
 "swap by rank | gap in mean rank above 0.20 | reach, all low-income",69.284,,,,
 "swap by rank | gap in mean rank above 0.20 | low-income residents who lose, thousand",58.850,,,,
 "swap by rank | gap in mean rank above 0.20 | low-income residents who gain, thousand",112.883,,,,
+"swap by rank | gap 0.20 | net change, low-income residents outside hot places, thousand",-8.821,,,,
+"swap by rank | gap 0.20 | net change, low-income residents of hot places, thousand",62.854,,,,
 "swap by rank | gap in mean rank above 0.25 | residents who lose, %",7.933,,,,
 "swap by rank | gap in mean rank above 0.25 | reach, low-income in hot places",85.573,,,,
 "swap by rank | gap in mean rank above 0.25 | reach, all low-income",69.079,,,,
 "swap by rank | gap in mean rank above 0.25 | low-income residents who lose, thousand",51.329,,,,
 "swap by rank | gap in mean rank above 0.25 | low-income residents who gain, thousand",102.956,,,,
+"swap by rank | gap 0.25 | net change, low-income residents outside hot places, thousand",-8.281,,,,
+"swap by rank | gap 0.25 | net change, low-income residents of hot places, thousand",59.909,,,,
 "swap by rank | gap in mean rank above 0.30 | residents who lose, %",7.153,,,,
 "swap by rank | gap in mean rank above 0.30 | reach, low-income in hot places",84.539,,,,
 "swap by rank | gap in mean rank above 0.30 | reach, all low-income",68.751,,,,
 "swap by rank | gap in mean rank above 0.30 | low-income residents who lose, thousand",45.294,,,,
 "swap by rank | gap in mean rank above 0.30 | low-income residents who gain, thousand",93.087,,,,
+"swap by rank | gap 0.30 | net change, low-income residents outside hot places, thousand",-8.002,,,,
+"swap by rank | gap 0.30 | net change, low-income residents of hot places, thousand",55.795,,,,
 "swap by rank | gap in mean rank above 0.40 | residents who lose, %",4.983,,,,
 "swap by rank | gap in mean rank above 0.40 | reach, low-income in hot places",81.579,,,,
 "swap by rank | gap in mean rank above 0.40 | reach, all low-income",68.099,,,,
 "swap by rank | gap in mean rank above 0.40 | low-income residents who lose, thousand",29.632,,,,
 "swap by rank | gap in mean rank above 0.40 | low-income residents who gain, thousand",69.786,,,,
+"swap by rank | gap 0.40 | net change, low-income residents outside hot places, thousand",-3.862,,,,
+"swap by rank | gap 0.40 | net change, low-income residents of hot places, thousand",44.016,,,,
 "swap by rank | gap in mean rank above 0.50 | residents who lose, %",3.218,,,,
 "swap by rank | gap in mean rank above 0.50 | reach, low-income in hot places",78.379,,,,
 "swap by rank | gap in mean rank above 0.50 | reach, all low-income",67.231,,,,
 "swap by rank | gap in mean rank above 0.50 | low-income residents who lose, thousand",16.853,,,,
 "swap by rank | gap in mean rank above 0.50 | low-income residents who gain, thousand",46.847,,,,
+"swap by rank | gap 0.50 | net change, low-income residents outside hot places, thousand",-1.289,,,,
+"swap by rank | gap 0.50 | net change, low-income residents of hot places, thousand",31.283,,,,
 "swap by rank, tracts under the income line stay | gap in mean rank above 0.00 | residents who lose, %",13.184,,,,
 "swap by rank, tracts under the income line stay | gap in mean rank above 0.00 | reach, low-income in hot places",88.867,,,,
 "swap by rank, tracts under the income line stay | gap in mean rank above 0.00 | reach, all low-income",69.169,,,,
@@ -226,6 +266,11 @@ name,estimate,lo,hi,lo_blocks,hi_blocks
 "swap by rank | gap 0.00 | minus map | low-income, hot in State",14.682,10.704,18.710,8.225,23.831
 swap by rank | gap 0.00 | minus map | all low-income,4.016,0.864,7.046,-0.464,8.426
 "swap by rank | gap 0.00 | minus map | all, hot in county",22.675,17.150,27.953,15.475,30.060
+"swap by rank | gap 0.00 | minus full replacement | low-income, hot in county",0.023,-0.014,0.087,-0.017,0.107
+"swap by rank | gap 0.00 | minus full replacement | low-income, hot in urban area",0.021,-0.013,0.081,-0.016,0.100
+"swap by rank | gap 0.00 | minus full replacement | low-income, hot in State",0.020,-0.013,0.077,-0.017,0.098
+swap by rank | gap 0.00 | minus full replacement | all low-income,-0.000,-0.013,0.016,-0.015,0.017
+"swap by rank | gap 0.00 | minus full replacement | all, hot in county",0.008,-0.007,0.032,-0.008,0.038
 "swap by rank | gap 0.05 | minus map | low-income, hot in county",19.098,14.560,23.923,12.160,26.609
 "swap by rank | gap 0.05 | minus map | low-income, hot in urban area",14.681,10.791,18.798,7.967,23.822
 "swap by rank | gap 0.05 | minus map | low-income, hot in State",15.280,11.646,19.312,8.542,24.734
@@ -236,6 +281,11 @@ swap by rank | gap 0.05 | minus map | all low-income,4.394,1.427,7.283,0.130,8.8
 "swap by rank | gap 0.05 | minus full exchange | low-income, hot in State",0.598,-0.600,1.917,-0.983,2.716
 swap by rank | gap 0.05 | minus full exchange | all low-income,0.378,-0.645,1.430,-0.719,1.626
 "swap by rank | gap 0.05 | minus full exchange | all, hot in county",0.170,-1.283,1.701,-1.580,1.939
+"swap by rank | gap 0.05 | minus full replacement | low-income, hot in county",0.828,-0.534,2.263,-0.850,2.819
+"swap by rank | gap 0.05 | minus full replacement | low-income, hot in urban area",0.728,-0.529,2.023,-0.817,2.852
+"swap by rank | gap 0.05 | minus full replacement | low-income, hot in State",0.618,-0.591,1.940,-0.948,2.742
+swap by rank | gap 0.05 | minus full replacement | all low-income,0.378,-0.649,1.433,-0.714,1.629
+"swap by rank | gap 0.05 | minus full replacement | all, hot in county",0.178,-1.259,1.705,-1.572,1.956
 "swap by rank | gap 0.10 | minus map | low-income, hot in county",18.020,13.460,22.677,11.193,25.242
 "swap by rank | gap 0.10 | minus map | low-income, hot in urban area",13.706,10.016,17.625,7.166,22.766
 "swap by rank | gap 0.10 | minus map | low-income, hot in State",14.090,10.685,17.963,7.744,23.200
@@ -246,11 +296,21 @@ swap by rank | gap 0.10 | minus map | all low-income,4.440,1.681,7.237,0.314,8.5
 "swap by rank | gap 0.10 | minus full exchange | low-income, hot in State",-0.592,-2.211,1.052,-2.585,1.676
 swap by rank | gap 0.10 | minus full exchange | all low-income,0.423,-1.040,1.891,-0.977,1.809
 "swap by rank | gap 0.10 | minus full exchange | all, hot in county",-1.083,-3.068,0.954,-3.169,1.033
+"swap by rank | gap 0.10 | minus full replacement | low-income, hot in county",-0.249,-1.893,1.556,-2.228,1.930
+"swap by rank | gap 0.10 | minus full replacement | low-income, hot in urban area",-0.247,-1.863,1.372,-2.082,1.971
+"swap by rank | gap 0.10 | minus full replacement | low-income, hot in State",-0.572,-2.195,1.089,-2.565,1.705
+swap by rank | gap 0.10 | minus full replacement | all low-income,0.423,-1.040,1.898,-0.980,1.811
+"swap by rank | gap 0.10 | minus full replacement | all, hot in county",-1.075,-3.060,0.972,-3.158,1.038
 "swap by rank | gap 0.15 | minus full exchange | low-income, hot in county",-1.360,-3.538,0.716,-3.640,1.184
 "swap by rank | gap 0.15 | minus full exchange | low-income, hot in urban area",-0.775,-2.520,1.019,-2.680,1.402
 "swap by rank | gap 0.15 | minus full exchange | low-income, hot in State",-1.227,-2.993,0.627,-3.555,0.995
 swap by rank | gap 0.15 | minus full exchange | all low-income,0.370,-1.322,2.132,-1.294,2.165
 "swap by rank | gap 0.15 | minus full exchange | all, hot in county",-2.819,-5.529,-0.262,-5.486,-0.276
+"swap by rank | gap 0.15 | minus full replacement | low-income, hot in county",-1.338,-3.504,0.755,-3.590,1.198
+"swap by rank | gap 0.15 | minus full replacement | low-income, hot in urban area",-0.753,-2.489,1.046,-2.662,1.439
+"swap by rank | gap 0.15 | minus full replacement | low-income, hot in State",-1.207,-2.973,0.638,-3.522,1.014
+swap by rank | gap 0.15 | minus full replacement | all low-income,0.370,-1.319,2.131,-1.300,2.165
+"swap by rank | gap 0.15 | minus full replacement | all, hot in county",-2.810,-5.503,-0.267,-5.473,-0.264
 "swap by rank | gap 0.20 | minus map | low-income, hot in county",15.796,11.561,20.123,10.095,21.918
 "swap by rank | gap 0.20 | minus map | low-income, hot in urban area",12.448,8.968,16.239,6.477,20.180
 "swap by rank | gap 0.20 | minus map | low-income, hot in State",12.600,9.239,16.283,6.806,20.772
@@ -261,16 +321,32 @@ swap by rank | gap 0.20 | minus map | all low-income,4.616,2.299,6.979,1.351,8.0
 "swap by rank | gap 0.20 | minus full exchange | low-income, hot in State",-2.082,-4.140,0.069,-5.070,0.237
 swap by rank | gap 0.20 | minus full exchange | all low-income,0.599,-1.439,2.643,-1.500,2.747
 "swap by rank | gap 0.20 | minus full exchange | all, hot in county",-4.629,-7.810,-1.575,-7.555,-1.827
+"swap by rank | gap 0.20 | minus full replacement | low-income, hot in county",-2.473,-5.069,0.009,-5.199,0.344
+"swap by rank | gap 0.20 | minus full replacement | low-income, hot in urban area",-1.505,-3.718,0.631,-4.108,0.981
+"swap by rank | gap 0.20 | minus full replacement | low-income, hot in State",-2.062,-4.103,0.079,-5.034,0.246
+swap by rank | gap 0.20 | minus full replacement | all low-income,0.599,-1.434,2.650,-1.501,2.749
+"swap by rank | gap 0.20 | minus full replacement | all, hot in county",-4.621,-7.797,-1.564,-7.530,-1.817
+"swap by rank | gap 0.20 | minus map | low-income, not hot in county",-1.141,-3.334,1.192,-4.331,1.676
 "swap by rank | gap 0.25 | minus full exchange | low-income, hot in county",-3.236,-5.989,-0.498,-6.105,-0.628
 "swap by rank | gap 0.25 | minus full exchange | low-income, hot in urban area",-2.213,-4.517,0.001,-5.055,0.100
 "swap by rank | gap 0.25 | minus full exchange | low-income, hot in State",-2.971,-5.199,-0.719,-6.305,-0.736
 swap by rank | gap 0.25 | minus full exchange | all low-income,0.394,-1.754,2.564,-1.844,2.654
 "swap by rank | gap 0.25 | minus full exchange | all, hot in county",-5.040,-8.577,-1.778,-7.879,-2.371
+"swap by rank | gap 0.25 | minus full replacement | low-income, hot in county",-3.214,-5.965,-0.501,-6.114,-0.583
+"swap by rank | gap 0.25 | minus full replacement | low-income, hot in urban area",-2.192,-4.501,0.010,-4.985,0.138
+"swap by rank | gap 0.25 | minus full replacement | low-income, hot in State",-2.951,-5.159,-0.693,-6.237,-0.699
+swap by rank | gap 0.25 | minus full replacement | all low-income,0.394,-1.762,2.559,-1.850,2.659
+"swap by rank | gap 0.25 | minus full replacement | all, hot in county",-5.031,-8.570,-1.774,-7.876,-2.375
 "swap by rank | gap 0.30 | minus full exchange | low-income, hot in county",-4.270,-7.312,-1.285,-7.342,-1.569
 "swap by rank | gap 0.30 | minus full exchange | low-income, hot in urban area",-2.800,-5.160,-0.483,-5.966,-0.547
 "swap by rank | gap 0.30 | minus full exchange | low-income, hot in State",-3.640,-6.164,-1.261,-7.306,-1.431
 swap by rank | gap 0.30 | minus full exchange | all low-income,0.066,-2.227,2.377,-2.086,2.207
 "swap by rank | gap 0.30 | minus full exchange | all, hot in county",-6.202,-10.083,-2.613,-9.221,-3.396
+"swap by rank | gap 0.30 | minus full replacement | low-income, hot in county",-4.248,-7.290,-1.285,-7.338,-1.540
+"swap by rank | gap 0.30 | minus full replacement | low-income, hot in urban area",-2.779,-5.131,-0.459,-5.939,-0.513
+"swap by rank | gap 0.30 | minus full replacement | low-income, hot in State",-3.620,-6.166,-1.240,-7.279,-1.389
+swap by rank | gap 0.30 | minus full replacement | all low-income,0.066,-2.215,2.366,-2.085,2.208
+"swap by rank | gap 0.30 | minus full replacement | all, hot in county",-6.194,-10.081,-2.593,-9.217,-3.374
 "swap by rank | gap 0.40 | minus map | low-income, hot in county",11.062,7.590,14.958,5.862,16.603
 "swap by rank | gap 0.40 | minus map | low-income, hot in urban area",8.391,5.554,11.762,3.558,15.040
 "swap by rank | gap 0.40 | minus map | low-income, hot in State",8.346,5.591,11.451,3.741,15.268
@@ -281,11 +357,21 @@ swap by rank | gap 0.40 | minus map | all low-income,3.430,1.646,5.386,0.754,6.1
 "swap by rank | gap 0.40 | minus full exchange | low-income, hot in State",-6.336,-9.330,-3.546,-11.031,-3.449
 swap by rank | gap 0.40 | minus full exchange | all low-income,-0.586,-3.018,2.014,-3.062,1.882
 "swap by rank | gap 0.40 | minus full exchange | all, hot in county",-10.428,-14.770,-6.059,-13.727,-7.169
+"swap by rank | gap 0.40 | minus full replacement | low-income, hot in county",-7.208,-10.698,-3.914,-10.481,-4.281
+"swap by rank | gap 0.40 | minus full replacement | low-income, hot in urban area",-5.561,-8.374,-2.704,-9.551,-2.683
+"swap by rank | gap 0.40 | minus full replacement | low-income, hot in State",-6.316,-9.310,-3.536,-10.996,-3.420
+swap by rank | gap 0.40 | minus full replacement | all low-income,-0.587,-3.005,2.013,-3.056,1.876
+"swap by rank | gap 0.40 | minus full replacement | all, hot in county",-10.420,-14.765,-6.049,-13.707,-7.153
 "swap by rank | gap 0.50 | minus full exchange | low-income, hot in county",-10.431,-14.226,-6.550,-14.849,-6.878
 "swap by rank | gap 0.50 | minus full exchange | low-income, hot in urban area",-8.093,-11.293,-4.909,-13.488,-4.493
 "swap by rank | gap 0.50 | minus full exchange | low-income, hot in State",-8.772,-11.895,-5.704,-14.821,-5.075
 swap by rank | gap 0.50 | minus full exchange | all low-income,-1.454,-4.078,1.340,-4.160,1.238
 "swap by rank | gap 0.50 | minus full exchange | all, hot in county",-14.299,-18.983,-9.615,-18.459,-10.156
+"swap by rank | gap 0.50 | minus full replacement | low-income, hot in county",-10.408,-14.209,-6.539,-14.800,-6.824
+"swap by rank | gap 0.50 | minus full replacement | low-income, hot in urban area",-8.072,-11.265,-4.895,-13.499,-4.490
+"swap by rank | gap 0.50 | minus full replacement | low-income, hot in State",-8.752,-11.884,-5.676,-14.794,-5.058
+swap by rank | gap 0.50 | minus full replacement | all low-income,-1.454,-4.083,1.332,-4.153,1.234
+"swap by rank | gap 0.50 | minus full replacement | all, hot in county",-14.291,-18.979,-9.610,-18.457,-10.159
 "swap by rank, tracts under the income line stay | gap 0.00 | minus map | low-income, hot in county",18.350,13.812,23.074,11.506,25.769
 "swap by rank, tracts under the income line stay | gap 0.00 | minus map | low-income, hot in urban area",14.053,10.212,18.210,7.259,22.990
 "swap by rank, tracts under the income line stay | gap 0.00 | minus map | low-income, hot in State",14.605,10.918,18.603,8.020,23.926
@@ -351,29 +437,68 @@ swap by rank | gap 0.50 | minus full exchange | all low-income,-1.454,-4.078,1.3
 "swap by rank, tracts under the income line stay | gap 0.50 | minus full exchange | low-income, hot in State",-8.705,-11.680,-5.856,-14.701,-4.947
 "swap by rank, tracts under the income line stay | gap 0.50 | minus full exchange | all low-income",-1.946,-4.283,0.661,-4.577,0.785
 "swap by rank, tracts under the income line stay | gap 0.50 | minus full exchange | all, hot in county",-14.089,-18.587,-9.660,-18.137,-9.911
+"full replacement | residents who lose, %",14.000,,,,
+"full replacement | reach, low-income in hot places",88.787,,,,
+"full replacement | reach, all low-income",68.685,,,,
+"full replacement | low-income residents who lose, thousand",121.249,,,,
+"full replacement | low-income residents who gain, thousand",168.270,,,,
+"full replacement | net change, low-income residents outside hot places, thousand",-25.675,,,,
+"full replacement | net change, low-income residents of hot places, thousand",72.696,,,,
+"full replacement | minus map | low-income, hot in county",18.270,13.578,23.171,11.377,25.702
+"full replacement | minus map | low-income, hot in urban area",13.953,9.930,18.249,7.258,22.924
+"full replacement | minus map | low-income, hot in State",14.662,10.695,18.694,8.190,23.802
+full replacement | minus map | all low-income,4.017,0.863,7.047,-0.453,8.424
+"full replacement | minus map | all, hot in county",22.667,17.150,27.950,15.478,30.057
+"full replacement | minus map | low-income, not hot in county",-3.322,-6.867,0.187,-8.033,0.977
+"swap by rank | gap 0.05 | share of the full gain kept, % | low-income, hot in county",104.533,97.198,114.192,95.510,117.063
+"swap by rank | gap 0.05 | gain minus three quarters of the full gain | low-income, hot in county",5.396,3.849,6.998,3.198,7.896
+"swap by rank | gap 0.10 | share of the full gain kept, % | low-income, hot in county",98.635,90.099,109.896,88.138,110.969
+"swap by rank | gap 0.10 | gain minus three quarters of the full gain | low-income, hot in county",4.318,2.576,6.051,2.020,6.896
+"swap by rank | gap 0.20 | share of the full gain kept, % | low-income, hot in county",86.462,74.036,100.067,75.039,102.185
+"swap by rank | gap 0.20 | gain minus three quarters of the full gain | low-income, hot in county",2.094,-0.143,4.217,0.007,4.533
+"zero gap against full replacement | residents whose eligibility differs, %",0.031,,,,
+"zero gap against full replacement | difference in tract totals, %",0.003,,,,
+"zero gap against full replacement | residents whose eligibility differs, tie-broken, %",0.028,,,,
+"zero gap against full replacement | difference in tract totals, tie-broken, %",0.000,,,,
+"zero gap against full replacement | residents differing in marginal tracts, %",0.029,,,,
+"zero gap against full replacement | residents differing in all other tracts, %",0.001,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.00 | residents who lose, %",13.969,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.00 | reach, low-income in hot places, 2018-2020",88.416,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.00 | reach, all low-income, 2015-2019",68.844,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.00 | minus map | low-income, hot 2018-2020 in county",14.291,10.691,18.138,9.143,20.997
+"swap by rank, data before 2021 | gap in mean rank above 0.00 | minus full replacement | low-income, hot 2018-2020 in county",-0.027,-0.082,0.011,-0.100,0.012
 "swap by rank, data before 2021 | gap in mean rank above 0.00 | minus map | all low-income, 2015-2019",2.571,-0.386,5.507,-1.740,6.979
+"swap by rank, data before 2021 | gap in mean rank above 0.00 | minus full replacement | all low-income, 2015-2019",0.000,-0.001,0.002,-0.001,0.002
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | residents who lose, %",12.830,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | reach, low-income in hot places, 2018-2020",88.371,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | reach, all low-income, 2015-2019",69.128,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | minus map | low-income, hot 2018-2020 in county",14.246,10.768,18.037,9.290,20.806
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | minus full exchange | low-income, hot 2018-2020 in county",-0.045,-0.588,0.537,-0.576,0.526
+"swap by rank, data before 2021 | gap in mean rank above 0.05 | minus full replacement | low-income, hot 2018-2020 in county",-0.072,-0.605,0.505,-0.608,0.496
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | minus map | all low-income, 2015-2019",2.855,-0.013,5.710,-1.299,7.041
 "swap by rank, data before 2021 | gap in mean rank above 0.05 | minus full exchange | all low-income, 2015-2019",0.284,-0.506,1.112,-0.434,1.098
+"swap by rank, data before 2021 | gap in mean rank above 0.05 | minus full replacement | all low-income, 2015-2019",0.284,-0.504,1.112,-0.435,1.098
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | residents who lose, %",11.527,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | reach, low-income in hot places, 2018-2020",88.365,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | reach, all low-income, 2015-2019",69.528,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | minus map | low-income, hot 2018-2020 in county",14.240,10.876,17.976,9.550,20.788
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | minus full exchange | low-income, hot 2018-2020 in county",-0.051,-1.017,0.947,-0.959,0.961
+"swap by rank, data before 2021 | gap in mean rank above 0.10 | minus full replacement | low-income, hot 2018-2020 in county",-0.078,-1.043,0.927,-0.984,0.935
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | minus map | all low-income, 2015-2019",3.254,0.604,5.993,-0.521,7.265
 "swap by rank, data before 2021 | gap in mean rank above 0.10 | minus full exchange | all low-income, 2015-2019",0.683,-0.603,2.050,-0.354,1.863
+"swap by rank, data before 2021 | gap in mean rank above 0.10 | minus full replacement | all low-income, 2015-2019",0.683,-0.603,2.050,-0.354,1.864
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | residents who lose, %",9.238,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | reach, low-income in hot places, 2018-2020",87.104,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | reach, all low-income, 2015-2019",69.432,,,,
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | minus map | low-income, hot 2018-2020 in county",12.980,9.740,16.460,8.438,19.064
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | minus full exchange | low-income, hot 2018-2020 in county",-1.312,-3.108,0.271,-2.997,0.095
+"swap by rank, data before 2021 | gap in mean rank above 0.20 | minus full replacement | low-income, hot 2018-2020 in county",-1.339,-3.150,0.243,-3.006,0.073
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | minus map | all low-income, 2015-2019",3.158,0.762,5.553,-0.068,6.589
 "swap by rank, data before 2021 | gap in mean rank above 0.20 | minus full exchange | all low-income, 2015-2019",0.588,-1.294,2.358,-1.163,2.380
+"swap by rank, data before 2021 | gap in mean rank above 0.20 | minus full replacement | all low-income, 2015-2019",0.588,-1.293,2.357,-1.163,2.379
+"swap by rank, data before 2021 | gap 0.05 | share of the full gain kept, % | low-income, hot 2018-2020 in county",99.495,95.804,103.881,95.954,103.927
+"swap by rank, data before 2021 | gap 0.05 | gain minus three quarters of the full gain | low-income, hot 2018-2020 in county",3.507,2.534,4.534,2.272,5.135
+"swap by rank, data before 2021 | gap 0.10 | share of the full gain kept, % | low-income, hot 2018-2020 in county",99.456,92.775,107.268,93.634,107.951
+"swap by rank, data before 2021 | gap 0.10 | gain minus three quarters of the full gain | low-income, hot 2018-2020 in county",3.502,2.354,4.673,2.281,5.131
+"swap by rank, data before 2021 | gap 0.20 | share of the full gain kept, % | low-income, hot 2018-2020 in county",90.651,79.750,101.939,80.637,100.722
+"swap by rank, data before 2021 | gap 0.20 | gain minus three quarters of the full gain | low-income, hot 2018-2020 in county",2.241,0.665,3.807,0.775,3.856

@@ -66,9 +66,12 @@ new areas,"all, hottest quarter",equal weight,77.146,75.198,79.154
 new areas,"residents who lose, %",equal weight,13.832,,
 new areas,"low-income residents who lose, thousand",equal weight,2672.699,,
 new areas,"low-income residents who gain, thousand",equal weight,2728.513,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand",equal weight,-578.355,,
+new areas,"low-income, not hottest quarter",equal weight minus Maryland's tests,-3.527,-4.161,-2.939
 new areas,"residents who lose, %","exchange, gap 0.00",13.698,,
 new areas,"low-income residents who lose, thousand","exchange, gap 0.00",2643.013,,
 new areas,"low-income residents who gain, thousand","exchange, gap 0.00",2702.742,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.00",-576.345,,
 new areas,"low-income, hottest quarter","exchange, gap 0.00",85.560,84.099,87.066
 new areas,"low-income, hottest quarter","exchange, gap 0.00 minus Maryland's tests",9.011,7.755,10.422
 new areas,"low-income, hottest quarter","exchange, gap 0.00 minus full replacement",0.027,-0.029,0.087
@@ -81,6 +84,9 @@ new areas,"all, hottest quarter","exchange, gap 0.00 minus full replacement",-0.
 new areas,"residents who lose, %","exchange, gap 0.05",12.176,,
 new areas,"low-income residents who lose, thousand","exchange, gap 0.05",2282.570,,
 new areas,"low-income residents who gain, thousand","exchange, gap 0.05",2420.714,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.05",-483.814,,
+new areas,"low-income, hottest quarter","exchange, gap 0.05, share of the full gain kept, %",98.074,96.222,100.050
+new areas,"low-income, hottest quarter","exchange, gap 0.05, gain minus three quarters of the full gain",2.073,1.760,2.413
 new areas,"low-income, hottest quarter","exchange, gap 0.05",85.360,83.862,86.869
 new areas,"low-income, hottest quarter","exchange, gap 0.05 minus Maryland's tests",8.811,7.591,10.156
 new areas,"low-income, hottest quarter","exchange, gap 0.05 minus full replacement",-0.173,-0.346,0.004
@@ -93,6 +99,9 @@ new areas,"all, hottest quarter","exchange, gap 0.05 minus full replacement",-0.
 new areas,"residents who lose, %","exchange, gap 0.10",10.691,,
 new areas,"low-income residents who lose, thousand","exchange, gap 0.10",1948.271,,
 new areas,"low-income residents who gain, thousand","exchange, gap 0.10",2162.059,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.10",-387.848,,
+new areas,"low-income, hottest quarter","exchange, gap 0.10, share of the full gain kept, %",94.870,92.196,97.763
+new areas,"low-income, hottest quarter","exchange, gap 0.10, gain minus three quarters of the full gain",1.785,1.497,2.091
 new areas,"low-income, hottest quarter","exchange, gap 0.10",85.072,83.627,86.550
 new areas,"low-income, hottest quarter","exchange, gap 0.10 minus Maryland's tests",8.523,7.399,9.794
 new areas,"low-income, hottest quarter","exchange, gap 0.10 minus full replacement",-0.461,-0.748,-0.185
@@ -105,6 +114,10 @@ new areas,"all, hottest quarter","exchange, gap 0.10 minus full replacement",-1.
 new areas,"residents who lose, %","exchange, gap 0.20",7.871,,
 new areas,"low-income residents who lose, thousand","exchange, gap 0.20",1313.458,,
 new areas,"low-income residents who gain, thousand","exchange, gap 0.20",1622.529,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.20",-241.145,,
+new areas,"low-income, not hottest quarter","exchange, gap 0.20 minus Maryland's tests",-1.471,-1.854,-1.096
+new areas,"low-income, hottest quarter","exchange, gap 0.20, share of the full gain kept, %",86.762,82.724,91.218
+new areas,"low-income, hottest quarter","exchange, gap 0.20, gain minus three quarters of the full gain",1.057,0.712,1.395
 new areas,"low-income, hottest quarter","exchange, gap 0.20",84.343,82.872,85.837
 new areas,"low-income, hottest quarter","exchange, gap 0.20 minus Maryland's tests",7.794,6.781,8.897
 new areas,"low-income, hottest quarter","exchange, gap 0.20 minus full replacement",-1.189,-1.672,-0.728
@@ -117,6 +130,7 @@ new areas,"all, hottest quarter","exchange, gap 0.20 minus full replacement",-2.
 new areas,"residents who lose, %","exchange, gap 0.30",5.522,,
 new areas,"low-income residents who lose, thousand","exchange, gap 0.30",832.021,,
 new areas,"low-income residents who gain, thousand","exchange, gap 0.30",1155.121,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.30",-119.187,,
 new areas,"low-income, hottest quarter","exchange, gap 0.30",82.814,81.335,84.351
 new areas,"low-income, hottest quarter","exchange, gap 0.30 minus Maryland's tests",6.266,5.332,7.255
 new areas,"low-income, hottest quarter","exchange, gap 0.30 minus full replacement",-2.718,-3.424,-2.079
@@ -129,6 +143,7 @@ new areas,"all, hottest quarter","exchange, gap 0.30 minus full replacement",-4.
 new areas,"residents who lose, %","exchange, gap 0.40",3.481,,
 new areas,"low-income residents who lose, thousand","exchange, gap 0.40",476.808,,
 new areas,"low-income residents who gain, thousand","exchange, gap 0.40",740.052,,
+new areas,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.40",-61.788,,
 new areas,"low-income, hottest quarter","exchange, gap 0.40",81.153,79.545,82.757
 new areas,"low-income, hottest quarter","exchange, gap 0.40 minus Maryland's tests",4.604,3.910,5.285
 new areas,"low-income, hottest quarter","exchange, gap 0.40 minus full replacement",-4.379,-5.377,-3.496
@@ -138,6 +153,24 @@ new areas,all low-income,"exchange, gap 0.40 minus full replacement",0.884,0.636
 new areas,"all, hottest quarter","exchange, gap 0.40",70.138,67.883,72.353
 new areas,"all, hottest quarter","exchange, gap 0.40 minus Maryland's tests",5.752,5.004,6.492
 new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.008,-8.198,-5.873
+new areas,zero gap against full replacement,"residents whose eligibility differs, %",0.269,,
+new areas,zero gap against full replacement,"difference in tract totals, %",0.227,,
+new areas,zero gap against full replacement,"residents whose eligibility differs, tie-broken, %",0.041,,
+new areas,zero gap against full replacement,"difference in tract totals, tie-broken, %",0.000,,
+new areas,zero gap against full replacement,"residents differing in marginal tracts, %",0.148,,
+new areas,zero gap against full replacement,"residents differing in all other tracts, %",0.121,,
+new areas,room to change,"urban areas, number",600.000,,
+new areas,room to change,"urban areas, law at 0% or 100% in every municipality, number",8.000,,
+new areas,room to change,"urban areas, equal weight equal to law for all residents, number",43.000,,
+new areas,room to change,"level areas in low-income, hottest quarter, number",124.000,,
+new areas,room to change,"level areas, nobody changes, number",43.000,,
+new areas,room to change,"level areas, no low-income hottest-quarter residents change status although others change, number",81.000,,
+new areas,room to change,"level areas, offsetting changes, number",0.000,,
+new areas,room to change,"areas where someone changes, number",557.000,,
+new areas,room to change,"areas where someone changes, ahead, %",64.632,,
+new areas,room to change,"areas where someone changes, behind, %",20.826,,
+new areas,room to change,"municipalities with quota 0% or 100%, number",38.000,,
+new areas,room to change,"municipalities with quota 0% or 100%, residents, %",2.130,,
 "new areas, tied values share a rank",size,Maryland's tests,55.284,,
 "new areas, tied values share a rank","low-income, hottest quarter",Maryland's tests,76.595,74.551,78.650
 "new areas, tied values share a rank","low-income, hottest quarter",equal weight minus Maryland's tests,8.951,7.683,10.358
@@ -205,9 +238,12 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","residents who lose, %",equal weight,13.832,,
 "new areas, tied values share a rank","low-income residents who lose, thousand",equal weight,2672.699,,
 "new areas, tied values share a rank","low-income residents who gain, thousand",equal weight,2728.513,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand",equal weight,-575.807,,
+"new areas, tied values share a rank","low-income, not hottest quarter",equal weight minus Maryland's tests,-3.511,-4.146,-2.925
 "new areas, tied values share a rank","residents who lose, %","exchange, gap 0.00",13.698,,
 "new areas, tied values share a rank","low-income residents who lose, thousand","exchange, gap 0.00",2643.013,,
 "new areas, tied values share a rank","low-income residents who gain, thousand","exchange, gap 0.00",2702.742,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.00",-573.796,,
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.00",85.573,84.118,87.076
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.00 minus Maryland's tests",8.978,7.726,10.378
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.00 minus full replacement",0.027,-0.029,0.087
@@ -220,6 +256,9 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","residents who lose, %","exchange, gap 0.05",12.176,,
 "new areas, tied values share a rank","low-income residents who lose, thousand","exchange, gap 0.05",2282.570,,
 "new areas, tied values share a rank","low-income residents who gain, thousand","exchange, gap 0.05",2420.714,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.05",-481.265,,
+"new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.05, share of the full gain kept, %",98.066,96.211,100.050
+"new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.05, gain minus three quarters of the full gain",2.065,1.750,2.404
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.05",85.373,83.875,86.883
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.05 minus Maryland's tests",8.778,7.563,10.127
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.05 minus full replacement",-0.173,-0.345,0.004
@@ -232,6 +271,9 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","residents who lose, %","exchange, gap 0.10",10.691,,
 "new areas, tied values share a rank","low-income residents who lose, thousand","exchange, gap 0.10",1948.459,,
 "new areas, tied values share a rank","low-income residents who gain, thousand","exchange, gap 0.10",2162.059,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.10",-385.609,,
+"new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.10, share of the full gain kept, %",94.868,92.181,97.778
+"new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.10, gain minus three quarters of the full gain",1.778,1.491,2.087
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.10",85.087,83.647,86.572
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.10 minus Maryland's tests",8.492,7.363,9.767
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.10 minus full replacement",-0.459,-0.746,-0.183
@@ -244,6 +286,10 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","residents who lose, %","exchange, gap 0.20",7.879,,
 "new areas, tied values share a rank","low-income residents who lose, thousand","exchange, gap 0.20",1314.931,,
 "new areas, tied values share a rank","low-income residents who gain, thousand","exchange, gap 0.20",1624.465,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.20",-238.439,,
+"new areas, tied values share a rank","low-income, not hottest quarter","exchange, gap 0.20 minus Maryland's tests",-1.454,-1.834,-1.081
+"new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.20, share of the full gain kept, %",86.757,82.715,91.257
+"new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.20, gain minus three quarters of the full gain",1.052,0.709,1.390
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.20",84.361,82.891,85.857
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.20 minus Maryland's tests",7.766,6.751,8.872
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.20 minus full replacement",-1.185,-1.669,-0.722
@@ -256,6 +302,7 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","residents who lose, %","exchange, gap 0.30",5.522,,
 "new areas, tied values share a rank","low-income residents who lose, thousand","exchange, gap 0.30",832.021,,
 "new areas, tied values share a rank","low-income residents who gain, thousand","exchange, gap 0.30",1155.121,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.30",-117.752,,
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.30",82.843,81.368,84.376
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.30 minus Maryland's tests",6.248,5.307,7.236
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.30 minus full replacement",-2.704,-3.409,-2.063
@@ -268,6 +315,7 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","residents who lose, %","exchange, gap 0.40",3.481,,
 "new areas, tied values share a rank","low-income residents who lose, thousand","exchange, gap 0.40",476.808,,
 "new areas, tied values share a rank","low-income residents who gain, thousand","exchange, gap 0.40",740.052,,
+"new areas, tied values share a rank","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.40",-60.982,,
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.40",81.190,79.585,82.796
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.40 minus Maryland's tests",4.595,3.895,5.281
 "new areas, tied values share a rank","low-income, hottest quarter","exchange, gap 0.40 minus full replacement",-4.356,-5.358,-3.468
@@ -277,6 +325,24 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, tied values share a rank","all, hottest quarter","exchange, gap 0.40",70.173,67.913,72.376
 "new areas, tied values share a rank","all, hottest quarter","exchange, gap 0.40 minus Maryland's tests",5.742,4.990,6.478
 "new areas, tied values share a rank","all, hottest quarter","exchange, gap 0.40 minus full replacement",-6.980,-8.178,-5.841
+"new areas, tied values share a rank",zero gap against full replacement,"residents whose eligibility differs, %",0.269,,
+"new areas, tied values share a rank",zero gap against full replacement,"difference in tract totals, %",0.227,,
+"new areas, tied values share a rank",zero gap against full replacement,"residents whose eligibility differs, tie-broken, %",0.041,,
+"new areas, tied values share a rank",zero gap against full replacement,"difference in tract totals, tie-broken, %",0.000,,
+"new areas, tied values share a rank",zero gap against full replacement,"residents differing in marginal tracts, %",0.148,,
+"new areas, tied values share a rank",zero gap against full replacement,"residents differing in all other tracts, %",0.121,,
+"new areas, tied values share a rank",room to change,"urban areas, number",600.000,,
+"new areas, tied values share a rank",room to change,"urban areas, law at 0% or 100% in every municipality, number",8.000,,
+"new areas, tied values share a rank",room to change,"urban areas, equal weight equal to law for all residents, number",43.000,,
+"new areas, tied values share a rank",room to change,"level areas in low-income, hottest quarter, number",124.000,,
+"new areas, tied values share a rank",room to change,"level areas, nobody changes, number",43.000,,
+"new areas, tied values share a rank",room to change,"level areas, no low-income hottest-quarter residents change status although others change, number",81.000,,
+"new areas, tied values share a rank",room to change,"level areas, offsetting changes, number",0.000,,
+"new areas, tied values share a rank",room to change,"areas where someone changes, number",557.000,,
+"new areas, tied values share a rank",room to change,"areas where someone changes, ahead, %",64.632,,
+"new areas, tied values share a rank",room to change,"areas where someone changes, behind, %",20.826,,
+"new areas, tied values share a rank",room to change,"municipalities with quota 0% or 100%, number",38.000,,
+"new areas, tied values share a rank",room to change,"municipalities with quota 0% or 100%, residents, %",2.130,,
 "new areas, none in Maryland",size,Maryland's tests,55.286,,
 "new areas, none in Maryland","low-income, hottest quarter",Maryland's tests,76.557,74.450,78.707
 "new areas, none in Maryland","low-income, hottest quarter",equal weight minus Maryland's tests,8.940,7.652,10.382
@@ -344,9 +410,12 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","residents who lose, %",equal weight,13.809,,
 "new areas, none in Maryland","low-income residents who lose, thousand",equal weight,2661.055,,
 "new areas, none in Maryland","low-income residents who gain, thousand",equal weight,2711.664,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand",equal weight,-577.504,,
+"new areas, none in Maryland","low-income, not hottest quarter",equal weight minus Maryland's tests,-3.536,-4.181,-2.932
 "new areas, none in Maryland","residents who lose, %","exchange, gap 0.00",13.678,,
 "new areas, none in Maryland","low-income residents who lose, thousand","exchange, gap 0.00",2629.945,,
 "new areas, none in Maryland","low-income residents who gain, thousand","exchange, gap 0.00",2685.165,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.00",-576.646,,
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.00",85.551,84.094,87.055
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.00 minus Maryland's tests",8.994,7.707,10.435
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.00 minus full replacement",0.053,0.007,0.107
@@ -359,6 +428,9 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","residents who lose, %","exchange, gap 0.05",12.166,,
 "new areas, none in Maryland","low-income residents who lose, thousand","exchange, gap 0.05",2271.854,,
 "new areas, none in Maryland","low-income residents who gain, thousand","exchange, gap 0.05",2405.187,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.05",-485.122,,
+"new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.05, share of the full gain kept, %",98.462,96.616,100.498
+"new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.05, gain minus three quarters of the full gain",2.098,1.780,2.426
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.05",85.360,83.865,86.886
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.05 minus Maryland's tests",8.803,7.553,10.193
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.05 minus full replacement",-0.137,-0.309,0.042
@@ -371,6 +443,9 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","residents who lose, %","exchange, gap 0.10",10.687,,
 "new areas, none in Maryland","low-income residents who lose, thousand","exchange, gap 0.10",1939.645,,
 "new areas, none in Maryland","low-income residents who gain, thousand","exchange, gap 0.10",2149.500,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.10",-388.886,,
+"new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.10, share of the full gain kept, %",95.324,92.630,98.318
+"new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.10, gain minus three quarters of the full gain",1.817,1.520,2.117
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.10",85.079,83.639,86.579
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.10 minus Maryland's tests",8.522,7.354,9.827
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.10 minus full replacement",-0.418,-0.700,-0.139
@@ -383,6 +458,10 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","residents who lose, %","exchange, gap 0.20",7.857,,
 "new areas, none in Maryland","low-income residents who lose, thousand","exchange, gap 0.20",1305.990,,
 "new areas, none in Maryland","low-income residents who gain, thousand","exchange, gap 0.20",1611.008,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.20",-242.187,,
+"new areas, none in Maryland","low-income, not hottest quarter","exchange, gap 0.20 minus Maryland's tests",-1.483,-1.857,-1.108
+"new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.20, share of the full gain kept, %",87.119,82.862,91.940
+"new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.20, gain minus three quarters of the full gain",1.083,0.721,1.440
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.20",84.346,82.868,85.892
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.20 minus Maryland's tests",7.789,6.753,8.912
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.20 minus full replacement",-1.152,-1.648,-0.658
@@ -395,6 +474,7 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","residents who lose, %","exchange, gap 0.30",5.502,,
 "new areas, none in Maryland","low-income residents who lose, thousand","exchange, gap 0.30",825.901,,
 "new areas, none in Maryland","low-income residents who gain, thousand","exchange, gap 0.30",1145.263,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.30",-119.816,,
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.30",82.808,81.260,84.389
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.30 minus Maryland's tests",6.251,5.328,7.232
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.30 minus full replacement",-2.689,-3.376,-2.023
@@ -407,6 +487,7 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","residents who lose, %","exchange, gap 0.40",3.459,,
 "new areas, none in Maryland","low-income residents who lose, thousand","exchange, gap 0.40",471.555,,
 "new areas, none in Maryland","low-income residents who gain, thousand","exchange, gap 0.40",732.990,,
+"new areas, none in Maryland","low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.40",-61.388,,
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.40",81.152,79.478,82.852
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.40 minus Maryland's tests",4.595,3.907,5.283
 "new areas, none in Maryland","low-income, hottest quarter","exchange, gap 0.40 minus full replacement",-4.345,-5.322,-3.426
@@ -416,6 +497,24 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 "new areas, none in Maryland","all, hottest quarter","exchange, gap 0.40",70.171,67.840,72.582
 "new areas, none in Maryland","all, hottest quarter","exchange, gap 0.40 minus Maryland's tests",5.759,5.024,6.494
 "new areas, none in Maryland","all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.000,-8.177,-5.844
+"new areas, none in Maryland",zero gap against full replacement,"residents whose eligibility differs, %",0.262,,
+"new areas, none in Maryland",zero gap against full replacement,"difference in tract totals, %",0.225,,
+"new areas, none in Maryland",zero gap against full replacement,"residents whose eligibility differs, tie-broken, %",0.037,,
+"new areas, none in Maryland",zero gap against full replacement,"difference in tract totals, tie-broken, %",0.000,,
+"new areas, none in Maryland",zero gap against full replacement,"residents differing in marginal tracts, %",0.140,,
+"new areas, none in Maryland",zero gap against full replacement,"residents differing in all other tracts, %",0.122,,
+"new areas, none in Maryland",room to change,"urban areas, number",595.000,,
+"new areas, none in Maryland",room to change,"urban areas, law at 0% or 100% in every municipality, number",8.000,,
+"new areas, none in Maryland",room to change,"urban areas, equal weight equal to law for all residents, number",44.000,,
+"new areas, none in Maryland",room to change,"level areas in low-income, hottest quarter, number",123.000,,
+"new areas, none in Maryland",room to change,"level areas, nobody changes, number",44.000,,
+"new areas, none in Maryland",room to change,"level areas, no low-income hottest-quarter residents change status although others change, number",79.000,,
+"new areas, none in Maryland",room to change,"level areas, offsetting changes, number",0.000,,
+"new areas, none in Maryland",room to change,"areas where someone changes, number",551.000,,
+"new areas, none in Maryland",room to change,"areas where someone changes, ahead, %",64.610,,
+"new areas, none in Maryland",room to change,"areas where someone changes, behind, %",21.053,,
+"new areas, none in Maryland",room to change,"municipalities with quota 0% or 100%, number",38.000,,
+"new areas, none in Maryland",room to change,"municipalities with quota 0% or 100%, residents, %",2.141,,
 51 areas used before,size,Maryland's tests,64.501,,
 51 areas used before,"low-income, hottest quarter",Maryland's tests,82.783,80.197,85.310
 51 areas used before,"low-income, hottest quarter",equal weight minus Maryland's tests,9.104,7.668,10.863
@@ -483,9 +582,12 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"residents who lose, %",equal weight,13.769,,
 51 areas used before,"low-income residents who lose, thousand",equal weight,1791.074,,
 51 areas used before,"low-income residents who gain, thousand",equal weight,2049.518,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand",equal weight,-237.578,,
+51 areas used before,"low-income, not hottest quarter",equal weight minus Maryland's tests,-1.807,-3.494,-0.795
 51 areas used before,"residents who lose, %","exchange, gap 0.00",13.768,,
 51 areas used before,"low-income residents who lose, thousand","exchange, gap 0.00",1790.898,,
 51 areas used before,"low-income residents who gain, thousand","exchange, gap 0.00",2049.389,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.00",-237.689,,
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.00",91.890,90.636,93.333
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.00 minus Maryland's tests",9.107,7.668,10.867
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.00 minus full replacement",0.003,0.000,0.011
@@ -498,6 +600,9 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"residents who lose, %","exchange, gap 0.05",12.174,,
 51 areas used before,"low-income residents who lose, thousand","exchange, gap 0.05",1523.854,,
 51 areas used before,"low-income residents who gain, thousand","exchange, gap 0.05",1848.165,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.05",-164.871,,
+51 areas used before,"low-income, hottest quarter","exchange, gap 0.05, share of the full gain kept, %",98.621,95.881,101.628
+51 areas used before,"low-income, hottest quarter","exchange, gap 0.05, gain minus three quarters of the full gain",2.150,1.737,2.588
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.05",91.761,90.460,93.219
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.05 minus Maryland's tests",8.978,7.534,10.676
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.05 minus full replacement",-0.126,-0.388,0.143
@@ -510,6 +615,9 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"residents who lose, %","exchange, gap 0.10",10.700,,
 51 areas used before,"low-income residents who lose, thousand","exchange, gap 0.10",1287.276,,
 51 areas used before,"low-income residents who gain, thousand","exchange, gap 0.10",1653.552,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.10",-111.524,,
+51 areas used before,"low-income, hottest quarter","exchange, gap 0.10, share of the full gain kept, %",96.326,93.001,99.737
+51 areas used before,"low-income, hottest quarter","exchange, gap 0.10, gain minus three quarters of the full gain",1.942,1.611,2.300
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.10",91.552,90.245,92.988
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.10 minus Maryland's tests",8.769,7.464,10.317
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.10 minus full replacement",-0.334,-0.701,-0.023
@@ -522,6 +630,10 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"residents who lose, %","exchange, gap 0.20",8.141,,
 51 areas used before,"low-income residents who lose, thousand","exchange, gap 0.20",895.642,,
 51 areas used before,"low-income residents who gain, thousand","exchange, gap 0.20",1308.079,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.20",-8.275,,
+51 areas used before,"low-income, not hottest quarter","exchange, gap 0.20 minus Maryland's tests",-0.063,-0.929,0.447
+51 areas used before,"low-income, hottest quarter","exchange, gap 0.20, share of the full gain kept, %",84.817,79.813,90.562
+51 areas used before,"low-income, hottest quarter","exchange, gap 0.20, gain minus three quarters of the full gain",0.894,0.472,1.351
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.20",90.505,88.995,92.154
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.20 minus Maryland's tests",7.722,6.617,9.066
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.20 minus full replacement",-1.382,-2.058,-0.779
@@ -534,6 +646,7 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"residents who lose, %","exchange, gap 0.30",6.098,,
 51 areas used before,"low-income residents who lose, thousand","exchange, gap 0.30",602.470,,
 51 areas used before,"low-income residents who gain, thousand","exchange, gap 0.30",1019.184,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.30",52.803,,
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.30",89.462,87.794,91.241
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.30 minus Maryland's tests",6.679,5.673,7.839
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.30 minus full replacement",-2.425,-3.242,-1.744
@@ -546,6 +659,7 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"residents who lose, %","exchange, gap 0.40",4.409,,
 51 areas used before,"low-income residents who lose, thousand","exchange, gap 0.40",397.644,,
 51 areas used before,"low-income residents who gain, thousand","exchange, gap 0.40",759.034,,
+51 areas used before,"low-income residents not in hottest quarter, net change from law, thousand","exchange, gap 0.40",81.331,,
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.40",87.923,86.005,89.848
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.40 minus Maryland's tests",5.140,4.316,6.098
 51 areas used before,"low-income, hottest quarter","exchange, gap 0.40 minus full replacement",-3.964,-5.027,-3.128
@@ -555,3 +669,21 @@ new areas,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-7.
 51 areas used before,"all, hottest quarter","exchange, gap 0.40",79.330,76.228,82.181
 51 areas used before,"all, hottest quarter","exchange, gap 0.40 minus Maryland's tests",5.589,4.702,6.658
 51 areas used before,"all, hottest quarter","exchange, gap 0.40 minus full replacement",-6.366,-7.965,-5.133
+51 areas used before,zero gap against full replacement,"residents whose eligibility differs, %",0.006,,
+51 areas used before,zero gap against full replacement,"difference in tract totals, %",0.000,,
+51 areas used before,zero gap against full replacement,"residents whose eligibility differs, tie-broken, %",0.006,,
+51 areas used before,zero gap against full replacement,"difference in tract totals, tie-broken, %",0.000,,
+51 areas used before,zero gap against full replacement,"residents differing in marginal tracts, %",0.006,,
+51 areas used before,zero gap against full replacement,"residents differing in all other tracts, %",0.000,,
+51 areas used before,room to change,"urban areas, number",51.000,,
+51 areas used before,room to change,"urban areas, law at 0% or 100% in every municipality, number",0.000,,
+51 areas used before,room to change,"urban areas, equal weight equal to law for all residents, number",0.000,,
+51 areas used before,room to change,"level areas in low-income, hottest quarter, number",1.000,,
+51 areas used before,room to change,"level areas, nobody changes, number",0.000,,
+51 areas used before,room to change,"level areas, no low-income hottest-quarter residents change status although others change, number",1.000,,
+51 areas used before,room to change,"level areas, offsetting changes, number",0.000,,
+51 areas used before,room to change,"areas where someone changes, number",51.000,,
+51 areas used before,room to change,"areas where someone changes, ahead, %",98.039,,
+51 areas used before,room to change,"areas where someone changes, behind, %",0.000,,
+51 areas used before,room to change,"municipalities with quota 0% or 100%, number",3.000,,
+51 areas used before,room to change,"municipalities with quota 0% or 100%, residents, %",0.297,,
