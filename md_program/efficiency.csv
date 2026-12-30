@@ -1,0 +1,251 @@
+units,n,measure,group,way,estimate,lo,hi
+tracts,1270,completeness,all low-income,map 2021,64.6688,61.4615,67.7561
+tracts,1270,completeness,all low-income,Tree Equity Score,60.4973,57.0668,64.0879
+tracts,1270,completeness,all low-income,"Tree Equity Score, county shares kept",65.7399,62.6591,68.8460
+tracts,1270,completeness,all low-income,low canopy,57.2388,53.7787,60.8922
+tracts,1270,completeness,all low-income,"low canopy, county shares kept",63.5577,60.4224,66.7369
+tracts,1270,completeness,all low-income,low income,66.1871,63.2773,69.2708
+tracts,1270,completeness,all low-income,"low income, county shares kept",71.0019,68.2271,73.8070
+tracts,1270,completeness,all low-income,equal weight,64.2061,61.0499,67.4430
+tracts,1270,completeness,all low-income,"equal weight, county shares kept",68.6854,65.7684,71.7104
+tracts,1270,completeness,all low-income,equal weight minus map 2021,-0.4627,-4.0046,3.1964
+tracts,1270,completeness,all low-income,equal weight minus Tree Equity Score,3.7088,0.6191,6.7205
+tracts,1270,completeness,all low-income,"equal weight, county shares kept minus map 2021",4.0165,0.8629,7.0468
+tracts,1270,completeness,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9455,0.6602,5.2442
+tracts,1270,efficiency,all low-income,map 2021,29.6590,28.2444,31.0033
+tracts,1270,efficiency,all low-income,Tree Equity Score,27.7790,26.4142,29.2260
+tracts,1270,efficiency,all low-income,"Tree Equity Score, county shares kept",30.1502,28.7294,31.5786
+tracts,1270,efficiency,all low-income,low canopy,26.2951,24.9343,27.7700
+tracts,1270,efficiency,all low-income,"low canopy, county shares kept",29.1494,27.7554,30.5488
+tracts,1270,efficiency,all low-income,low income,30.3663,29.0265,31.7637
+tracts,1270,efficiency,all low-income,"low income, county shares kept",32.5635,31.3934,33.7702
+tracts,1270,efficiency,all low-income,equal weight,29.4753,28.0759,30.8505
+tracts,1270,efficiency,all low-income,"equal weight, county shares kept",31.5011,30.2145,32.8077
+tracts,1270,efficiency,all low-income,equal weight minus map 2021,-0.1837,-1.3224,0.9188
+tracts,1270,efficiency,all low-income,equal weight minus Tree Equity Score,1.6963,0.8711,2.5530
+tracts,1270,efficiency,all low-income,"equal weight, county shares kept minus map 2021",1.8421,0.8129,2.8636
+tracts,1270,efficiency,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",1.3509,0.6565,2.0969
+tracts,1270,completeness,"low-income, hot in county",map 2021,70.5170,65.5559,75.2038
+tracts,1270,completeness,"low-income, hot in county",Tree Equity Score,83.5192,79.4513,87.2144
+tracts,1270,completeness,"low-income, hot in county","Tree Equity Score, county shares kept",85.0602,81.4644,88.3227
+tracts,1270,completeness,"low-income, hot in county",low canopy,87.5439,84.3973,90.4871
+tracts,1270,completeness,"low-income, hot in county","low canopy, county shares kept",83.7036,80.1460,87.1273
+tracts,1270,completeness,"low-income, hot in county",low income,80.4612,76.5968,84.1781
+tracts,1270,completeness,"low-income, hot in county","low income, county shares kept",82.7228,79.1621,86.0740
+tracts,1270,completeness,"low-income, hot in county",equal weight,89.6631,86.8939,92.0683
+tracts,1270,completeness,"low-income, hot in county","equal weight, county shares kept",88.7867,86.2070,91.2385
+tracts,1270,completeness,"low-income, hot in county",equal weight minus map 2021,19.1461,14.1197,24.1919
+tracts,1270,completeness,"low-income, hot in county",equal weight minus Tree Equity Score,6.1439,2.5849,10.1434
+tracts,1270,completeness,"low-income, hot in county","equal weight, county shares kept minus map 2021",18.2697,13.5775,23.1709
+tracts,1270,completeness,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",3.7265,0.9539,6.9915
+tracts,1270,efficiency,"low-income, hot in county",map 2021,10.9924,9.7229,12.2511
+tracts,1270,efficiency,"low-income, hot in county",Tree Equity Score,13.0348,11.8087,14.1832
+tracts,1270,efficiency,"low-income, hot in county","Tree Equity Score, county shares kept",13.2595,11.9725,14.4743
+tracts,1270,efficiency,"low-income, hot in county",low canopy,13.6694,12.4012,14.9126
+tracts,1270,efficiency,"low-income, hot in county","low canopy, county shares kept",13.0480,11.8255,14.2873
+tracts,1270,efficiency,"low-income, hot in county",low income,12.5471,11.2618,13.8104
+tracts,1270,efficiency,"low-income, hot in county","low income, county shares kept",12.8951,11.6176,14.1000
+tracts,1270,efficiency,"low-income, hot in county",equal weight,13.9905,12.7471,15.1657
+tracts,1270,efficiency,"low-income, hot in county","equal weight, county shares kept",13.8404,12.5654,15.0506
+tracts,1270,efficiency,"low-income, hot in county",equal weight minus map 2021,2.9981,2.1356,3.8455
+tracts,1270,efficiency,"low-income, hot in county",equal weight minus Tree Equity Score,0.9557,0.2844,1.6510
+tracts,1270,efficiency,"low-income, hot in county","equal weight, county shares kept minus map 2021",2.8479,2.0755,3.6390
+tracts,1270,efficiency,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.5809,0.0408,1.1169
+tracts,1270,completeness,"low-income, hot in urban area",map 2021,77.3061,72.9009,81.3275
+tracts,1270,completeness,"low-income, hot in urban area",Tree Equity Score,78.8994,74.6036,83.0391
+tracts,1270,completeness,"low-income, hot in urban area","Tree Equity Score, county shares kept",86.6653,83.5236,89.5772
+tracts,1270,completeness,"low-income, hot in urban area",low canopy,82.0626,78.3527,85.6504
+tracts,1270,completeness,"low-income, hot in urban area","low canopy, county shares kept",87.0083,83.9828,89.7412
+tracts,1270,completeness,"low-income, hot in urban area",low income,79.8193,75.9244,83.5510
+tracts,1270,completeness,"low-income, hot in urban area","low income, county shares kept",86.8894,84.0294,89.4740
+tracts,1270,completeness,"low-income, hot in urban area",equal weight,86.3483,83.1187,89.3956
+tracts,1270,completeness,"low-income, hot in urban area","equal weight, county shares kept",91.2589,89.0314,93.3582
+tracts,1270,completeness,"low-income, hot in urban area",equal weight minus map 2021,9.0422,4.1753,14.2283
+tracts,1270,completeness,"low-income, hot in urban area",equal weight minus Tree Equity Score,7.4489,3.3751,11.7809
+tracts,1270,completeness,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",13.9528,9.9304,18.2491
+tracts,1270,completeness,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.5936,1.9444,7.5240
+tracts,1270,efficiency,"low-income, hot in urban area",map 2021,13.0506,11.7148,14.4247
+tracts,1270,efficiency,"low-income, hot in urban area",Tree Equity Score,13.3355,12.0277,14.6323
+tracts,1270,efficiency,"low-income, hot in urban area","Tree Equity Score, county shares kept",14.6306,13.3253,15.9420
+tracts,1270,efficiency,"low-income, hot in urban area",low canopy,13.8767,12.5530,15.1831
+tracts,1270,efficiency,"low-income, hot in urban area","low canopy, county shares kept",14.6885,13.3593,16.0339
+tracts,1270,efficiency,"low-income, hot in urban area",low income,13.4798,12.1680,14.8553
+tracts,1270,efficiency,"low-income, hot in urban area","low income, county shares kept",14.6685,13.3196,16.0064
+tracts,1270,efficiency,"low-income, hot in urban area",equal weight,14.5912,13.2223,15.9156
+tracts,1270,efficiency,"low-income, hot in urban area","equal weight, county shares kept",15.4061,14.0565,16.7277
+tracts,1270,efficiency,"low-income, hot in urban area",equal weight minus map 2021,1.5406,0.6024,2.5025
+tracts,1270,efficiency,"low-income, hot in urban area",equal weight minus Tree Equity Score,1.2557,0.5101,2.0537
+tracts,1270,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",2.3555,1.5180,3.2278
+tracts,1270,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7755,0.1787,1.3943
+tracts,1270,completeness,"low-income, hot in State",map 2021,77.9072,73.6278,82.0507
+tracts,1270,completeness,"low-income, hot in State",Tree Equity Score,79.2813,75.0742,83.4032
+tracts,1270,completeness,"low-income, hot in State","Tree Equity Score, county shares kept",88.3653,85.3003,91.2950
+tracts,1270,completeness,"low-income, hot in State",low canopy,81.3316,77.4238,85.1747
+tracts,1270,completeness,"low-income, hot in State","low canopy, county shares kept",88.4214,85.2160,91.2420
+tracts,1270,completeness,"low-income, hot in State",low income,80.0088,76.1806,83.8094
+tracts,1270,completeness,"low-income, hot in State","low income, county shares kept",87.6569,84.8115,90.3412
+tracts,1270,completeness,"low-income, hot in State",equal weight,85.4624,82.0202,88.8255
+tracts,1270,completeness,"low-income, hot in State","equal weight, county shares kept",92.5693,90.4559,94.5351
+tracts,1270,completeness,"low-income, hot in State",equal weight minus map 2021,7.5551,2.4680,12.8654
+tracts,1270,completeness,"low-income, hot in State",equal weight minus Tree Equity Score,6.1810,2.0116,10.3676
+tracts,1270,completeness,"low-income, hot in State","equal weight, county shares kept minus map 2021",14.6620,10.6953,18.6939
+tracts,1270,completeness,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.2039,1.4776,7.2722
+tracts,1270,efficiency,"low-income, hot in State",map 2021,13.4862,12.0999,14.9479
+tracts,1270,efficiency,"low-income, hot in State",Tree Equity Score,13.7404,12.4528,15.0542
+tracts,1270,efficiency,"low-income, hot in State","Tree Equity Score, county shares kept",15.2965,13.9848,16.6593
+tracts,1270,efficiency,"low-income, hot in State",low canopy,14.1024,12.7923,15.4475
+tracts,1270,efficiency,"low-income, hot in State","low canopy, county shares kept",15.3062,13.9383,16.7176
+tracts,1270,efficiency,"low-income, hot in State",low income,13.8550,12.5035,15.3025
+tracts,1270,efficiency,"low-income, hot in State","low income, county shares kept",15.1739,13.8186,16.5508
+tracts,1270,efficiency,"low-income, hot in State",equal weight,14.8083,13.4356,16.1057
+tracts,1270,efficiency,"low-income, hot in State","equal weight, county shares kept",16.0242,14.6780,17.3777
+tracts,1270,efficiency,"low-income, hot in State",equal weight minus map 2021,1.3222,0.3627,2.2732
+tracts,1270,efficiency,"low-income, hot in State",equal weight minus Tree Equity Score,1.0679,0.3176,1.8952
+tracts,1270,efficiency,"low-income, hot in State","equal weight, county shares kept minus map 2021",2.5381,1.6785,3.3914
+tracts,1270,efficiency,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7277,0.0907,1.3638
+tracts,1270,completeness,"all, hot in county",map 2021,58.8096,53.9119,63.7886
+tracts,1270,completeness,"all, hot in county",Tree Equity Score,80.5232,76.7714,84.0949
+tracts,1270,completeness,"all, hot in county","Tree Equity Score, county shares kept",78.5362,74.6523,82.2696
+tracts,1270,completeness,"all, hot in county",low canopy,85.8979,82.7960,88.7686
+tracts,1270,completeness,"all, hot in county","low canopy, county shares kept",79.2970,75.7767,82.9519
+tracts,1270,completeness,"all, hot in county",low income,72.2190,67.9514,76.5198
+tracts,1270,completeness,"all, hot in county","low income, county shares kept",69.2629,64.7162,73.9227
+tracts,1270,completeness,"all, hot in county",equal weight,84.5965,81.3903,87.5320
+tracts,1270,completeness,"all, hot in county","equal weight, county shares kept",81.4762,77.9705,84.8584
+tracts,1270,completeness,"all, hot in county",equal weight minus map 2021,25.7869,20.4113,31.1747
+tracts,1270,completeness,"all, hot in county",equal weight minus Tree Equity Score,4.0733,0.6091,7.5994
+tracts,1270,completeness,"all, hot in county","equal weight, county shares kept minus map 2021",22.6666,17.1495,27.9500
+tracts,1270,completeness,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9400,-0.1540,6.2056
+tracts,1270,efficiency,"all, hot in county",map 2021,30.4438,27.4388,33.4406
+tracts,1270,efficiency,"all, hot in county",Tree Equity Score,41.7341,38.5517,44.7899
+tracts,1270,efficiency,"all, hot in county","Tree Equity Score, county shares kept",40.6556,37.3901,43.7311
+tracts,1270,efficiency,"all, hot in county",low canopy,44.5406,41.3516,47.6908
+tracts,1270,efficiency,"all, hot in county","low canopy, county shares kept",41.0495,37.8382,44.2098
+tracts,1270,efficiency,"all, hot in county",low income,37.3989,34.1974,40.4326
+tracts,1270,efficiency,"all, hot in county","low income, county shares kept",35.8552,32.7743,38.9684
+tracts,1270,efficiency,"all, hot in county",equal weight,43.8353,40.5309,46.9124
+tracts,1270,efficiency,"all, hot in county","equal weight, county shares kept",42.1776,38.8627,45.3912
+tracts,1270,efficiency,"all, hot in county",equal weight minus map 2021,13.3914,10.7698,16.0598
+tracts,1270,efficiency,"all, hot in county",equal weight minus Tree Equity Score,2.1012,0.1982,4.0397
+tracts,1270,efficiency,"all, hot in county","equal weight, county shares kept minus map 2021",11.7338,9.2714,14.1579
+tracts,1270,efficiency,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",1.5219,0.0000,2.9998
+5 km,391,completeness,all low-income,equal weight minus map 2021,-0.4627,-6.8586,5.8934
+5 km,391,completeness,all low-income,equal weight minus Tree Equity Score,3.7088,0.0917,7.1366
+5 km,391,completeness,all low-income,"equal weight, county shares kept minus map 2021",4.0165,0.5607,7.6682
+5 km,391,completeness,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9455,0.2911,5.5487
+5 km,391,efficiency,all low-income,equal weight minus map 2021,-0.1837,-1.4938,1.1671
+5 km,391,efficiency,all low-income,equal weight minus Tree Equity Score,1.6963,0.8354,2.5733
+5 km,391,efficiency,all low-income,"equal weight, county shares kept minus map 2021",1.8421,0.7303,3.0219
+5 km,391,efficiency,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",1.3509,0.5420,2.2314
+5 km,391,completeness,"low-income, hot in county",equal weight minus map 2021,19.1461,11.8193,27.1961
+5 km,391,completeness,"low-income, hot in county",equal weight minus Tree Equity Score,6.1439,2.0297,10.2545
+5 km,391,completeness,"low-income, hot in county","equal weight, county shares kept minus map 2021",18.2697,12.0512,24.9656
+5 km,391,completeness,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",3.7265,0.2240,7.6797
+5 km,391,efficiency,"low-income, hot in county",equal weight minus map 2021,2.9981,1.8984,4.0992
+5 km,391,efficiency,"low-income, hot in county",equal weight minus Tree Equity Score,0.9557,0.1485,1.7932
+5 km,391,efficiency,"low-income, hot in county","equal weight, county shares kept minus map 2021",2.8479,1.9474,3.8297
+5 km,391,efficiency,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.5809,-0.0927,1.2912
+5 km,391,completeness,"low-income, hot in urban area",equal weight minus map 2021,9.0422,1.1356,19.1373
+5 km,391,completeness,"low-income, hot in urban area",equal weight minus Tree Equity Score,7.4489,2.1955,12.1280
+5 km,391,completeness,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",13.9528,8.2955,20.8721
+5 km,391,completeness,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.5936,1.4267,8.2208
+5 km,391,efficiency,"low-income, hot in urban area",equal weight minus map 2021,1.5406,0.3242,2.7438
+5 km,391,efficiency,"low-income, hot in urban area",equal weight minus Tree Equity Score,1.2557,0.3033,2.2834
+5 km,391,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",2.3555,1.3644,3.4127
+5 km,391,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7755,0.0717,1.5058
+5 km,391,completeness,"low-income, hot in State",equal weight minus map 2021,7.5551,-0.6124,18.4163
+5 km,391,completeness,"low-income, hot in State",equal weight minus Tree Equity Score,6.1810,0.7479,11.0185
+5 km,391,completeness,"low-income, hot in State","equal weight, county shares kept minus map 2021",14.6620,9.1259,21.9404
+5 km,391,completeness,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.2039,1.2562,7.7828
+5 km,391,efficiency,"low-income, hot in State",equal weight minus map 2021,1.3222,0.1756,2.4818
+5 km,391,efficiency,"low-income, hot in State",equal weight minus Tree Equity Score,1.0679,0.1095,2.0891
+5 km,391,efficiency,"low-income, hot in State","equal weight, county shares kept minus map 2021",2.5381,1.5212,3.5925
+5 km,391,efficiency,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7277,-0.0108,1.5290
+5 km,391,completeness,"all, hot in county",equal weight minus map 2021,25.7869,18.1327,33.9598
+5 km,391,completeness,"all, hot in county",equal weight minus Tree Equity Score,4.0733,0.2774,7.7675
+5 km,391,completeness,"all, hot in county","equal weight, county shares kept minus map 2021",22.6666,16.1108,29.5022
+5 km,391,completeness,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9400,-0.7922,6.8797
+5 km,391,efficiency,"all, hot in county",equal weight minus map 2021,13.3914,9.9532,17.3370
+5 km,391,efficiency,"all, hot in county",equal weight minus Tree Equity Score,2.1012,-0.1357,4.4238
+5 km,391,efficiency,"all, hot in county","equal weight, county shares kept minus map 2021",11.7338,8.4386,15.4627
+5 km,391,efficiency,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",1.5219,-0.3756,3.6019
+10 km,165,completeness,all low-income,equal weight minus map 2021,-0.4627,-9.9488,8.9382
+10 km,165,completeness,all low-income,equal weight minus Tree Equity Score,3.7088,0.8295,6.5991
+10 km,165,completeness,all low-income,"equal weight, county shares kept minus map 2021",4.0165,-0.4531,8.4241
+10 km,165,completeness,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9455,0.3700,5.6788
+10 km,165,efficiency,all low-income,equal weight minus map 2021,-0.1837,-1.5694,1.4031
+10 km,165,efficiency,all low-income,equal weight minus Tree Equity Score,1.6963,0.9585,2.4318
+10 km,165,efficiency,all low-income,"equal weight, county shares kept minus map 2021",1.8421,0.7118,3.2130
+10 km,165,efficiency,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",1.3509,0.5091,2.3647
+10 km,165,completeness,"low-income, hot in county",equal weight minus map 2021,19.1461,10.2988,28.4563
+10 km,165,completeness,"low-income, hot in county",equal weight minus Tree Equity Score,6.1439,1.4676,10.0832
+10 km,165,completeness,"low-income, hot in county","equal weight, county shares kept minus map 2021",18.2697,11.3767,25.7017
+10 km,165,completeness,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",3.7265,0.0047,7.8971
+10 km,165,efficiency,"low-income, hot in county",equal weight minus map 2021,2.9981,1.7907,4.2177
+10 km,165,efficiency,"low-income, hot in county",equal weight minus Tree Equity Score,0.9557,0.1262,1.8300
+10 km,165,efficiency,"low-income, hot in county","equal weight, county shares kept minus map 2021",2.8479,1.8285,4.0826
+10 km,165,efficiency,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.5809,-0.0223,1.1980
+10 km,165,completeness,"low-income, hot in urban area",equal weight minus map 2021,9.0422,-2.3043,23.5456
+10 km,165,completeness,"low-income, hot in urban area",equal weight minus Tree Equity Score,7.4489,2.8081,10.3438
+10 km,165,completeness,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",13.9528,7.2576,22.9242
+10 km,165,completeness,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.5936,1.3686,8.3879
+10 km,165,efficiency,"low-income, hot in urban area",equal weight minus map 2021,1.5406,0.3508,2.9542
+10 km,165,efficiency,"low-income, hot in urban area",equal weight minus Tree Equity Score,1.2557,0.3122,2.3452
+10 km,165,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",2.3555,1.4133,3.4737
+10 km,165,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7755,0.1230,1.4675
+10 km,165,completeness,"low-income, hot in State",equal weight minus map 2021,7.5551,-4.4914,24.2568
+10 km,165,completeness,"low-income, hot in State",equal weight minus Tree Equity Score,6.1810,1.8629,8.9290
+10 km,165,completeness,"low-income, hot in State","equal weight, county shares kept minus map 2021",14.6620,8.1905,23.8020
+10 km,165,completeness,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.2039,1.4620,7.9478
+10 km,165,efficiency,"low-income, hot in State",equal weight minus map 2021,1.3222,0.1365,2.7391
+10 km,165,efficiency,"low-income, hot in State",equal weight minus Tree Equity Score,1.0679,0.1175,2.1055
+10 km,165,efficiency,"low-income, hot in State","equal weight, county shares kept minus map 2021",2.5381,1.5281,3.7587
+10 km,165,efficiency,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7277,0.0444,1.5150
+10 km,165,completeness,"all, hot in county",equal weight minus map 2021,25.7869,15.7421,35.5800
+10 km,165,completeness,"all, hot in county",equal weight minus Tree Equity Score,4.0733,-0.6008,8.2039
+10 km,165,completeness,"all, hot in county","equal weight, county shares kept minus map 2021",22.6666,15.4775,30.0571
+10 km,165,completeness,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9400,-1.5063,7.2054
+10 km,165,efficiency,"all, hot in county",equal weight minus map 2021,13.3914,9.6798,17.5811
+10 km,165,efficiency,"all, hot in county",equal weight minus Tree Equity Score,2.1012,-0.3504,4.4987
+10 km,165,efficiency,"all, hot in county","equal weight, county shares kept minus map 2021",11.7338,7.8518,16.9106
+10 km,165,efficiency,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",1.5219,-0.1096,3.2710
+20 km,72,completeness,all low-income,equal weight minus map 2021,-0.4627,-11.3326,10.7064
+20 km,72,completeness,all low-income,equal weight minus Tree Equity Score,3.7088,0.8544,6.7868
+20 km,72,completeness,all low-income,"equal weight, county shares kept minus map 2021",4.0165,0.6799,7.9379
+20 km,72,completeness,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9455,0.1940,6.0326
+20 km,72,efficiency,all low-income,equal weight minus map 2021,-0.1837,-1.8421,1.7151
+20 km,72,efficiency,all low-income,equal weight minus Tree Equity Score,1.6963,0.8195,2.4693
+20 km,72,efficiency,all low-income,"equal weight, county shares kept minus map 2021",1.8421,0.7016,3.4416
+20 km,72,efficiency,all low-income,"equal weight, county shares kept minus Tree Equity Score, county shares kept",1.3509,0.5181,2.4748
+20 km,72,completeness,"low-income, hot in county",equal weight minus map 2021,19.1461,10.1843,29.0286
+20 km,72,completeness,"low-income, hot in county",equal weight minus Tree Equity Score,6.1439,1.1006,9.6614
+20 km,72,completeness,"low-income, hot in county","equal weight, county shares kept minus map 2021",18.2697,11.7412,24.4407
+20 km,72,completeness,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",3.7265,-0.4556,9.2219
+20 km,72,efficiency,"low-income, hot in county",equal weight minus map 2021,2.9981,1.3836,4.2165
+20 km,72,efficiency,"low-income, hot in county",equal weight minus Tree Equity Score,0.9557,-0.1123,1.9513
+20 km,72,efficiency,"low-income, hot in county","equal weight, county shares kept minus map 2021",2.8479,1.7215,4.3256
+20 km,72,efficiency,"low-income, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.5809,-0.1373,1.3848
+20 km,72,completeness,"low-income, hot in urban area",equal weight minus map 2021,9.0422,-3.3512,26.0188
+20 km,72,completeness,"low-income, hot in urban area",equal weight minus Tree Equity Score,7.4489,1.9319,10.2056
+20 km,72,completeness,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",13.9528,7.2753,22.2626
+20 km,72,completeness,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.5936,0.8842,9.1809
+20 km,72,efficiency,"low-income, hot in urban area",equal weight minus map 2021,1.5406,-0.1205,3.1222
+20 km,72,efficiency,"low-income, hot in urban area",equal weight minus Tree Equity Score,1.2557,0.0292,2.7205
+20 km,72,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus map 2021",2.3555,1.2314,3.6202
+20 km,72,efficiency,"low-income, hot in urban area","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7755,-0.0326,1.6298
+20 km,72,completeness,"low-income, hot in State",equal weight minus map 2021,7.5551,-5.5134,27.4216
+20 km,72,completeness,"low-income, hot in State",equal weight minus Tree Equity Score,6.1810,0.8016,8.8806
+20 km,72,completeness,"low-income, hot in State","equal weight, county shares kept minus map 2021",14.6620,7.7710,24.3822
+20 km,72,completeness,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",4.2039,0.7711,9.1610
+20 km,72,efficiency,"low-income, hot in State",equal weight minus map 2021,1.3222,-0.1532,2.7967
+20 km,72,efficiency,"low-income, hot in State",equal weight minus Tree Equity Score,1.0679,-0.1077,2.4725
+20 km,72,efficiency,"low-income, hot in State","equal weight, county shares kept minus map 2021",2.5381,1.4671,3.8434
+20 km,72,efficiency,"low-income, hot in State","equal weight, county shares kept minus Tree Equity Score, county shares kept",0.7277,-0.0632,1.6847
+20 km,72,completeness,"all, hot in county",equal weight minus map 2021,25.7869,15.3529,36.9628
+20 km,72,completeness,"all, hot in county",equal weight minus Tree Equity Score,4.0733,-0.0680,7.4462
+20 km,72,completeness,"all, hot in county","equal weight, county shares kept minus map 2021",22.6666,14.7778,29.7147
+20 km,72,completeness,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",2.9400,-1.6383,8.2090
+20 km,72,efficiency,"all, hot in county",equal weight minus map 2021,13.3914,9.7749,16.1588
+20 km,72,efficiency,"all, hot in county",equal weight minus Tree Equity Score,2.1012,-0.9301,5.0514
+20 km,72,efficiency,"all, hot in county","equal weight, county shares kept minus map 2021",11.7338,7.0159,18.4983
+20 km,72,efficiency,"all, hot in county","equal weight, county shares kept minus Tree Equity Score, county shares kept",1.5219,-0.6269,3.6843

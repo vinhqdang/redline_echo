@@ -1,6 +1,6 @@
 # Results: Maryland's eligibility map and planting program
 
-Follows `PLAN.md`. Order: `fetch.py`, `build.py`, `analyse.py`, `space.py`, `checks.py`, `housing.py`, `names.py`, `figures.py` (`ways.py` holds what the comparisons share). Point records stay in `data/` (not in git).
+Follows `PLAN.md`. Order: `fetch.py`, `build.py`, `analyse.py`, `space.py`, `checks.py`, `housing.py`, `names.py`, `figures.py`, `efficiency.py` (`ways.py` holds what the comparisons share). Point records stay in `data/` (not in git).
 Records are only read: the State's service would also accept edits.
 
 **Corrections.** 18 program records entered twice (693 trees) are now dropped. Surface temperature is relative to each urban area, so results on
@@ -58,3 +58,9 @@ hyperbolic sine, on which both rise, was not planned.
 
 Counting whole tracts only, never above a county's total, the same-share version covers 47.3% of residents; the lead in hot places stays (17.2 [12.4,
 22.2]) but the gain among all low-income residents is unclear (3.0 [-0.2, 6.0]). The paper says so.
+
+**Efficiency and neighboring tracts** (`efficiency.py`, `efficiency.csv`, added on 30 December 2026, after all other results). Low-income residents are 29.7%
+of those eligible on the map, 29.5% under the equal-weight ranking and 31.5% with county shares kept (22.2% of all urban residents). With bootstrap draws of
+square blocks of 5, 10 and 20 km in place of tracts, the lead of the same-share version over the map in hot places stays above zero in all three definitions of
+hot. Its gain among all low-income residents does not at 10 km (4.0 [-0.5, 8.4]). The ranking without fixed shares is no longer clearly ahead of the map where
+hot places are defined within urban areas or the State. These intervals were computed only for the map as drawn, without housing projects.

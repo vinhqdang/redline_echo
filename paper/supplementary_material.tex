@@ -7,11 +7,11 @@
 \begin{document}
 \noindent\textbf{\large Supplementary material}
 
-\medskip\noindent Who is eligible for trees? Redlining, income and heat in Maryland's tree equity law
+\medskip\noindent Who is eligible for trees? Spatial targeting by redlining, income and heat in Maryland's tree equity law
 
 \section*{Planned tests and their results}
 
-Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests. There were three studies: the first in 52 urban areas, then Maryland, then the 51 urban areas of Section~5.6 of the article, which are nearly the same places as the first. Comparisons that the plans listed as secondary are in the repository. Maryland's tests are the four in its 2021 law: land graded D (hazardous) by the Home Owners' Loan Corporation (HOLC) in the 1930s, high unemployment, low median household income, or a housing project. Tree Equity Score is American Forests' published index of priority for tree planting.
+Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests. There were three studies: the first in 52 urban areas, then Maryland, then the 51 urban areas of Section~5.7 of the article, which are nearly the same places as the first. Comparisons that the plans listed as secondary are in the repository. Maryland's tests are the four in its 2021 law: land graded D (hazardous) by the Home Owners' Loan Corporation (HOLC) in the 1930s, high unemployment, low median household income, or a housing project. Tree Equity Score is American Forests' published index of priority for tree planting.
 
 The first study worked with block groups. It searched 6,852 combinations of legal tests in 26 urban areas and tried the best in the other 26. It also compared scores that order places by need. The first need score multiplies the low-income share by the missing canopy; the second multiplies it by the chance that a place with that canopy lies in the least shaded quarter. The original plan called for a ``strong result'' only if three tests held: the chosen rule beats Maryland's tests, the first need score beats Tree Equity Score, and redlining adds less than 3 points. The second failed. An amendment, written after the first 26 areas were seen and before the others were opened, added two tests: a shorter rule (canopy in the lowest 30\%, or public housing) that should reach as many people with fewer eligible, and the second need score. Both were met, although the interval for the shorter rule allows a loss, and the redlining result depends on coding. The amendment also asked whether HOLC grades improve a prediction of low shade beyond canopy; they did not (area under the curve 0.88 with and without them).
 
@@ -74,6 +74,47 @@ Block groups, redlining by area: Maryland's tests & 17.3, 4.3, 23.5 points & thr
 \quad Tree Equity Score & 2.9, 10.2, $-$0.3 points & two of three\\
 The same with tracts: Maryland's tests & 13.5, 0.3, 19.4 points & two of three\\
 \quad Tree Equity Score & 1.1, 5.9, $-$1.2 points & one of three\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Intervals that allow for neighboring tracts}
+
+Table~\ref{tab:blocks} repeats the main comparisons in Maryland with bootstrap draws of square blocks of land. The estimates are the same in every column; only the intervals change. Tracts are assigned to blocks by their interior point. With large blocks there are few independent units, and Baltimore City lies in a handful of them, so these intervals are themselves imprecise.
+
+\begin{table}[ht]
+\caption{Lead of the equal-weight ranking in reach, in points, with 95\% intervals from draws of single tracts and of square blocks of land. Map as drawn, without housing projects; 48.3\% of residents eligible in each case.}\label{tab:blocks}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & Tracts & 5 km & 10 km & 20 km\\
+Units drawn & 1,270 & 391 & 165 & 72\\
+\midrule
+\multicolumn{5}{@{}l}{County shares kept, minus the 2021 map:}\\
+\quad Low-income, hot in county & 18.3 \ci{13.6}{23.2} & \ci{12.1}{25.0} & \ci{11.4}{25.7} & \ci{11.7}{24.4}\\
+\quad Low-income, hot in urban area & 14.0 \ci{9.9}{18.2} & \ci{8.3}{20.9} & \ci{7.3}{22.9} & \ci{7.3}{22.3}\\
+\quad Low-income, hot in State & 14.7 \ci{10.7}{18.7} & \ci{9.1}{21.9} & \ci{8.2}{23.8} & \ci{7.8}{24.4}\\
+\quad All low-income & 4.0 \ci{0.9}{7.0} & \ci{0.6}{7.7} & \ci{$-$0.5}{8.4} & \ci{0.7}{7.9}\\
+\quad All residents, hot in county & 22.7 \ci{17.1}{27.9} & \ci{16.1}{29.5} & \ci{15.5}{30.1} & \ci{14.8}{29.7}\\
+\multicolumn{5}{@{}l}{County shares kept, minus Tree Equity Score:}\\
+\quad Low-income, hot in county & 3.7 \ci{1.0}{7.0} & \ci{0.2}{7.7} & \ci{0.0}{7.9} & \ci{$-$0.5}{9.2}\\
+\quad Low-income, hot in urban area & 4.6 \ci{1.9}{7.5} & \ci{1.4}{8.2} & \ci{1.4}{8.4} & \ci{0.9}{9.2}\\
+\quad Low-income, hot in State & 4.2 \ci{1.5}{7.3} & \ci{1.3}{7.8} & \ci{1.5}{7.9} & \ci{0.8}{9.2}\\
+\quad All low-income & 2.9 \ci{0.7}{5.2} & \ci{0.3}{5.5} & \ci{0.4}{5.7} & \ci{0.2}{6.0}\\
+\quad All residents, hot in county & 2.9 \ci{$-$0.2}{6.2} & \ci{$-$0.8}{6.9} & \ci{$-$1.5}{7.2} & \ci{$-$1.6}{8.2}\\
+\multicolumn{5}{@{}l}{County shares free, minus the 2021 map:}\\
+\quad Low-income, hot in county & 19.1 \ci{14.1}{24.2} & \ci{11.8}{27.2} & \ci{10.3}{28.5} & \ci{10.2}{29.0}\\
+\quad Low-income, hot in urban area & 9.0 \ci{4.2}{14.2} & \ci{1.1}{19.1} & \ci{$-$2.3}{23.5} & \ci{$-$3.4}{26.0}\\
+\quad Low-income, hot in State & 7.6 \ci{2.5}{12.9} & \ci{$-$0.6}{18.4} & \ci{$-$4.5}{24.3} & \ci{$-$5.5}{27.4}\\
+\quad All low-income & $-$0.5 \ci{$-$4.0}{3.2} & \ci{$-$6.9}{5.9} & \ci{$-$9.9}{8.9} & \ci{$-$11.3}{10.7}\\
+\quad All residents, hot in county & 25.8 \ci{20.4}{31.2} & \ci{18.1}{34.0} & \ci{15.7}{35.6} & \ci{15.4}{37.0}\\
+\multicolumn{5}{@{}l}{County shares free, minus Tree Equity Score:}\\
+\quad Low-income, hot in county & 6.1 \ci{2.6}{10.1} & \ci{2.0}{10.3} & \ci{1.5}{10.1} & \ci{1.1}{9.7}\\
+\quad Low-income, hot in urban area & 7.4 \ci{3.4}{11.8} & \ci{2.2}{12.1} & \ci{2.8}{10.3} & \ci{1.9}{10.2}\\
+\quad Low-income, hot in State & 6.2 \ci{2.0}{10.4} & \ci{0.7}{11.0} & \ci{1.9}{8.9} & \ci{0.8}{8.9}\\
+\quad All low-income & 3.7 \ci{0.6}{6.7} & \ci{0.1}{7.1} & \ci{0.8}{6.6} & \ci{0.9}{6.8}\\
+\quad All residents, hot in county & 4.1 \ci{0.6}{7.6} & \ci{0.3}{7.8} & \ci{$-$0.6}{8.2} & \ci{$-$0.1}{7.4}\\
 \bottomrule
 \end{tabular}
 \end{table}

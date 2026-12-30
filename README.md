@@ -20,7 +20,9 @@ A second, separate manuscript, "Who is eligible for trees? Redlining, income
 and heat in Maryland's tree equity law" (Quang-Vinh Dang and Thi-Hong-Hanh
 Nguyen), was submitted to *Urban Forestry & Urban Greening* (Elsevier) on
 24 Dec 2026 as an Original Paper (UFUG-D-26-04319) and desk rejected in Dec
-2026 on journal policy grounds, without peer review. Files are in `paper/` (submitted version: commit `c36065a`); analyses are in
+2026 on journal policy grounds, without peer review. The current files in `paper/`
+are prepared for *Applied Spatial Analysis and Policy* (Springer), not yet submitted (version sent to
+*Urban Forestry & Urban Greening*: commit `c36065a`); analyses are in
 `md_program/` (Maryland) and `tree_law/` (other cities).
 
 Follow-up analysis (`rd_lst_boundary.py`, results in `rd_results.csv`):

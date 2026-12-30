@@ -1,29 +1,40 @@
-\documentclass[review,authoryear,12pt]{elsarticle}
-\usepackage{lmodern}
+\documentclass[12pt]{article}
 \usepackage[T1]{fontenc}
-\usepackage{booktabs,amsmath,graphicx,url,array}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{booktabs,amsmath,graphicx,array}
+\usepackage[labelfont=bf,labelsep=space,figurename=Fig.]{caption}
+\usepackage[natbibapa]{apacite}
+\usepackage{url}
 \usepackage[hidelinks]{hyperref}
 \usepackage{lineno,setspace}
+\renewcommand{\doiprefix}{}
+\AtBeginDocument{\urlstyle{same}\renewcommand{\doi}[1]{\url{https://doi.org/#1}}}
 \doublespacing
 \linenumbers
 \graphicspath{{figs/}}
 \newcommand{\ci}[2]{[#1, #2]}
-\bibliographystyle{elsarticle-harv}
-\journal{Applied Geography}
+\newcommand{\sep}{$\cdot$ }
+\bibliographystyle{apacite}
+\title{\Large\textbf{Who is eligible for trees? Spatial targeting by redlining, income and heat in Maryland's tree equity law}}
+\author{}
+\date{}
+% from the first citation, "et al." for three or more authors (APA, 7th edition)
+\shortcites{mdlaw,tunstall2003,seguin2011,batey2008,hoffman2020,locke2021,nardone2021,namin2020,nowak2022,dnrmap,fmt,chen2025,locke2016,watkins2017,huynh2024,turek2020,s4403,williamson2016,bell2022,mapping,burghardt2023,gallo2026,malatesta2025,salazar2024,stuhlmacher2026,hillier2003,fishback2024,aaronson2021,markley2024,swope2022,walker2024green,mallach2024,perry2019,ajibade2026,robertson2023,mcdonald2021,ziter2019,middel2016,turner2023,danford2014,grove2018,roman2018,tes2026,fulton2025,rfp,acs19,mde2024,rdrobust,acs,hud,turner2026}
 \begin{document}
-\begin{frontmatter}
-\title{Who is eligible for trees? Redlining, income and heat in Maryland's tree equity law}
-\begin{abstract}
-A 2021 law in Maryland directs tree planting grants to urban areas that were redlined in the 1930s, have high unemployment or low income, or contain a housing project. It does not ask about trees or heat. We ask whom this definition reaches. We compare the State's 2021--2024 eligibility map with other ways to choose tracts holding the same number of residents, and examine where 8,022 recorded plantings went. The map reached 71 to 84\% of low-income residents of the hottest places, depending on definitions. A simple ranking of tracts by low income and low canopy, with every county keeping its share of eligible residents, reached 11 to 18 points more, with all 95\% intervals above zero. It also reached about 4 points more of all low-income residents, and was ahead of Tree Equity Score 2026 on both. We added this version after seeing other results. Over 51 other urban areas, the ranking without fixed local shares led Maryland's tests on four of five measures and Tree Equity Score on three, but did not fully meet our preset criterion. Land eligible only through redlining was hottest and had the least canopy, but its residents were no poorer than the urban average, and it received 20 program trees. Almost half of eligible residents qualified through unemployment alone. We found no evidence that planting favored places with little canopy. Eligibility rules would serve poor residents of hot places better if they asked about income and canopy together.
-\end{abstract}
-\begin{keyword}
-urban tree canopy \sep redlining \sep environmental justice \sep urban heat \sep eligibility rules \sep program evaluation
-\end{keyword}
-\end{frontmatter}
+\maketitle
+
+\section*{Abstract}
+Governments often spend public money by area. A 2021 law in Maryland directs tree planting grants to urban areas that were redlined in the 1930s, have high unemployment or low income, or contain a housing project. It does not ask about trees or heat. We evaluate this rule as spatial targeting. We compare the State's 2021--2024 eligibility map with other ways to choose tracts holding the same number of residents, and examine where 8,022 recorded plantings went. The map reached 71 to 84\% of low-income residents of the hottest places, depending on definitions. Ranking tracts by low income and low canopy, with every county keeping its share of eligible residents, reached 11 to 18 points more. It reached about 4 points more of all low-income residents, but that gain is less certain once neighboring tracts are treated as dependent. We added this version after seeing other results. Under every rule at most a third of eligible residents had low incomes. Over 51 other urban areas, the ranking without fixed local shares led Maryland's tests on four of five measures, but did not fully meet our preset criterion. Land eligible only through redlining was hottest, but its residents were no poorer than the urban average, and it received 20 program trees. We found no evidence that planting favored places with little canopy. Eligibility rules would serve poor residents of hot places better if they asked about income and canopy together.
+
+\medskip\noindent\textbf{Keywords} Spatial targeting \sep Area-based policy \sep Urban tree canopy \sep Redlining \sep Environmental justice \sep Urban heat
 
 \section{Introduction}
 
 In 2021 Maryland committed to planting five million trees by 2031, with at least 500,000 intended for ``underserved areas'' \citep{mdlaw}. The law defines these as urban areas that meet any one of four tests: a neighborhood that was, at any point in time, redlined or graded ``hazardous'' by the Home Owners' Loan Corporation (HOLC); a census tract with unemployment above the state average; a tract with median household income at or below 75\% of the state median; or a housing project. None of the tests asks whether a place has trees, or how hot it is.
+
+This is a problem of spatial targeting: public money is given to places in order to reach people. The usual questions are how many of the people in need live in the chosen places, and how many of those living there are in need \citep{tunstall2003,seguin2011}. The answers depend on the measures and the areal units chosen \citep{batey2008,seguin2011}, yet eligibility rules are often written into law without being tested in this way.
 
 The first test uses history as a criterion. Many studies show that neighborhoods graded D in the 1930s have less canopy and more heat today than those graded A \citep{hoffman2020,locke2021,nardone2021,namin2020,nowak2022}. A study asks whether groups of areas differ on average. A law has to sort places one by one, across whole cities, in the present. A difference in averages can be real and still make a poor rule for sorting.
 
@@ -36,9 +47,15 @@ We ask how well Maryland's rule sorts. The State publishes the map that applican
 \item Do the answers to the first question hold in other cities?
 \end{enumerate}
 
-We searched for, and did not find, an evaluation of this program or of a redlining criterion in a tree planting law, though our searches were not systematic. The nearest work ranks places for planting by heat and equity, as in New Haven \citep{chen2025}, studies where tree programs plant and whom they reach \citep{locke2016,watkins2017}, or audits tools that designate tracts for public funds \citep{huynh2024}. The closest study we know compared California's official index of disadvantaged communities with two other indices of vulnerability to heat, and with where funded projects went \citep{turek2020}. We add three things: a comparison at equal size, so that no method gains by covering more people; a test of redlining as a legal criterion; and evidence on the plantings made under the law itself. The question reaches beyond Maryland. A bill introduced in the United States Senate in 2026 also names HOLC grades, though only within a poverty test, and offers lower canopy with higher summer temperatures as another route to priority \citep{s4403}.
+We searched for, and did not find, an evaluation of this program or of a redlining criterion in a tree planting law, though our searches were not systematic. The nearest work ranks places for planting by heat and equity, as in New Haven \citep{chen2025}, studies where tree programs plant and whom they reach \citep{locke2016,watkins2017}, or audits tools that designate tracts for public funds \citep{huynh2024}. The closest study we know compared California's official index of disadvantaged communities with two other indices of vulnerability to heat, and with where funded projects went \citep{turek2020}. We add three things: a comparison of legal and alternative rules at equal size, so that no method gains by covering more people; a test of redlining as a legal criterion; and evidence on the plantings made under the law itself. The question reaches beyond Maryland. A bill introduced in the United States Senate in 2026 also names HOLC grades, though only within a poverty test, and offers lower canopy with higher summer temperatures as another route to priority \citep{s4403}.
 
 \section{Background}
+
+\subsection{Targeting people through places}
+
+Area-based policies reach people through the places where they live. \citet{tunstall2003} describe how well this works with two measures. Completeness is the share of the people in need who live in the chosen areas, and efficiency is the share of the residents of those areas who are in need. In Montr\'eal, \citet{seguin2011} found that most low-income residents lived outside areas of concentrated poverty, that about half of the residents of such areas were not poor, and that the areas identified changed with the spatial unit. Low efficiency is to be expected, because location captures only a small part of the variation in income between households \citep{williamson2016}.
+
+Methods for choosing the areas can be compared on the same terms. \citet{batey2008} compared the official deprivation index with geodemographic classifications in Britain, and a hybrid of the two appeared to offer additional benefits. For the recruitment of students in Cornwall, \citet{bell2022} compared indices with equal and unequal weights, and the unequal weights performed only marginally better. We bring this approach to an environmental program whose areas are fixed by statute. The need it addresses has two sides, poverty and heat, and they do not always coincide.
 
 \subsection{Redlining grades as evidence and as criteria}
 
@@ -80,7 +97,7 @@ A tree equity program can have more than one goal. Our three main groups are low
 
 \subsection{Comparing ways to choose places}
 
-For any way of choosing eligible places, \emph{reach} is the share of a group that lives there, and \emph{size} is the share of all residents. A map can always reach more people by covering more land, so we compare at equal size. Where the map covers part of a block group, we count its residents in proportion to area.
+For any way of choosing eligible places, \emph{reach} is the share of a group that lives there, which is completeness in the terms of Section~2.1, and \emph{size} is the share of all residents. A map can always reach more people by covering more land, so we compare at equal size. Where the map covers part of a block group, we count its residents in proportion to area. We also report \emph{efficiency}, the share of eligible residents who belong to the group. At equal size a rule that is ahead on one is ahead on the other, so efficiency adds no new ranking of the rules. It shows how much of the benefit of any rule would go to people outside the group.
 
 The law chooses tracts, so our alternatives do too. We rank tracts within counties by low canopy, by low median income, by Tree Equity Score (averaged over residents), and by the mean of the ranks for income and canopy, which we call the equal-weight ranking. Tracts are taken in order until they hold as many residents as the official map. For income we use the 2015--2019 tract medians on which the State's own map was based. Low-income residents are counted with a different variable from a later survey. Block groups of 2020 are matched to the 2010 tracts of the map by an interior point. Five tracts without a median income are ranked on their share of low-income residents. The ranking thus has no newer income data than the map had. Canopy and Tree Equity Score come from the 2026 release and so are newer than the map.
 
@@ -102,13 +119,19 @@ Written plans were saved in a version-controlled repository before the planned a
 
 We therefore checked whether it carries over to other cities, and wrote down the test and its criterion for success before running it. This is not a test on fresh data. In an earlier study of the same cities (Supplementary Material), low canopy had already done better than Maryland's tests, so the likely direction was known. That first run compared block groups with the law's tracts and counted whole tracts as redlined. We corrected both points afterwards. The Supplementary Material gives the first run as it was, and the corrected comparison.
 
-Intervals are 95\%. Except in the discontinuity design, they come from 2,000 bootstrap draws of tracts in Maryland and 5,000 draws of urban areas elsewhere.
+Intervals are 95\%. Except in the discontinuity design, they come from 2,000 bootstrap draws of tracts in Maryland and 5,000 draws of urban areas elsewhere. The chosen places are held fixed in the draws.
+
+Drawing single tracts treats neighboring tracts as independent, although poverty, canopy and heat are clustered in space. We therefore repeated the main comparisons in Maryland, for the map as drawn, with draws of square blocks of land 5, 10 and 20 km wide, each with all tracts whose interior point falls in it (391, 165 and 72 blocks). This check and the efficiency measure were the last parts of the analysis to be added.
+
+\subsection{Use of generative AI}
+
+A large language model assistant was used to propose the research direction and methods, search for literature, write and check analysis code, run analyses, make the figures by code, and draft and edit the text. \textbf{[Authors to complete before submission: name and version of the tool, and what they verified, decided and rewrote.]} The authors take full responsibility for the content of the article.
 
 \section{Results}
 
 \subsection{Whom the map made eligible}
 
-The 2021 map covered 48.3\% of urban residents. It reached 70.5\% of low-income residents of the hottest quarter and 64.7\% of all low-income residents (Table~\ref{tab:maps}, Figure~\ref{fig:goals}). The equal-weight ranking reached 89.7\% of the first group, 19.1 points more \ci{14.1}{24.2}, and about as many of all low-income residents (difference $-$0.5 \ci{$-$4.0}{3.2}). For all residents of hot places the difference was 25.8 points \ci{20.4}{31.2}.
+The 2021 map covered 48.3\% of urban residents. It reached 70.5\% of low-income residents of the hottest quarter and 64.7\% of all low-income residents (Table~\ref{tab:maps}, Fig.~\ref{fig:goals}). The equal-weight ranking reached 89.7\% of the first group, 19.1 points more \ci{14.1}{24.2}, and about as many of all low-income residents (difference $-$0.5 \ci{$-$4.0}{3.2}). For all residents of hot places the difference was 25.8 points \ci{20.4}{31.2}.
 
 \begin{table}
 \singlespacing
@@ -139,9 +162,35 @@ Equal-weight ranking & 48.3 & 89.7 \ci{86.9}{92.1} & 64.2 \ci{61.0}{67.4} & 84.6
 
 Against Tree Equity Score, the equal-weight ranking reached 6.1 points more low-income residents of hot places \ci{2.6}{10.1}, 3.7 more of all low-income residents \ci{0.6}{6.7}, and 4.1 more of all residents of hot places \ci{0.6}{7.6}. Low canopy alone was close to the equal-weight ranking in hot places but reached 7.0 points fewer low-income residents overall \ci{4.3}{9.9}. Low income alone missed more people in hot places.
 
+Efficiency was low under every rule (Table~\ref{tab:eff}). Low-income residents were 29.7\% of those eligible on the map, against 22.2\% of all urban residents. The equal-weight ranking did no better (29.5\%). With county shares kept, a version described in Section~\ref{sec:who}, the figure was 31.5\%, 1.8 points above the map \ci{0.8}{2.9}. Low-income residents of hot places made up 11.0\% of eligible residents on the map and 14.0\% under the equal-weight ranking. A better choice of tracts thus finds more of the people in need, but most of those eligible would still not be poor.
+
+\begin{table}
+\singlespacing
+\caption{Efficiency: share of eligible residents who belong to each group, percent, with 95\% intervals. Same size in each row (48.3\% of residents); the hottest quarter is defined within counties. In the lower part every county keeps its share of eligible residents.}\label{tab:eff}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & Low-income, & All & All residents,\\
+ & hottest quarter & low-income & hottest quarter\\
+\midrule
+Map of July 2021 & 11.0 \ci{9.7}{12.3} & 29.7 \ci{28.2}{31.0} & 30.4 \ci{27.4}{33.4}\\
+Tree Equity Score 2026 & 13.0 \ci{11.8}{14.2} & 27.8 \ci{26.4}{29.2} & 41.7 \ci{38.6}{44.8}\\
+Low canopy & 13.7 \ci{12.4}{14.9} & 26.3 \ci{24.9}{27.8} & 44.5 \ci{41.4}{47.7}\\
+Low income & 12.5 \ci{11.3}{13.8} & 30.4 \ci{29.0}{31.8} & 37.4 \ci{34.2}{40.4}\\
+Equal-weight ranking & 14.0 \ci{12.7}{15.2} & 29.5 \ci{28.1}{30.9} & 43.8 \ci{40.5}{46.9}\\
+\midrule
+Tree Equity Score 2026 & 13.3 \ci{12.0}{14.5} & 30.2 \ci{28.7}{31.6} & 40.7 \ci{37.4}{43.7}\\
+Low canopy & 13.0 \ci{11.8}{14.3} & 29.1 \ci{27.8}{30.5} & 41.0 \ci{37.8}{44.2}\\
+Low income & 12.9 \ci{11.6}{14.1} & 32.6 \ci{31.4}{33.8} & 35.9 \ci{32.8}{39.0}\\
+Equal-weight ranking & 13.8 \ci{12.6}{15.1} & 31.5 \ci{30.2}{32.8} & 42.2 \ci{38.9}{45.4}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
 Part of this advantage is built in. Canopy and heat are closely related, so a ranking that asks about canopy will find hot places, and one that asks about income will find poor residents. The result matters because the law asks about only one of the two. Measures that neither rule uses point the same way in hot places. The equal-weight ranking reached 25.1 points more residents of color in hot places than the map \ci{19.3}{31.0}, and 10.6 points more residents of hot places with poor health \ci{4.8}{17.2}. Against Tree Equity Score, which includes race and health, the differences were 4.3 \ci{0.8}{8.0} and 3.8 \ci{$-$0.3}{8.4}. Over all places, hot or not, the picture changes: among all residents of color and all residents with poor health, the ranking and the map did not clearly differ ($-$2.4 \ci{$-$6.4}{2.0} and $-$0.8 \ci{$-$6.5}{5.1}).
 
-The size of the lead depends on what counts as hot (Table~\ref{tab:units}). With the hottest quarter defined within urban areas, or over all of urban Maryland, more of the low-income residents of hot places live in Baltimore City (33--35\% in place of 15\%), where the map covers nearly everyone. The map then reaches 77--78\% of low-income residents of hot places, and the lead of the equal-weight ranking is between 7.6 and 14.7 points, largest when tracts are ranked within the same unit as heat. It was above zero in all nine combinations. The lead over Tree Equity Score was above zero in seven; in the other two the interval just included it.
+The size of the lead depends on what counts as hot (Table~\ref{tab:units}). With the hottest quarter defined within urban areas, or over all of urban Maryland, more of the low-income residents of hot places live in Baltimore City (33--35\% in place of 15\%), where the map covers nearly everyone. The map then reaches 77--78\% of low-income residents of hot places, and the lead of the equal-weight ranking is between 7.6 and 14.7 points, largest when tracts are ranked within the same unit as heat. With draws of single tracts it was above zero in all nine combinations. The lead over Tree Equity Score was above zero in seven; in the other two the interval just included it.
 
 \begin{table}
 \singlespacing
@@ -172,13 +221,17 @@ The fourth test of the law narrows the gap but does not close it. With land with
 
 Block groups are finer than tracts. With them the ranking reached 97.4\% of low-income residents of hot places and 71.5\% of all low-income residents. But that version ranks on the same poverty measure we use to count low-income residents, so its results are flattered. A law that keeps tracts would not obtain the gain.
 
-\subsection{Who would gain and who would lose}
+\subsection{Who would gain and who would lose}\label{sec:who}
 
 At equal size, every person added means another removed. Under the equal-weight ranking 0.94 million residents would lose eligibility and as many would gain it. The two groups are about equally poor (21\% and 20\% low-income). Those who gain live in hotter places with less canopy (34\% against 41\%), and fewer of them are people of color (57\% against 64\%). The share of all residents of color who are eligible would not change clearly ($-$2.4 points \ci{$-$6.4}{2.0}).
 
 The largest shift is between places. Ranking within counties without fixing their shares judges each tract against others in its county, so it moves eligibility out of Baltimore City. Montgomery and Anne Arundel counties would gain the most residents. Prince George's County, like the city, would lose (61\% to 49\% of residents), and some smaller counties outside the Baltimore and Washington urban areas would lose heavily: Wicomico (82\% to 36\%), Washington (73\% to 36\%) and Allegany (79\% to 47\%). Kent and Caroline, with two or three urban tracts each, would lose nearly all. In the city, eligible residents would fall from 88\% to 48\%, and eligible low-income residents from 95\% to 60\%. In Montgomery County, eligible low-income residents would rise from 49\% to 67\%. Ranking over the whole State has other losers. It would keep eligibility in Baltimore City (95\% of residents) and in the smaller counties just named, but Prince George's County would still lose (61\% to 52\%), as would several suburban counties, among them Montgomery (35\% to 29\%), Anne Arundel (31\% to 23\%) and Howard (19\% to 3\%). This version would still reach 14.8 points more low-income residents of hot places than the map \ci{10.2}{19.8} and 4.0 points more of all low-income residents \ci{1.1}{7.0}. With statewide ranks and hot places defined within counties, however, the lead over Tree Equity Score is clear only for all low-income residents (5.1 \ci{2.5}{7.8}). Whether need is judged against one's county or the State is a political choice, and it matters as much as the choice of measure.
 
-The shifts between counties can be avoided. If every county keeps the share of residents it has on the 2021 map, and only the choice of tracts within the county changes, the equal-weight ranking reaches 18.3 points more low-income residents of hot places than the map, and also 4.0 points more of all low-income residents (Table~\ref{tab:share}). In Baltimore City, 93\% of low-income residents would be eligible in place of 95\%, a difference that is not clear. Many residents would still change places: about 740,000 would lose eligibility and as many would gain it, 14\% of urban residents in each case. Those who gain are poorer (23\% against 16\% low-income) and live in hotter places (5.0 units above their urban average against 0.6 below) with less canopy (31\% against 47\%). Even so, about 121,000 low-income residents would be among those who lose. The lead was between 10.7 and 18.3 points over three definitions of hot places, with and without land near housing projects, and that over Tree Equity Score between 3.4 and 4.6. All these intervals were above zero. If only whole tracts are taken, never going over a county's total, 47.3\% of residents are eligible, and the gain among all low-income residents is smaller and unclear (3.0 \ci{$-$0.2}{6.0}); the lead in hot places remains (17.2 \ci{12.4}{22.2}). This version came last and was suggested by the results above, so it needs a test on other data; Section~\ref{sec:other} gives a first one.
+The shifts between counties can be avoided. If every county keeps the share of residents it has on the 2021 map, and only the choice of tracts within the county changes, the equal-weight ranking reaches 18.3 points more low-income residents of hot places than the map, and also 4.0 points more of all low-income residents (Table~\ref{tab:share}). In Baltimore City, 93\% of low-income residents would be eligible in place of 95\%, a difference that is not clear. Many residents would still change places: about 740,000 would lose eligibility and as many would gain it, 14\% of urban residents in each case. Those who gain are poorer (23\% against 16\% low-income) and live in hotter places (5.0 units above their urban average against 0.6 below) with less canopy (31\% against 47\%). Even so, about 121,000 low-income residents would be among those who lose. The lead was between 10.7 and 18.3 points over three definitions of hot places, with and without land near housing projects, and that over Tree Equity Score between 3.4 and 4.6. All these intervals, from draws of single tracts, were above zero. If only whole tracts are taken, never going over a county's total, 47.3\% of residents are eligible, and the gain among all low-income residents is smaller and unclear (3.0 \ci{$-$0.2}{6.0}); the lead in hot places remains (17.2 \ci{12.4}{22.2}). This version was suggested by the results above, so it needs a test on other data; Section~\ref{sec:other} gives a first one.
+
+\subsection{Allowing for neighboring tracts}
+
+Intervals are wider when blocks of land are drawn in place of single tracts (Supplementary Table S3). The lead over the map among low-income residents of hot places holds for the version with county shares kept: with blocks of 10 km the intervals are \ci{11.4}{25.7}, \ci{7.3}{22.9} and \ci{8.2}{23.8} for hot places defined within counties, urban areas and the State. Other results are less firm. The gain of that version among all low-income residents, 4.0 points, has an interval of \ci{$-$0.5}{8.4} with blocks of 10 km, though the interval stays above zero with blocks of 5 and 20 km. Its lead of 3.7 points over Tree Equity Score in places hot for their county just touches zero with blocks of 10 km and includes it with 20 km. The ranking within counties without fixed shares keeps its lead over the map in places hot for their county (\ci{10.3}{28.5}), but not clearly in places hot for their urban area (\ci{$-$2.3}{23.5}) or for the State (\ci{$-$4.5}{24.3}).
 
 \begin{table}
 \singlespacing
@@ -215,7 +268,7 @@ Of eligible residents, 46\% lived in tracts that qualified through unemployment 
 
 \subsection{What the redlining test added}
 
-About 115,000 people lived on eligible land graded D. For 65\% of them the land also met another test. The other 40,000 were eligible through redlining alone, almost all in Baltimore City around the harbor and downtown (Table~\ref{tab:red}, Figure~\ref{fig:balt}). The largest neighborhoods are Canton, downtown, Riverside, Upper Fells Point and Federal Hill. \citet{mallach2024} describes Canton, Federal Hill and nearby Otterbein as gentrified. The two kinds of redlined land differ sharply. Land that qualified through redlining alone lies above the income threshold by definition, but the distance is large: in 2015--2019 the average tract median income was about \$98,000 where redlining stood alone and \$36,000 where another test was met.
+About 115,000 people lived on eligible land graded D. For 65\% of them the land also met another test. The other 40,000 were eligible through redlining alone, almost all in Baltimore City around the harbor and downtown (Table~\ref{tab:red}, Fig.~\ref{fig:balt}). The largest neighborhoods are Canton, downtown, Riverside, Upper Fells Point and Federal Hill. \citet{mallach2024} describes Canton, Federal Hill and nearby Otterbein as gentrified. The two kinds of redlined land differ sharply. Land that qualified through redlining alone lies above the income threshold by definition, but the distance is large: in 2015--2019 the average tract median income was about \$98,000 where redlining stood alone and \$36,000 where another test was met.
 
 \begin{table}
 \singlespacing
@@ -322,7 +375,7 @@ The criterion we set beforehand asked for a clear lead over both on three groups
 
 \subsection{What a legal definition should ask}
 
-Maryland's law describes the places it wants to serve by their social condition and history. That finds poor residents about as well as a ranking of tracts on income and canopy within counties does when each county's share is free to change, but it misses many of those who live in the hottest places. A tract's canopy is the missing information. Combining it with income, in equal parts and with the same income data the State used, and leaving each county its share, reached 11 to 18 points more of them, and slightly more low-income residents overall.
+Maryland's law describes the places it wants to serve by their social condition and history. That finds poor residents about as well as a ranking of tracts on income and canopy within counties does when each county's share is free to change, but it misses many of those who live in the hottest places. Under any of the rules we compared, about 70\% of eligible residents do not have low incomes. This is a limit of targeting by place that others have found \citep{seguin2011,tunstall2003}, and a different choice of tracts does little to change it. It may matter less for street trees, whose shade is shared, than for benefits that go to single households. For the hottest places, the choice of measure does matter. A tract's canopy is the missing information. Combining it with income, in equal parts and with the same income data the State used, and leaving each county its share, reached 11 to 18 points more of them, and probably slightly more low-income residents overall.
 
 The equal-weight ranking is close to common sense, and others have combined heat and equity to rank places \citep{chen2025}. What was unknown is how much a law gives up by leaving canopy out, and whether a simple rule can keep up with a more complex score. In Maryland it did better than Tree Equity Score in most comparisons. Elsewhere it was ahead for low-income residents overall and in hot places, but not for shade, where Tree Equity Score or canopy alone did as well or better. Tree Equity Score was built to set priorities among places and includes age, language and other conditions that we did not measure, so it may serve other goals better.
 
@@ -342,7 +395,7 @@ Costs may also matter. The Trust compares costs with a standard of \$100--600 pe
 
 \subsection{Limitations}
 
-The groups we count are our reading of the law's purpose, and other definitions of need could give other orders. Surface temperature is not air temperature and does not measure the heat people feel. Residents of a block group are treated as alike and as spread evenly over it, which is rough for the small D areas. Canopy data are newer than the map we judge. Income and canopy are estimates, and we did not carry their errors through.
+The groups we count are our reading of the law's purpose, and other definitions of need could give other orders. Surface temperature is not air temperature and does not measure the heat people feel. Residents of a block group are treated as alike and as spread evenly over it, which is rough for the small D areas. Canopy data are newer than the map we judge. Income and canopy are estimates, and we did not carry their errors through. Our intervals with blocks of land allow for likeness between neighbors only roughly, and we did not compute them for the versions with land near housing projects.
 
 The planting records are incomplete and depend on what grantees reported. Planting is not survival. A few large projects carry much weight, and results for single areas are imprecise. The analysis covers the first years of the program; plantings and maps have changed since.
 
@@ -350,16 +403,22 @@ In other cities we measured what the tests would make eligible, not what a progr
 
 \section{Conclusion}
 
-Maryland's map of areas eligible for tree planting left out 16 to 29\% of low-income residents of the hottest places, depending on how hot places and housing projects are counted. If each county kept its share of eligible residents but chose tracts by low income and low canopy together, 11 to 18 points more of them would be reached, and about 4 points more of all low-income residents. Ranking within counties without fixing their shares would do as well for low-income residents of hot places when these are defined within counties, but less well under the other two definitions and for all low-income residents, and it would take eligibility from Baltimore City, where 95\% of low-income residents qualified on the 2021 map and 60\% would under this ranking. Pooled over 51 other urban areas, the ranking without fixed shares was ahead of Maryland's tests on most measures and of Tree Equity Score on three of five, though it did not meet in full the criterion we had set. The redlining test mostly repeated the income and unemployment tests, and where it stood alone it pointed to hot, bare land whose residents were no poorer than the urban average. Laws that aim trees at unequal heat should ask about income and canopy together, and decide openly how much each county receives.
+Maryland's map of areas eligible for tree planting left out 16 to 29\% of low-income residents of the hottest places, depending on how hot places and housing projects are counted. If each county kept its share of eligible residents but chose tracts by low income and low canopy together, 11 to 18 points more of them would be reached, and about 4 points more of all low-income residents, though this second gain is less certain. Ranking within counties without fixing their shares would do as well for low-income residents of hot places when these are defined within counties, but less well under the other two definitions and for all low-income residents, and it would take eligibility from Baltimore City, where 95\% of low-income residents qualified on the 2021 map and 60\% would under this ranking. Pooled over 51 other urban areas, the ranking without fixed shares was ahead of Maryland's tests on most measures and of Tree Equity Score on three of five, though it did not meet in full the criterion we had set. The redlining test mostly repeated the income and unemployment tests, and where it stood alone it pointed to hot, bare land whose residents were no poorer than the urban average. Laws that aim trees at unequal heat should ask about income and canopy together, and decide openly how much each county receives.
 
-\section*{Ethics}
-The study uses public records and area statistics, reported only as totals. It involved no human participants.
+\section*{Supplementary information}
+The supplementary material lists the planned tests with their results, and the comparisons with intervals from blocks of land.
 
-\section*{Data availability}
-All sources are public. Code, plans and tables by area are in a public repository (link withheld for review).
+\section*{Statements and declarations}
 
-\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
-During the preparation of this work the authors used Claude (Anthropic) to propose the research direction and methods, search for literature, write and check analysis code, run analyses, make the figures, and draft and edit the text of the first version. \textbf{[Authors to complete before submission: what they verified, decided and rewrote.]} The authors take full responsibility for the content of the published article.
+\noindent\textbf{Funding} The authors did not receive support from any organization for the submitted work.
+
+\noindent\textbf{Competing interests} The authors have no relevant financial or non-financial interests to disclose.
+
+\noindent\textbf{Ethics approval} Not applicable. The study uses public records and area statistics, reported only as totals, and involved no human participants.
+
+\noindent\textbf{Data availability} All sources are public and are cited in the reference list. Code, plans and tables by area are in a public repository (link withheld for review).
+
+\noindent\textbf{Author contributions} Given on the title page.
 
 \clearpage
 \bibliography{refs,other}
