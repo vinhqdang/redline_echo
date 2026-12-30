@@ -49,7 +49,9 @@ paper tested federal public housing only and called the omission small; that was
 **Same share per county** (added last). If every county keeps its share of eligible residents, the equal-weight ranking leads the map by 10.7 to 18.3
 points among low-income residents of hot places (three definitions of hot, with and without housing), and by 3.5 to 4.0 among all low-income residents;
 Tree Equity Score by 3.4 to 4.6 and about 3. Baltimore City keeps 93% of its low-income residents eligible (map: 95%). In the 51 other urban areas the
-same version is ahead of Maryland's tests on five of five measures; against Tree Equity Score ahead on three, level on one, behind on one.
+same version is ahead of Maryland's tests on five of five measures; against Tree Equity Score ahead on three, level on one, behind on one. In Maryland
+740,000 residents would lose eligibility and as many gain it (14% of urban residents, 29% of those eligible now): 16% of those who lose and 23% of those
+who gain have low incomes, so about 121,000 low-income residents lose and 168,000 gain.
 
 **Planned rates.** The plan named trees and sites per 1,000 residents. On that scale no jump is clear (2.9 [-5.8, 11.2]; 0.9 [-0.3, 1.9]). The inverse
 hyperbolic sine, on which both rise, was not planned.

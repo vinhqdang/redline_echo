@@ -133,6 +133,20 @@ residents of projects | hot within State | map with housing,79.7779,75.7492,83.5
 "same share per county, within 500 m | equal weight | low-income residents of Baltimore City",97.9644,96.1211,99.2783
 "same share per county, within 500 m | equal weight minus map | low-income residents of Baltimore City",-0.0544,-1.7815,1.3067
 "same share per county, within 500 m | equal weight minus Tree Equity Score | low-income residents of Baltimore City",1.0533,-1.3250,3.5880
+"same share per county, no housing | lose | residents, thousand",739.5520,,
+"same share per county, no housing | lose | percent of residents",14.0004,,
+"same share per county, no housing | lose | percent of eligible residents",28.9728,,
+"same share per county, no housing | lose | low-income share",16.3949,,
+"same share per county, no housing | lose | residents of color",61.8474,,
+"same share per county, no housing | lose | canopy",0.4658,,
+"same share per county, no housing | lose | heat difference",-0.6072,,
+"same share per county, no housing | gain | residents, thousand",739.5520,,
+"same share per county, no housing | gain | percent of residents",14.0004,,
+"same share per county, no housing | gain | percent of eligible residents",28.9728,,
+"same share per county, no housing | gain | low-income share",22.7529,,
+"same share per county, no housing | gain | residents of color",60.1015,,
+"same share per county, no housing | gain | canopy",0.3146,,
+"same share per county, no housing | gain | heat difference",4.9614,,
 "same share per county, whole tracts only | size",47.3301,,
 "same share per county, whole tracts only | equal weight minus map | low-income in hottest quarter",17.1660,12.4333,22.1839
 "same share per county, whole tracts only | equal weight minus map | all low-income",2.9597,-0.2444,6.0162

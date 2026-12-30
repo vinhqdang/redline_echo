@@ -95,6 +95,13 @@ for v, e in {"no housing": c.E, **{k: V[k][0] for k in ("within 250 m", "within 
         put(f"same share per county, {v} | equal weight | {n}", 100 * m @ x / x.sum(), *c.pc(c.f(m, x)))
         for l, z in (("map", e), ("Tree Equity Score", s)):
             put(f"same share per county, {v} | equal weight minus {l} | {n}", 100 * (m - z) @ x / x.sum(), *c.pc(c.f(m, x) - c.f(z, x)))
+m = by_county(r["income"] + r["canopy"], c.E)
+for l, z in (("lose", c.E * (1 - m)), ("gain", (1 - c.E) * m)):
+    put(f"same share per county, no housing | {l} | residents, thousand", c.P @ z / 1e3, np.nan, np.nan)
+    put(f"same share per county, no housing | {l} | percent of residents", 100 * c.P @ z / c.P.sum(), np.nan, np.nan)
+    put(f"same share per county, no housing | {l} | percent of eligible residents", 100 * c.P @ z / (c.P @ c.E), np.nan, np.nan)
+    for k, x in (("low-income share", 100 * c.li), ("residents of color", 100 * c.poc), ("canopy", c.d.canopy), ("heat difference", c.d.heat)):
+        put(f"same share per county, no housing | {l} | {k}", (c.P * z) @ x / (c.P @ z), np.nan, np.nan)
 m = by_county(r["income"] + r["canopy"], c.E, whole=True)
 put("same share per county, whole tracts only | size", 100 * m @ c.P / c.P.sum(), np.nan, np.nan)
 for n, x in X.items():
