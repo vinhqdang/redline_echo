@@ -1,0 +1,14 @@
+name,estimate,lo,hi,lo_blocks,hi_blocks
+size of the 2026 map,52.700,,,,
+"reach of the 2026 map | low-income, hot in county",76.831,,,,
+"income and canopy minus the 2026 map | low-income, hot in county",14.302,9.963,18.745,9.739,20.057
+"reach of the 2026 map | low-income, hot in urban area",81.875,,,,
+"income and canopy minus the 2026 map | low-income, hot in urban area",12.028,8.625,15.600,7.398,19.140
+"reach of the 2026 map | low-income, hot in State",81.944,,,,
+"income and canopy minus the 2026 map | low-income, hot in State",12.308,8.755,15.933,7.510,19.861
+reach of the 2026 map | all low-income,69.786,,,,
+income and canopy minus the 2026 map | all low-income,2.842,-0.143,5.884,-0.729,6.138
+"reach of the 2026 map | all, hot in county",65.823,,,,
+"income and canopy minus the 2026 map | all, hot in county",18.668,13.461,23.594,13.102,25.586
+"reach of the 2026 map | low-income, hot 2018-2020 in county",77.247,,,,
+"income and canopy minus the 2026 map | low-income, hot 2018-2020 in county",11.730,7.598,16.086,6.960,17.652

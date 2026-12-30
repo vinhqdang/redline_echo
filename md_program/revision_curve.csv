@@ -1,0 +1,10 @@
+name,estimate,lo,hi,lo_blocks,hi_blocks
+smallest lead | county shares kept,5.769,,,,
+median lead | county shares kept,12.073,,,,
+largest lead | county shares kept,19.567,,,,
+smallest lead | ranks over the State,5.804,,,,
+median lead | ranks over the State,10.735,,,,
+largest lead | ranks over the State,15.809,,,,
+smallest lead | ranks within counties,-2.224,,,,
+median lead | ranks within counties,6.586,,,,
+largest lead | ranks within counties,21.149,,,,

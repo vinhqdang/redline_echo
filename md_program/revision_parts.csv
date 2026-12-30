@@ -1,0 +1,79 @@
+name,estimate,lo,hi,lo_blocks,hi_blocks
+"reach | map of 2021 | low-income, hot 2024-2026",70.517,,,,
+"reach | map of 2021 | low-income, hot 2018-2020",72.994,,,,
+reach | map of 2021 | all low-income,64.669,,,,
+"reach | income or unemployment | low-income, hot 2024-2026",75.870,,,,
+"reach | income or unemployment | low-income, hot 2018-2020",78.536,,,,
+reach | income or unemployment | all low-income,67.904,,,,
+"reach | unemployment | low-income, hot 2024-2026",62.488,,,,
+"reach | unemployment | low-income, hot 2018-2020",63.181,,,,
+reach | unemployment | all low-income,61.414,,,,
+"reach | income and unemployment, mean | low-income, hot 2024-2026",76.265,,,,
+"reach | income and unemployment, mean | low-income, hot 2018-2020",77.628,,,,
+"reach | income and unemployment, mean | all low-income",68.369,,,,
+"reach | income | low-income, hot 2024-2026",82.723,,,,
+"reach | income | low-income, hot 2018-2020",82.500,,,,
+reach | income | all low-income,71.002,,,,
+"reach | canopy | low-income, hot 2024-2026",83.704,,,,
+"reach | canopy | low-income, hot 2018-2020",81.895,,,,
+reach | canopy | all low-income,63.558,,,,
+"reach | heat 2018-2020 | low-income, hot 2024-2026",81.994,,,,
+"reach | heat 2018-2020 | low-income, hot 2018-2020",90.455,,,,
+reach | heat 2018-2020 | all low-income,64.717,,,,
+"reach | heat 2024-2026 | low-income, hot 2024-2026",90.659,,,,
+"reach | heat 2024-2026 | low-income, hot 2018-2020",83.314,,,,
+reach | heat 2024-2026 | all low-income,65.097,,,,
+"reach | income or canopy | low-income, hot 2024-2026",87.051,,,,
+"reach | income or canopy | low-income, hot 2018-2020",85.758,,,,
+reach | income or canopy | all low-income,68.366,,,,
+"reach | income and canopy, mean | low-income, hot 2024-2026",88.787,,,,
+"reach | income and canopy, mean | low-income, hot 2018-2020",86.273,,,,
+"reach | income and canopy, mean | all low-income",68.685,,,,
+"reach | income and heat 2018-2020, mean | low-income, hot 2024-2026",87.389,,,,
+"reach | income and heat 2018-2020, mean | low-income, hot 2018-2020",90.109,,,,
+"reach | income and heat 2018-2020, mean | all low-income",69.092,,,,
+"reach | income and heat 2024-2026, mean | low-income, hot 2024-2026",90.535,,,,
+"reach | income and heat 2024-2026, mean | low-income, hot 2018-2020",86.736,,,,
+"reach | income and heat 2024-2026, mean | all low-income",69.578,,,,
+"reach | income, canopy and unemployment, mean | low-income, hot 2024-2026",84.132,,,,
+"reach | income, canopy and unemployment, mean | low-income, hot 2018-2020",82.658,,,,
+"reach | income, canopy and unemployment, mean | all low-income",68.953,,,,
+"lead | income or unemployment minus map of 2021 | low-income, hot 2024-2026",5.353,1.905,9.170,1.063,9.967
+"lead | income or unemployment minus map of 2021 | low-income, hot 2018-2020",5.542,2.447,8.986,1.748,9.462
+lead | income or unemployment minus map of 2021 | all low-income,3.235,1.144,5.373,0.886,5.811
+"lead | income minus income or unemployment | low-income, hot 2024-2026",6.853,3.677,10.191,3.045,11.083
+"lead | income minus income or unemployment | low-income, hot 2018-2020",3.964,1.527,6.446,1.931,6.197
+lead | income minus income or unemployment | all low-income,3.098,0.978,5.295,0.827,5.604
+"lead | income and canopy, mean minus income | low-income, hot 2024-2026",6.064,3.066,8.989,2.953,10.160
+"lead | income and canopy, mean minus income | low-income, hot 2018-2020",3.773,1.323,6.385,0.811,7.637
+"lead | income and canopy, mean minus income | all low-income",-2.316,-4.539,0.026,-4.455,-0.158
+"lead | income and canopy, mean minus canopy | low-income, hot 2024-2026",5.083,2.288,8.001,2.399,8.371
+"lead | income and canopy, mean minus canopy | low-income, hot 2018-2020",4.379,1.637,7.246,1.313,8.181
+"lead | income and canopy, mean minus canopy | all low-income",5.128,2.698,7.597,2.623,7.930
+"lead | income and canopy, mean minus income or canopy | low-income, hot 2024-2026",1.735,-0.770,4.231,-0.571,4.037
+"lead | income and canopy, mean minus income or canopy | low-income, hot 2018-2020",0.516,-1.520,2.618,-1.688,3.404
+"lead | income and canopy, mean minus income or canopy | all low-income",0.319,-1.586,2.072,-1.334,2.227
+"lead | income and canopy, mean minus income and heat 2018-2020, mean | low-income, hot 2024-2026",1.397,-1.417,4.370,-1.714,4.696
+"lead | income and canopy, mean minus income and heat 2018-2020, mean | low-income, hot 2018-2020",-3.836,-6.263,-1.533,-7.349,-1.057
+"lead | income and canopy, mean minus income and heat 2018-2020, mean | all low-income",-0.407,-2.476,1.760,-2.762,2.063
+"lead | income and canopy, mean minus income and heat 2024-2026, mean | low-income, hot 2024-2026",-1.749,-3.897,0.361,-4.732,0.685
+"lead | income and canopy, mean minus income and heat 2024-2026, mean | low-income, hot 2018-2020",-0.462,-2.639,1.513,-2.857,2.299
+"lead | income and canopy, mean minus income and heat 2024-2026, mean | all low-income",-0.893,-2.746,1.098,-2.880,1.082
+"lead | income minus map of 2021 | low-income, hot 2024-2026",12.206,7.864,16.742,5.662,19.778
+"lead | income minus map of 2021 | low-income, hot 2018-2020",9.506,5.671,13.526,4.972,14.319
+lead | income minus map of 2021 | all low-income,6.333,3.576,9.107,2.380,10.771
+"lead | canopy minus map of 2021 | low-income, hot 2024-2026",13.187,7.663,18.842,7.099,19.610
+"lead | canopy minus map of 2021 | low-income, hot 2018-2020",8.901,4.258,13.595,4.042,14.485
+lead | canopy minus map of 2021 | all low-income,-1.111,-4.754,2.406,-5.883,3.257
+"lead | income and heat 2018-2020, mean minus map of 2021 | low-income, hot 2024-2026",16.872,11.839,22.305,10.114,23.936
+"lead | income and heat 2018-2020, mean minus map of 2021 | low-income, hot 2018-2020",17.115,12.904,21.380,11.622,24.403
+"lead | income and heat 2018-2020, mean minus map of 2021 | all low-income",4.423,1.385,7.348,-0.236,9.398
+"lead | income or canopy minus map of 2021 | low-income, hot 2024-2026",16.534,11.964,21.401,10.430,23.189
+"lead | income or canopy minus map of 2021 | low-income, hot 2018-2020",12.764,9.131,16.750,8.275,18.159
+lead | income or canopy minus map of 2021 | all low-income,3.697,0.615,6.738,-0.730,8.295
+"lead | income and canopy, mean minus map of 2021 | low-income, hot 2024-2026",18.270,13.578,23.171,11.377,25.702
+"lead | income and canopy, mean minus map of 2021 | low-income, hot 2018-2020",13.279,9.237,17.340,9.068,18.881
+"lead | income and canopy, mean minus map of 2021 | all low-income",4.017,0.863,7.047,-0.453,8.424
+"lead | income, canopy and unemployment, mean minus income and canopy, mean | low-income, hot 2024-2026",-4.655,-7.572,-1.721,-8.017,-2.012
+"lead | income, canopy and unemployment, mean minus income and canopy, mean | low-income, hot 2018-2020",-3.616,-6.357,-1.066,-6.992,-1.193
+"lead | income, canopy and unemployment, mean minus income and canopy, mean | all low-income",0.267,-1.693,2.411,-1.752,2.209

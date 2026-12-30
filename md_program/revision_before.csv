@@ -1,0 +1,22 @@
+name,estimate,lo,hi,lo_blocks,hi_blocks
+"reach of the 2021 map | low-income, hot in county",74.125,,,,
+"reach of income and canopy | low-income, hot in county",88.443,,,,
+"income and canopy minus map | low-income, hot in county",14.318,10.700,18.157,9.170,21.021
+"income and canopy minus income | low-income, hot in county",5.258,3.149,7.597,2.337,9.266
+"reach of the 2021 map | low-income, hot in State, absolute",82.571,,,,
+"reach of income and canopy | low-income, hot in State, absolute",93.436,,,,
+"income and canopy minus map | low-income, hot in State, absolute",10.865,7.786,14.029,6.155,17.779
+"income and canopy minus income | low-income, hot in State, absolute",3.431,1.422,5.393,1.355,6.491
+"reach of the 2021 map | low-income, hot in urban area",80.964,,,,
+"reach of income and canopy | low-income, hot in urban area",92.451,,,,
+"income and canopy minus map | low-income, hot in urban area",11.487,8.556,14.475,6.550,18.345
+"income and canopy minus income | low-income, hot in urban area",4.060,2.354,5.908,1.985,7.434
+income and canopy minus map | all low-income,2.570,-0.387,5.507,-1.741,6.979
+"income and canopy minus map | all, hot in county",18.406,14.005,22.798,12.521,24.802
+"paper's version (2026 canopy) minus map | low-income 2019, hot 2018-2020 in county",12.097,8.337,15.947,7.468,18.184
+"paper's version (2026 canopy) minus map | low-income as in paper, hot in State, absolute",9.792,6.039,13.546,5.084,16.050
+"mean surface temperature 2018-2020, C | redlining only",41.975,,,,
+"mean surface temperature 2018-2020, C | redlining and another",42.011,,,,
+"mean surface temperature 2018-2020, C | other tests, Baltimore City",39.189,,,,
+"mean surface temperature 2018-2020, C | other tests, elsewhere",37.095,,,,
+"mean surface temperature 2018-2020, C | all residents",36.683,,,,
