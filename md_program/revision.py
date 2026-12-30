@@ -92,6 +92,9 @@ def before():
     """Part B: nothing later than 2020."""
     h = {"hot in county": hot("lst", "county"), "hot in State, absolute": hot("lst", "all"), "hot in urban area": hot("lst", "ua")}
     m, s = keep(R["income"] + R["tcc"])[u], keep(R["income"])[u]
+    for x1, x2 in (("canopy", "tcc"), ("heat", "lst")):
+        put(f"rank correlation in counties, block groups | {x1} and {x2}", rank(d, x1).reindex(d.index).corr(rank(d, x2).reindex(d.index)))
+        put(f"rank correlation in counties, tracts | {x1} and {x2}", np.corrcoef(R[x1], R[x2])[0, 1])
     print("rank correlation in counties: canopy and NLCD", round(np.corrcoef(R["canopy"], R["tcc"])[0, 1], 3), "| heat and Landsat", round(np.corrcoef(R["heat"], R["lst"])[0, 1], 3))
     k = d.lst.notna()
     for ua, i in d[k].groupby("ua").groups.items():
@@ -149,12 +152,12 @@ def choice():
     pe, A = agg(P * E), {k: (agg(v), agg(v * E)) for k, v in G.items()}
     res = {(a, k): [] for a in ("income error only", "income error and tracts", "income error and 10 km blocks") for k in G}
     same = np.zeros(nt)
-    base = keep(ranks(np.where(np.isnan(i0), np.nanmedian(i0), i0), q) + R["canopy"])
+    base = keep(R["income"] + R["canopy"])
     for j in range(n):
         v = i0 + rng.standard_normal(nt) * se
         v = np.where(np.isnan(v), np.nanmedian(i0), v)
         for a, wt in (("income error only", np.ones(nt)), ("income error and tracts", CT[j]), ("income error and 10 km blocks", CB[j])):
-            m = keep(ranks(v, q * wt) + ranks(T.canopy.to_numpy(), q * wt), np.bincount(cty, pe * wt, cty.max() + 1), q * wt) * (wt > 0)
+            m = keep(np.where(np.isnan(i0), R["poor"], ranks(v, q * wt)) + ranks(T.canopy.to_numpy(), q * wt), np.bincount(cty, pe * wt, cty.max() + 1), q * wt) * (wt > 0)
             if a == "income error only":
                 same += m
             for k, (x1, x0) in A.items():

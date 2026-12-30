@@ -27,7 +27,7 @@ Table~1 of the article gives the year of each measure. This section adds what is
 
 \textbf{Absolute surface temperature, 2018--2020} \citep{landsat}. All 141 Landsat~8 Collection 2 Level 2 scenes of Tier 1 over urban Maryland in June to August of 2018, 2019 and 2020 with less than 60\% cloud. Pixels flagged as fill, cloud, dilated cloud, cirrus, cloud shadow or snow were removed, as were values outside 0 to 75~$^\circ$C. We read the scenes at 60~m, took the median of each pixel over scenes, and averaged pixels within block groups. The median pixel had 8 clear scenes and 90\% had between 5 and 21. The mean over urban residents is 36.7~$^\circ$C. The quarter of residents with the highest values starts at 38.7~$^\circ$C.
 
-\textbf{Canopy, 2019} \citep{nlcd}. National Land Cover Database tree canopy cover, 30~m, version 2021-4, averaged within block groups. Its rank correlation with the canopy of Tree Equity Score within counties is 0.67.
+\textbf{Canopy, 2019} \citep{nlcd}. National Land Cover Database tree canopy cover, 30~m, version 2021-4, averaged within block groups. Its rank correlation with the canopy of Tree Equity Score within counties is 0.41 for block groups and 0.67 for tracts, the unit of the rules.
 
 \textbf{Income and unemployment.} Tract estimates of the ACS for 2015--2019 (2010 tracts), with their margins of error, and for 2018--2022 (2020 tracts) for the comparison with the 2026 map and for other cities. The historical comparison counts low-income residents with tract shares of 2015--2019.
 
@@ -37,7 +37,7 @@ Table~1 of the article gives the year of each measure. This section adds what is
 
 The map in force from July 2021 to May 2024 is layer 8 of the State's map service. Applying the two numeric tests and the State's redlining flag to ACS 2015--2019 reproduces the status of 99.9\% of tracts. Partial tracts occur only through the redlining test, which makes the graded land itself eligible. In the rebuilt data the map covers 48.3\% of urban residents, 1,792 square kilometers of urban land.
 
-Housing projects appear on the map as points without a stated distance. Table~\ref{tab:share} counts land within 250 or 500 meters of a point as eligible in both the map and the rule.
+Housing projects appear on the map as points without a stated distance. Table~\ref{tab:share} counts land within 250 or 500 meters of a point as eligible in both the map and the rule. A third version counts only the residents of the projects themselves. We computed it for rankings within counties with shares free: the map then covers 48.9\% of residents and reaches 73.2\% of low-income residents of hot places, and the ranking leads by 16.7 points \ci{12.1}{21.5}.
 
 \begin{table}[ht]
 \caption{Income and canopy with every county keeping the share of residents it has on the 2021 map: difference in points, without and with land near housing projects counted as eligible. ``Hot'' is the quarter of residents with the highest relative surface temperature within the area named.}\label{tab:share}
@@ -69,7 +69,7 @@ Low-income, Baltimore City & 1.7 \ci{$-$2.9}{6.6} & 1.0 \ci{$-$2.1}{4.2} & 1.1 \
 
 \section{Residents, blocks and tracts}
 
-The main analysis places a block group's residents on eligible land in proportion to area. The check uses the 2020 census population of blocks: 52,346 inhabited blocks lie in the study area. A block cut by an eligibility line is divided by area, so that a small error remains along the edge of redlined land. Block groups of 2020 were given to the 2010 tract that holds most of their residents. For two block groups this differs from the match by interior point, and 99.9\% of residents live in the tract to which their block group was given. Reach and leads hardly change (Table~\ref{tab:blockpop}). For land eligible through redlining only, the number of residents rises from 40,000 to 45,400, the low-income share falls from 20.7\% to 19.6\%, trees per 1,000 residents fall from 0.50 to 0.44, and the reach that this land adds among all low-income residents goes from 0.71 to 0.76 points.
+The main analysis places a block group's residents on eligible land in proportion to area. The check uses the 2020 census population of blocks: 47,899 inhabited blocks lie in the urban study area, and their residents add up to its 5,282,354. A block cut by an eligibility line is divided by area, so that a small error remains along the edge of redlined land. Block groups of 2020 are matched to 2010 tracts by an interior point throughout. Matching by residents would move one block group, and 99.9\% of residents live in the tract that holds most of their block group. Reach and leads hardly change (Table~\ref{tab:blockpop}). For land eligible through redlining only, the number of residents rises from 40,000 to 45,400, the low-income share falls from 20.7\% to 19.6\%, trees per 1,000 residents fall from 0.50 to 0.44, and the reach that this land adds among all low-income residents goes from 0.71 to 0.76 points.
 
 \begin{table}[ht]
 \caption{Residents placed by area and by census block. Percent eligible on the 2021 map, and lead of the county-share rule in points, with 95\% intervals from draws of tracts.}\label{tab:blockpop}
@@ -80,11 +80,11 @@ The main analysis places a block group's residents on eligible land in proportio
  & \multicolumn{2}{c}{Map} & \multicolumn{2}{c}{Lead of the rule}\\
  & by area & by blocks & by area & by blocks\\
 \midrule
-Low-income, hot in county & 70.5 & 70.8 & 18.3 \ci{13.6}{23.2} & 18.2 \ci{13.4}{23.1}\\
-Low-income, hot in urban area & 77.3 & 77.6 & 14.0 \ci{9.9}{18.2} & 13.7 \ci{9.7}{18.0}\\
-Low-income, highest anomaly in State & 77.9 & 78.2 & 14.7 \ci{10.7}{18.7} & 14.6 \ci{10.7}{18.6}\\
-All low-income & 64.7 & 65.1 & 4.0 \ci{0.9}{7.0} & 4.0 \ci{0.9}{7.0}\\
-All residents, hot in county & 58.8 & 59.0 & 22.7 \ci{17.1}{27.9} & 22.8 \ci{17.4}{28.1}\\
+Low-income, hot in county & 70.5 & 70.8 & 18.3 \ci{13.6}{23.2} & 18.5 \ci{13.7}{23.4}\\
+Low-income, hot in urban area & 77.3 & 77.7 & 14.0 \ci{9.9}{18.2} & 13.9 \ci{9.9}{18.2}\\
+Low-income, highest anomaly in State & 77.9 & 78.3 & 14.7 \ci{10.7}{18.7} & 14.8 \ci{10.9}{18.8}\\
+All low-income & 64.7 & 65.5 & 4.0 \ci{0.9}{7.0} & 4.1 \ci{0.9}{7.1}\\
+All residents, hot in county & 58.8 & 59.1 & 22.7 \ci{17.1}{27.9} & 23.2 \ci{17.9}{28.5}\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -119,7 +119,7 @@ Date & Commit & Step\\
 
 \textbf{Departures in Study 2.} The planting tests, named as main results, were inconclusive and are no longer the lead. Trees and sites per resident were first analyzed on an inverse hyperbolic sine scale that the plan did not mention.
 
-\textbf{Study 3.} Both criteria were met. The plan foresaw nothing that we did not run, and gave the redlining test no part in the new places. Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests of Studies 1 and 2.
+\textbf{Study 3.} Both criteria were met. The plan gave the redlining test no part in the new places. After the results were known we corrected two errors in the code. Block groups in Connecticut had not been matched to public housing, because sources use different county codes there (the lead in hot places was 9.25 before and is 9.24 now). And the check with census blocks had included blocks outside the urban areas (18.2 before, 18.5 now). Tables~\ref{tab:p1} and \ref{tab:p2} list the main planned tests of Studies 1 and 2.
 
 \begin{table}[ht]
 \caption{Planned tests, Maryland. The inverse hyperbolic sine is close to a logarithm but allows zero. Rules in the lower part choose block groups; the group reached is low-income residents of the least shaded or hottest quarter.}\label{tab:p1}
@@ -190,7 +190,7 @@ The same with tracts: Maryland's tests & 13.5, 0.3, 19.4 points & two of three\\
 
 \textbf{Estimation.} Local linear regression with a triangular kernel; bandwidth $h$ chosen to minimize the mean squared error, separately for each outcome and sample, the same on both sides; bias bandwidth $1.5h$; robust bias-corrected intervals \citep{rdrobust}. The density test is that of \citet{rddensity}.
 
-\textbf{Results.} Table~\ref{tab:rd} and Fig.~\ref{fig:rd}. No planned outcome changes clearly, in either sample or pooled. The density of tracts does not jump. But two traits that eligibility cannot have changed do differ at the unemployment threshold and in the pooled sample: tracts just above have fewer low-income residents and are less dense; at the unemployment threshold they are also slightly cooler. The design therefore does not cleanly isolate eligibility, and with 92 eligible tracts in the income sample it has little power. We draw no conclusion from it.
+\textbf{Results.} Table~\ref{tab:rd} and Fig.~\ref{fig:rd}. No planned outcome changes clearly at the chosen bandwidth, in either sample or pooled. At twice the bandwidth the interval for any planting in the pooled sample excludes zero. The density of tracts does not jump. But two traits that eligibility cannot have changed do differ at the unemployment threshold and in the pooled sample: tracts just above have fewer low-income residents and are less dense; at the unemployment threshold they are also slightly cooler. The design therefore does not cleanly isolate eligibility, and with 92 eligible tracts in the income sample it has little power. We draw no conclusion from it.
 
 {\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{longtable}{@{}lcccc@{}}
@@ -318,10 +318,10 @@ Units drawn & 1,270 & 391 & 165 & 72\\
  & Income error & Income error & Income error\\
  & only & and tracts & and 10 km blocks\\
 \midrule
-Low-income, hot in county & 17.8 \ci{16.8}{18.6} & 17.0 \ci{12.9}{21.2} & 16.9 \ci{10.9}{23.1}\\
+Low-income, hot in county & 17.8 \ci{16.8}{18.7} & 17.0 \ci{12.9}{21.2} & 16.9 \ci{10.9}{23.1}\\
 Low-income, hot in urban area & 13.7 \ci{12.8}{14.5} & 13.3 \ci{9.7}{17.0} & 13.5 \ci{7.5}{20.4}\\
 Low-income, highest anomaly in State & 14.3 \ci{13.5}{15.2} & 13.7 \ci{10.1}{17.5} & 14.3 \ci{8.1}{21.9}\\
-All low-income & 3.7 \ci{3.3}{4.2} & 3.6 \ci{2.0}{5.1} & 3.5 \ci{1.8}{5.4}\\
+All low-income & 3.8 \ci{3.3}{4.2} & 3.6 \ci{2.0}{5.2} & 3.5 \ci{1.8}{5.4}\\
 All residents, hot in county & 22.1 \ci{21.1}{23.2} & 21.1 \ci{16.9}{25.3} & 20.7 \ci{14.8}{27.1}\\
 \bottomrule
 \end{tabular}
@@ -398,7 +398,7 @@ Trees, within the other counties & 0.80 \ci{0.33}{1.47} & \\
 
 \section{Single urban areas}
 
-\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 601 areas. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 97\% of the 62 larger ones.
+\textbf{New areas (Study 3).} Figure~\ref{fig:new} shows the lead of the frozen rule in each of the 601 areas. The rule was behind by more than 5 points in 11\% of areas and ahead by more than 5 in 45\%. By residents in the data, it was ahead in 37\% of the 283 areas with fewer than 50,000, 69\% of the 147 with 50,000 to 100,000, 86\% of the 109 with 100,000 to 250,000, and 98\% of the 62 larger ones.
 
 \begin{figure}[ht]
 \includegraphics[width=\textwidth]{newareas}
@@ -524,10 +524,10 @@ Income and canopy & 13.8 \ci{12.6}{15.1} & 31.5 \ci{30.2}{32.8} & 42.2 \ci{38.9}
 & \sum_i P_i \max(x_i^0-x_i,0)\le D,\qquad 0\le x_i\le 1,
 \end{aligned}
 \end{equation*}
-where $B_k$ is the number of eligible residents of county $k$ on the map. Block groups of a tract are treated alike within its eligible and its other land, so that the choice remains one of tracts. As totals are fixed, the residents who gain equal those who lose, and total turnover is twice $D$. A variant adds $\sum_i L_i x_i \ge \sum_i L_i x_i^0$, with $L_i$ the low-income residents. Table~\ref{tab:turn} gives both, and the exchanges by rank. Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
+where $B_k$ is the number of eligible residents of county $k$ on the map. Block groups of a tract are treated alike within its eligible and its other land, so that the choice remains one of tracts. As totals are fixed, the residents who gain equal those who lose, and total turnover is twice $D$. A variant adds $\sum_i L_i x_i \ge \sum_i L_i x_i^0$, with $L_i$ the low-income residents. Table~\ref{tab:turn} gives both, and the exchanges by rank. For these, let $z_j$ be the mean of tract $j$'s ranks for low income and low canopy within its county (low values are needier). In each county the eligible tract with the highest $z$ and the tract with the lowest $z$ that is not yet eligible exchange as many residents as the smaller of the two holds, and this repeats as long as the difference in $z$ exceeds the set gap. Letting tracts under the State's income line keep their eligibility changes little: 106,000 low-income residents would still lose eligibility in the full exchange, because most of those who lose live in tracts above the line.
 
 \begin{table}[ht]
-\caption{Gain and disruption, every county keeping its share. Left column: limit on the residents who lose eligibility (benchmark) or smallest gap in mean rank (exchanges). Residents in percent of all, reach in percent, low-income residents in thousands. The map reaches 70.5\% and 64.7\%.}\label{tab:turn}
+\caption{Gain and disruption, every county keeping its share. Left column: limit on the residents who lose eligibility (benchmark) or smallest gap in mean rank (exchanges). Residents in percent of all, reach in percent, low-income residents in thousands. The map reaches 70.5\% and 64.7\%. For the benchmark only the reach in hot places is unique; other choices with the same reach can differ in the last three columns.}\label{tab:turn}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}lccccc@{}}

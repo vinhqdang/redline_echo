@@ -1,68 +1,68 @@
 areas,group,way,estimate,lo,hi
-new areas,size,Maryland's tests,54.751,,
-new areas,"low-income, hottest quarter",Maryland's tests,76.072,73.828,78.325
-new areas,"low-income, hottest quarter",equal weight minus Maryland's tests,9.249,7.872,10.689
+new areas,size,Maryland's tests,54.778,,
+new areas,"low-income, hottest quarter",Maryland's tests,76.089,73.848,78.345
+new areas,"low-income, hottest quarter",equal weight minus Maryland's tests,9.240,7.866,10.690
 new areas,"low-income, hottest quarter","equal weight minus Maryland's tests, median and quartiles of areas",3.069,0.000,13.903
-new areas,"low-income, hottest quarter","equal weight minus Maryland's tests, areas ahead, %",59.900,,
-new areas,"low-income, hottest quarter","equal weight minus Maryland's tests, areas behind, %",19.135,,
-new areas,"low-income, hottest quarter",Tree Equity Score,82.014,80.059,84.013
-new areas,"low-income, hottest quarter",equal weight minus Tree Equity Score,3.307,2.320,4.264
+new areas,"low-income, hottest quarter","equal weight minus Maryland's tests, areas ahead, %",60.067,,
+new areas,"low-income, hottest quarter","equal weight minus Maryland's tests, areas behind, %",18.968,,
+new areas,"low-income, hottest quarter",Tree Equity Score,82.027,80.062,84.026
+new areas,"low-income, hottest quarter",equal weight minus Tree Equity Score,3.303,2.319,4.266
 new areas,"low-income, hottest quarter","equal weight minus Tree Equity Score, median and quartiles of areas",0.000,-0.989,5.807
 new areas,"low-income, hottest quarter","equal weight minus Tree Equity Score, areas ahead, %",40.599,,
 new areas,"low-income, hottest quarter","equal weight minus Tree Equity Score, areas behind, %",31.281,,
-new areas,"low-income, hottest quarter",low canopy,81.729,79.839,83.679
-new areas,"low-income, hottest quarter",equal weight minus low canopy,3.592,2.604,4.585
-new areas,"low-income, hottest quarter","equal weight minus low canopy, median and quartiles of areas",0.000,-0.868,5.679
+new areas,"low-income, hottest quarter",low canopy,81.737,79.847,83.691
+new areas,"low-income, hottest quarter",equal weight minus low canopy,3.592,2.602,4.586
+new areas,"low-income, hottest quarter","equal weight minus low canopy, median and quartiles of areas",0.000,-0.849,5.743
 new areas,"low-income, hottest quarter","equal weight minus low canopy, areas ahead, %",42.263,,
 new areas,"low-income, hottest quarter","equal weight minus low canopy, areas behind, %",29.617,,
-new areas,"low-income, hottest quarter",low income,80.651,78.931,82.439
-new areas,"low-income, hottest quarter",equal weight minus low income,4.670,3.755,5.646
+new areas,"low-income, hottest quarter",low income,80.659,78.936,82.450
+new areas,"low-income, hottest quarter",equal weight minus low income,4.670,3.756,5.650
 new areas,"low-income, hottest quarter","equal weight minus low income, median and quartiles of areas",0.539,0.000,7.999
 new areas,"low-income, hottest quarter","equal weight minus low income, areas ahead, %",52.246,,
 new areas,"low-income, hottest quarter","equal weight minus low income, areas behind, %",22.962,,
-new areas,"low-income, hottest quarter",equal weight,85.321,83.844,86.846
-new areas,all low-income,Maryland's tests,69.350,67.548,71.284
-new areas,all low-income,equal weight minus Maryland's tests,0.268,-0.083,0.584
-new areas,all low-income,"equal weight minus Maryland's tests, median and quartiles of areas",0.000,-2.328,1.868
+new areas,"low-income, hottest quarter",equal weight,85.329,83.852,86.856
+new areas,all low-income,Maryland's tests,69.371,67.558,71.313
+new areas,all low-income,equal weight minus Maryland's tests,0.264,-0.086,0.580
+new areas,all low-income,"equal weight minus Maryland's tests, median and quartiles of areas",0.000,-2.328,1.862
 new areas,all low-income,"equal weight minus Maryland's tests, areas ahead, %",44.260,,
 new areas,all low-income,"equal weight minus Maryland's tests, areas behind, %",48.087,,
-new areas,all low-income,Tree Equity Score,66.092,64.273,67.982
-new areas,all low-income,equal weight minus Tree Equity Score,3.527,3.052,4.027
+new areas,all low-income,Tree Equity Score,66.108,64.277,68.005
+new areas,all low-income,equal weight minus Tree Equity Score,3.526,3.051,4.030
 new areas,all low-income,"equal weight minus Tree Equity Score, median and quartiles of areas",2.168,0.000,5.302
 new areas,all low-income,"equal weight minus Tree Equity Score, areas ahead, %",69.551,,
 new areas,all low-income,"equal weight minus Tree Equity Score, areas behind, %",19.135,,
-new areas,all low-income,low canopy,63.549,61.696,65.487
-new areas,all low-income,equal weight minus low canopy,6.069,5.633,6.526
-new areas,all low-income,"equal weight minus low canopy, median and quartiles of areas",4.394,1.213,8.129
+new areas,all low-income,low canopy,63.568,61.716,65.505
+new areas,all low-income,equal weight minus low canopy,6.067,5.629,6.525
+new areas,all low-income,"equal weight minus low canopy, median and quartiles of areas",4.446,1.213,8.129
 new areas,all low-income,"equal weight minus low canopy, areas ahead, %",84.692,,
 new areas,all low-income,"equal weight minus low canopy, areas behind, %",4.825,,
-new areas,all low-income,low income,72.206,70.534,73.954
-new areas,all low-income,equal weight minus low income,-2.587,-2.850,-2.335
-new areas,all low-income,"equal weight minus low income, median and quartiles of areas",-1.715,-4.009,0.000
+new areas,all low-income,low income,72.223,70.552,73.968
+new areas,all low-income,equal weight minus low income,-2.588,-2.851,-2.337
+new areas,all low-income,"equal weight minus low income, median and quartiles of areas",-1.714,-4.009,0.000
 new areas,all low-income,"equal weight minus low income, areas ahead, %",16.639,,
 new areas,all low-income,"equal weight minus low income, areas behind, %",73.544,,
-new areas,all low-income,equal weight,69.618,67.915,71.414
-new areas,"all, hottest quarter",Maryland's tests,63.621,60.692,66.559
-new areas,"all, hottest quarter",equal weight minus Maryland's tests,13.104,11.509,14.707
+new areas,all low-income,equal weight,69.635,67.930,71.435
+new areas,"all, hottest quarter",Maryland's tests,63.645,60.702,66.576
+new areas,"all, hottest quarter",equal weight minus Maryland's tests,13.093,11.497,14.699
 new areas,"all, hottest quarter","equal weight minus Maryland's tests, median and quartiles of areas",5.823,0.000,17.724
 new areas,"all, hottest quarter","equal weight minus Maryland's tests, areas ahead, %",61.398,,
 new areas,"all, hottest quarter","equal weight minus Maryland's tests, areas behind, %",17.804,,
-new areas,"all, hottest quarter",Tree Equity Score,75.536,73.291,78.036
-new areas,"all, hottest quarter",equal weight minus Tree Equity Score,1.189,-0.094,2.411
-new areas,"all, hottest quarter","equal weight minus Tree Equity Score, median and quartiles of areas",0.000,-2.661,5.096
+new areas,"all, hottest quarter",Tree Equity Score,75.553,73.307,78.051
+new areas,"all, hottest quarter",equal weight minus Tree Equity Score,1.185,-0.094,2.407
+new areas,"all, hottest quarter","equal weight minus Tree Equity Score, median and quartiles of areas",0.000,-2.661,4.947
 new areas,"all, hottest quarter","equal weight minus Tree Equity Score, areas ahead, %",37.770,,
 new areas,"all, hottest quarter","equal weight minus Tree Equity Score, areas behind, %",34.276,,
-new areas,"all, hottest quarter",low canopy,77.267,75.270,79.437
-new areas,"all, hottest quarter",equal weight minus low canopy,-0.542,-1.748,0.612
-new areas,"all, hottest quarter","equal weight minus low canopy, median and quartiles of areas",0.000,-3.894,3.101
-new areas,"all, hottest quarter","equal weight minus low canopy, areas ahead, %",34.110,,
-new areas,"all, hottest quarter","equal weight minus low canopy, areas behind, %",37.937,,
-new areas,"all, hottest quarter",low income,67.428,64.907,70.039
-new areas,"all, hottest quarter",equal weight minus low income,9.297,8.074,10.523
+new areas,"all, hottest quarter",low canopy,77.286,75.286,79.453
+new areas,"all, hottest quarter",equal weight minus low canopy,-0.548,-1.752,0.607
+new areas,"all, hottest quarter","equal weight minus low canopy, median and quartiles of areas",0.000,-3.894,3.027
+new areas,"all, hottest quarter","equal weight minus low canopy, areas ahead, %",33.943,,
+new areas,"all, hottest quarter","equal weight minus low canopy, areas behind, %",38.103,,
+new areas,"all, hottest quarter",low income,67.451,64.926,70.050
+new areas,"all, hottest quarter",equal weight minus low income,9.288,8.069,10.516
 new areas,"all, hottest quarter","equal weight minus low income, median and quartiles of areas",2.939,0.000,12.862
 new areas,"all, hottest quarter","equal weight minus low income, areas ahead, %",57.238,,
 new areas,"all, hottest quarter","equal weight minus low income, areas behind, %",17.970,,
-new areas,"all, hottest quarter",equal weight,76.725,74.703,78.817
+new areas,"all, hottest quarter",equal weight,76.738,74.708,78.830
 51 areas used before,size,Maryland's tests,64.501,,
 51 areas used before,"low-income, hottest quarter",Maryland's tests,82.783,80.197,85.310
 51 areas used before,"low-income, hottest quarter",equal weight minus Maryland's tests,9.104,7.668,10.863

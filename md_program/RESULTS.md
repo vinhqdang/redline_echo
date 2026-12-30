@@ -73,7 +73,7 @@ shapes, the national tract gazetteer (`data/gaz_tracts.txt`), and for the new ar
 
 | Question | Result (points, 95% interval) |
 |---|---|
-| 601 urban areas not used before, low-income in hot places (test) | +9.3 [7.9, 10.7]: met |
+| 601 urban areas not used before, low-income in hot places (test) | +9.2 [7.9, 10.7]: met |
 | The same, all low-income (test: not worse) | +0.3 [-0.1, 0.6]: met |
 | Areas ahead, level, behind | 60%, 21%, 19%; median lead 3.1 |
 | Maryland, nothing observed after 2020 (test) | +14.3 [10.7, 18.2]; 10 km blocks [9.2, 21.0]: met |
@@ -82,7 +82,7 @@ shapes, the national tract gazetteer (`data/gaz_tracts.txt`), and for the new ar
 | Canopy added to income | +6.1 [3.1, 9.0] in hot places, -2.3 [-4.5, 0.0] for all low-income |
 | Income and heat in place of income and canopy | no clear difference on the other heat measure |
 | Tracts chosen anew, income error, 10 km blocks | +16.9 [10.9, 23.1] |
-| Residents by census block | +18.2 [13.4, 23.1] |
+| Residents by census block | +18.5 [13.7, 23.4] |
 | Equal land in place of equal residents | +21.7 [17.1, 26.5], 55.4% of residents eligible |
 | Exchange only tracts whose mean ranks differ by over 0.20 | +15.8 [11.6, 20.1]; 8.8% of residents lose eligibility in place of 14.0% |
 | Same result of the law's numeric tests in 95% of draws of survey error | 40% of residents |

@@ -38,7 +38,9 @@ def build():
     g = gpd.read_file(f"zip://{N}bg500k.zip")[["GEOID", "geometry"]]
     h = pd.read_csv(N + "hud.csv")
     j = gpd.sjoin(gpd.GeoDataFrame(geometry=gpd.points_from_xy(h.lon, h.lat), crs=4326).to_crs(g.crs), g, predicate="within")
-    d["hud"] = d.geoid.isin(j.GEOID)
+    # Connecticut: the block group file has the old counties, the other sources the planning regions; tract and block group codes are the same
+    key = lambda x: x.where(~x.str.startswith("09"), "09000" + x.str[5:])
+    d["hud"] = key(d.geoid).isin(key(j.GEOID))
     # a municipality in several urban areas goes to the one with most of its residents
     d["ua"] = d.muni.map(d.groupby(["muni", "ua"])["pop"].sum().reset_index().sort_values("pop").groupby("muni").ua.last())
     return d.reset_index(drop=True)

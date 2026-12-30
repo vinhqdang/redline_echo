@@ -1,26 +1,26 @@
 name,estimate,lo,hi,lo_blocks,hi_blocks
 size of the map | by area,48.323,,,,
-size of the map | by blocks,48.742,,,,
+size of the map | by blocks,49.162,,,,
 "reach of the map | by area | low-income, hot in county",70.517,,,,
-"reach of the map | by blocks | low-income, hot in county",70.761,,,,
+"reach of the map | by blocks | low-income, hot in county",70.847,,,,
 "income and canopy minus map | by area | low-income, hot in county",18.270,13.578,23.171,11.377,25.702
-"income and canopy minus map | by blocks | low-income, hot in county",18.190,13.413,23.065,11.308,25.634
+"income and canopy minus map | by blocks | low-income, hot in county",18.487,13.717,23.391,11.568,25.942
 "reach of the map | by area | low-income, hot in urban area",77.306,,,,
-"reach of the map | by blocks | low-income, hot in urban area",77.573,,,,
+"reach of the map | by blocks | low-income, hot in urban area",77.682,,,,
 "income and canopy minus map | by area | low-income, hot in urban area",13.953,9.930,18.249,7.258,22.924
-"income and canopy minus map | by blocks | low-income, hot in urban area",13.698,9.683,17.974,7.140,22.609
+"income and canopy minus map | by blocks | low-income, hot in urban area",13.912,9.888,18.186,7.365,22.967
 "reach of the map | by area | low-income, hot in State",77.907,,,,
-"reach of the map | by blocks | low-income, hot in State",78.198,,,,
+"reach of the map | by blocks | low-income, hot in State",78.261,,,,
 "income and canopy minus map | by area | low-income, hot in State",14.662,10.695,18.694,8.190,23.802
-"income and canopy minus map | by blocks | low-income, hot in State",14.610,10.681,18.638,8.178,23.783
+"income and canopy minus map | by blocks | low-income, hot in State",14.832,10.945,18.772,8.343,24.137
 reach of the map | by area | all low-income,64.669,,,,
-reach of the map | by blocks | all low-income,65.132,,,,
+reach of the map | by blocks | all low-income,65.531,,,,
 income and canopy minus map | by area | all low-income,4.017,0.863,7.047,-0.453,8.424
-income and canopy minus map | by blocks | all low-income,4.043,0.894,7.019,-0.303,8.214
+income and canopy minus map | by blocks | all low-income,4.060,0.870,7.054,-0.278,8.253
 "reach of the map | by area | all, hot in county",58.810,,,,
-"reach of the map | by blocks | all, hot in county",59.028,,,,
+"reach of the map | by blocks | all, hot in county",59.117,,,,
 "income and canopy minus map | by area | all, hot in county",22.667,17.150,27.950,15.478,30.057
-"income and canopy minus map | by blocks | all, hot in county",22.809,17.382,28.107,15.611,30.233
+"income and canopy minus map | by blocks | all, hot in county",23.180,17.860,28.470,15.997,30.521
 "redlining only | area | residents, thousand",39.989,,,,
 "redlining only | area | low-income, %",20.667,,,,
 "redlining only | area | people of color, %",35.705,,,,
@@ -79,13 +79,13 @@ redlining and another | blocks | tract median income,36633.445,,,,
 "other, Baltimore City | blocks | surface temperature 2018-2020, C",39.154,,,,
 "other, Baltimore City | blocks | tract median income",46696.900,,,,
 "other, Baltimore City | blocks | program trees per 1,000 residents",8.623,,,,
-"other, elsewhere | blocks | residents, thousand",2054.301,,,,
-"other, elsewhere | blocks | low-income, %",27.008,,,,
-"other, elsewhere | blocks | people of color, %",65.300,,,,
-"other, elsewhere | blocks | canopy, %",37.140,,,,
-"other, elsewhere | blocks | heat",2.577,,,,
-"other, elsewhere | blocks | surface temperature 2018-2020, C",37.101,,,,
-"other, elsewhere | blocks | tract median income",76612.749,,,,
-"other, elsewhere | blocks | program trees per 1,000 residents",7.299,,,,
+"other, elsewhere | blocks | residents, thousand",2076.482,,,,
+"other, elsewhere | blocks | low-income, %",26.945,,,,
+"other, elsewhere | blocks | people of color, %",64.887,,,,
+"other, elsewhere | blocks | canopy, %",37.212,,,,
+"other, elsewhere | blocks | heat",2.532,,,,
+"other, elsewhere | blocks | surface temperature 2018-2020, C",37.078,,,,
+"other, elsewhere | blocks | tract median income",76662.477,,,,
+"other, elsewhere | blocks | program trees per 1,000 residents",7.221,,,,
 "added by redlining | blocks | low-income, hot in county",1.808,,,,
 added by redlining | blocks | all low-income,0.758,,,,

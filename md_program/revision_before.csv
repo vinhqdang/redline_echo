@@ -1,4 +1,8 @@
 name,estimate,lo,hi,lo_blocks,hi_blocks
+"rank correlation in counties, block groups | canopy and tcc",0.415,,,,
+"rank correlation in counties, tracts | canopy and tcc",0.673,,,,
+"rank correlation in counties, block groups | heat and lst",0.454,,,,
+"rank correlation in counties, tracts | heat and lst",0.698,,,,
 "reach of the 2021 map | low-income, hot in county",74.125,,,,
 "reach of income and canopy | low-income, hot in county",88.443,,,,
 "income and canopy minus map | low-income, hot in county",14.318,10.700,18.157,9.170,21.021

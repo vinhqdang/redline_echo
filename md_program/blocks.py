@@ -6,10 +6,10 @@ import pandas as pd
 
 from build import CRS, parts
 
-b = gpd.read_file("zip://data/md_program/blocks20.zip", columns=["GEOID20", "POP20", "ALAND20"])
+b = gpd.read_file("zip://data/md_program/blocks20.zip", columns=["GEOID20", "POP20", "ALAND20", "UR20"])
 d = pd.read_csv("md_program/blockgroups.csv", dtype={"geoid": str, "tract10": str})
 b["bg"] = b.GEOID20.str[:12]
-b = b[b.bg.isin(d.geoid) & (b.POP20 > 0)].to_crs(CRS).reset_index(drop=True)
+b = b[b.bg.isin(d.geoid) & (b.POP20 > 0) & (b.UR20 == "U")].to_crs(CRS).reset_index(drop=True)
 m = gpd.read_file("data/md_program/map2021.geojson").to_crs(CRS)
 red = m.Qualifying.str.contains("Redlined")
 both = m[red & m.Qualifying.ne("Redlined")]
