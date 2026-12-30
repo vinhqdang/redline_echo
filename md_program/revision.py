@@ -29,14 +29,19 @@ def acs(t, c):
 
 pov = acs("c17002", ["C17002_E001", "C17002_E008"])
 li19 = (1 - pov.C17002_E008 / pov.C17002_E001.where(pov.C17002_E001 > 0)).reindex(d.tract10).fillna(0).to_numpy()
+d["li19"] = li19
 inc = acs("b19013", ["B19013_E001", "B19013_M001"]).reindex(un)
 lab = acs("b23025", ["B23025_E003", "B23025_M003", "B23025_E005", "B23025_M005"]).reindex(un)
 w = lambda c: ((d[c] * P).groupby(u).sum() / pd.Series(P).where(d[c].notna()).groupby(u).sum()).to_numpy()
 T = pd.DataFrame({"county": d.groupby(u).county.first(), "pop": agg(P), "poor": -w("lowinc"), "income": inc.B19013_E001.where(inc.B19013_E001 > 0).to_numpy(),
                   "unemp": -(100 * lab.B23025_E005 / lab.B23025_E003.where(lab.B23025_E003 > 0)).to_numpy(), "canopy": w("canopy"), "tcc": w("tcc"), "heat": -w("heat"), "lst": -w("lst"), "tes": w("tes")})
+T["poor19"] = -w("li19")
 q, tie, cty = T["pop"].to_numpy(), np.random.default_rng(3).random(nt), pd.factorize(T.county)[0]
 R = {c: rank(T, c).reindex(T.index).to_numpy() for c in T.columns.drop(["county", "pop"])}
-R["income"] = np.where(np.isnan(R["income"]), R["poor"], R["income"])
+# tracts without a 2015-2019 median income: the main analysis uses 2020-2024 low income (poor); before() uses 2015-2019 low income (poor19)
+miss = np.isnan(R["income"])
+inc19 = np.where(miss, R["poor19"], R["income"])
+R["income"] = np.where(miss, R["poor"], R["income"])
 R["unemp"] = np.where(np.isnan(R["unemp"]), 1, R["unemp"])
 
 
@@ -91,7 +96,9 @@ EQ = keep(R["income"] + R["canopy"])[u]
 def before():
     """Part B: nothing later than 2020."""
     h = {"hot in county": hot("lst", "county"), "hot in State, absolute": hot("lst", "all"), "hot in urban area": hot("lst", "ua")}
-    m, s = keep(R["income"] + R["tcc"])[u], keep(R["income"])[u]
+    k_old, k_m, k_s = keep(R["income"] + R["tcc"]), keep(inc19 + R["tcc"]), keep(inc19)
+    print("tracts without a 2015-2019 income", int(miss.sum()), "of", nt, "| residents, thousand", round(q[miss].sum() / 1e3, 1), "| eligible residents changed, thousand: income and canopy", round((np.abs(k_m - k_old) * q).sum() / 1e3, 2), "income", round((np.abs(k_s - keep(R["income"])) * q).sum() / 1e3, 2))
+    m, s = k_m[u], k_s[u]
     for x1, x2 in (("canopy", "tcc"), ("heat", "lst")):
         put(f"rank correlation in counties, block groups | {x1} and {x2}", rank(d, x1).reindex(d.index).corr(rank(d, x2).reindex(d.index)))
         put(f"rank correlation in counties, tracts | {x1} and {x2}", np.corrcoef(R[x1], R[x2])[0, 1])
@@ -109,6 +116,9 @@ def before():
         lead(f"income and canopy minus map | low-income, {n}", m, E, v)
         lead(f"income and canopy minus income | low-income, {n}", m, s, v)
     lead("income and canopy minus map | all low-income", m, E, P * li19)
+    ok = (~miss)[u]  # the same leads with the tracts lacking a 2015-2019 income left out of outcome and map comparison
+    lead("income and canopy minus map | low-income, hot in county, without tracts lacking an income", m, E, P * li19 * h["hot in county"] * ok)
+    lead("income and canopy minus map | all low-income, without tracts lacking an income", m, E, P * li19 * ok)
     lead("income and canopy minus map | all, hot in county", m, E, P * h["hot in county"])
     lead("paper's version (2026 canopy) minus map | low-income 2019, hot 2018-2020 in county", EQ, E, P * li19 * h["hot in county"])
     lead("paper's version (2026 canopy) minus map | low-income as in paper, hot in State, absolute", EQ, E, P * li * h["hot in State, absolute"])
@@ -237,15 +247,30 @@ def turnover():
         put(f"{name} | reach, all low-income", reach(E, L) + 100 * (up @ la - dn @ lr) / L.sum())
         put(f"{name} | low-income residents who lose, thousand", dn @ lr / 1e3)
         put(f"{name} | low-income residents who gain, thousand", up @ la / 1e3)
+
+    def lp(c, A, b):
+        s = linprog(c, A_ub=np.array(A), b_ub=np.array(b), A_eq=K, b_eq=np.zeros(n), bounds=list(zip(np.zeros(2 * nt), np.r_[a, r])), method="highs")
+        assert s.status == 0, s.message
+        return s
     for D in (1, 2, 3, 4, 5, 7.5, 10, 12.5, 15, 20, 100):
         for tag, extra in (("best possible", False), ("best possible, no net loss of low-income residents", True)):
             A, b = [np.r_[np.zeros(nt), np.ones(nt)]], [D / 100 * N]
             if extra:
                 A, b = A + [np.r_[-la, lr]], b + [0]
-            s = linprog(np.r_[-ga, gr], A_ub=np.array(A), b_ub=b, A_eq=K, b_eq=np.zeros(n), bounds=list(zip(np.zeros(2 * nt), np.r_[a, r])), method="highs")
+            gain = np.r_[ga, -gr]  # reach gain in low-income residents of hot places, as a function of (up, dn)
+            # (i) the highest reach
+            V = -lp(-gain, A, b).fun
+            # (ii) the fewest residents who lose, for that reach
+            A2, b2 = A + [-gain], b + [-V * (1 - 1e-7)]
+            L2 = lp(np.r_[np.zeros(nt), np.ones(nt)], A2, b2)
+            # (iii) the highest reach among all low-income residents, for that reach and that loss
+            A3, b3 = A2 + [np.r_[np.zeros(nt), np.ones(nt)]], b2 + [L2.fun * (1 + 1e-7)]
+            s = lp(-np.r_[la, -lr], A3, b3)
+            assert gain @ s.x >= V * (1 - 1e-6) - 1e-9
             report(f"{tag} | limit {D}%", s.x[:nt], s.x[nt:])
+            put(f"{tag} | limit {D}% | fewest residents who lose for the highest reach, %", 100 * L2.fun / N)
 
-    def swap(gap, can_lose):
+    def swap(z, gap, can_lose):
         up, dn = np.zeros(nt), np.zeros(nt)
         for c in range(n):
             i = np.flatnonzero(cty == c)
@@ -261,17 +286,39 @@ def turnover():
                 x += A[I[x]] <= 1e-6
                 y += B[J[y]] <= 1e-6
         return up, dn
+
+    def expand(up, dn):
+        """Eligibility by block group after the exchange: tracts give up eligible residents (dn) and take in ineligible ones (up)."""
+        return np.where(r[u] > 0, 1 - dn[u] / np.maximum(r[u], 1e-9), 1) * E + (up[u] / np.maximum(a[u], 1e-9)) * (1 - E)
     poor = T.income.to_numpy() <= .75 * 84805
     S = {}
     for tag, ok in (("swap by rank", np.ones(nt, bool)), ("swap by rank, tracts under the income line stay", ~poor)):
         for gap in (0, .1, .2, .3, .4, .5, .6, .8, 1.):
-            S[tag, gap] = swap(gap, ok)
+            S[tag, gap] = swap(z, gap, ok)
             report(f"{tag} | gap in mean rank above {gap / 2:.2f}", *S[tag, gap])
-    for (tag, gap), (up, dn) in S.items():
-        if gap in (0, .4):
-            e = np.where(r[u] > 0, 1 - dn[u] / np.maximum(r[u], 1e-9), 1) * E + (up[u] / np.maximum(a[u], 1e-9)) * (1 - E)
+    EX = {k: expand(*x) for k, x in S.items()}
+    for (tag, gap), e in EX.items():
+        if gap in (0, .1, .2, .4, .8):
             for k, vv in G.items():
                 lead(f"{tag} | gap {gap / 2:.2f} | minus map | {k}", e, E, vv)
+        if gap:
+            for k, vv in G.items():
+                lead(f"{tag} | gap {gap / 2:.2f} | minus full exchange | {k}", e, EX[tag, 0], vv)
+    # the same exchange by rank on the data before 2021: income 2015-2019 and canopy 2019 (NLCD); eligibility starts from the 2021 map
+    zh = inc19 + R["tcc"]
+    HG = {"low-income, hot 2018-2020 in county": P * li19 * hot("lst", "county"), "all low-income, 2015-2019": P * li19}
+    EH = {}
+    for gap in (0, .1, .2, .4):
+        up, dn = swap(zh, gap, np.ones(nt, bool))
+        EH[gap] = e = expand(up, dn)
+        tag = f"swap by rank, data before 2021 | gap in mean rank above {gap / 2:.2f}"
+        put(f"{tag} | residents who lose, %", 100 * dn.sum() / N)
+        put(f"{tag} | reach, low-income in hot places, 2018-2020", reach(e, HG["low-income, hot 2018-2020 in county"]))
+        put(f"{tag} | reach, all low-income, 2015-2019", reach(e, HG["all low-income, 2015-2019"]))
+        for k, vv in HG.items():
+            lead(f"{tag} | minus map | {k}", e, E, vv)
+            if gap:
+                lead(f"{tag} | minus full exchange | {k}", e, EH[0], vv)
 
 
 def other():

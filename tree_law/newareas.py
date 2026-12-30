@@ -18,10 +18,13 @@ def build():
     d = pd.concat([pd.read_csv(zipfile.ZipFile(f).open(next(x for x in zipfile.ZipFile(f).namelist() if x.endswith(".csv"))), usecols=c, dtype={"GEOID": str}, na_values=[-9999]) for f in sorted(glob.glob(N + "tes_*.zip"))])
     d = d.rename(columns=dict(GEOID="geoid", state_abbr="st", ua_name="ua", cbg_pop="pop", treecanopy="canopy", pctpov="lowinc", temp_diff="heat"))
     d["geoid"] = d.geoid.str.zfill(12)
-    print("all", len(d), "states", d.st.nunique())
+    d["md"] = d.ua.isin(set(d.ua[d.geoid.str.startswith("24")].dropna()))
+    print("all", len(d), "states", d.st.nunique(), "| urban areas with a Maryland block group", d.ua[d.md].nunique())
     used = set(pd.read_csv("tree_law/blockgroups.csv", usecols=["ua"]).ua)
     d = d[d.ua.notna() & d.place.notna() & (d["pop"] > 0) & d.canopy.notna() & d.heat.notna() & d.lowinc.notna()]
-    d = d[~d.ua.isin(used) & ~d.ua.str.contains("Baltimore|Washington, DC")]
+    bad = d.ua.str.match(r"Baltimore, MD|Washington--Arlington, DC", na=False)
+    print("urban areas excluded by name", sorted(d.ua[bad].unique()))
+    d = d[~d.ua.isin(used) & ~bad]
     d["muni"] = d.place + ", " + d.st
 
     def acs(t, cols):
@@ -46,7 +49,14 @@ def build():
     return d.reset_index(drop=True)
 
 
-def compare(d, law, out, by):
+def mid_share(d, col):
+    """Share of the municipality's residents with a lower value, equal values sharing the middle, as rank() in md_program/analyse.py."""
+    g = d.groupby(["muni", col])["pop"].sum()
+    mid = (g.groupby(level=0).cumsum() - g / 2) / g.groupby(level=0).transform("sum")
+    return mid.reindex(pd.MultiIndex.from_frame(d[["muni", col]])).to_numpy()
+
+
+def compare(d, law, out, by, ties="code"):
     P, li = d["pop"].to_numpy(float), d.lowinc.fillna(0).to_numpy()
     v, vn = pd.factorize(d.geoid.str[:11] + d.muni)
     mean = lambda x: np.bincount(v, np.nan_to_num(x) * P) / np.maximum(np.bincount(v, P * ~np.isnan(x)), 1e-9)
@@ -54,9 +64,10 @@ def compare(d, law, out, by):
     if T.income.isna().any():  # as in transfer.py
         T["m"] = mean(-li)
         T["income"] = np.where(T.income.isna(), np.nan, T.income)
-    r = {k: cum_share(T.assign(**{k: T[k].fillna(T[k].max())}), k).to_numpy() for k in ("canopy", "tes", "income")}
+    share = (lambda X, col: cum_share(X, col).to_numpy()) if ties == "code" else mid_share
+    r = {k: share(T.assign(**{k: T[k].fillna(T[k].max())}), k) for k in ("canopy", "tes", "income")}
     if "m" in T:
-        r["income"] = np.where(T.income.isna(), cum_share(T, "m"), r["income"])
+        r["income"] = np.where(T.income.isna(), share(T, "m"), r["income"])
     p, tie = T["pop"].to_numpy(), np.random.default_rng(3).random(len(T))
     want = pd.Series(P * law).groupby(d.muni.to_numpy()).sum()
 
@@ -68,7 +79,7 @@ def compare(d, law, out, by):
         return o[v]
 
     W = {"Maryland's tests": law, "Tree Equity Score": keep(r["tes"]), "low canopy": keep(r["canopy"]), "low income": keep(r["income"]), "equal weight": keep(r["income"] + r["canopy"])}
-    hot = (cum_share(d, "heat") >= .75).to_numpy()
+    hot = share(d, "heat") >= .75
     G = {"low-income, hottest quarter": P * li * hot, "all low-income": P * li, "all, hottest quarter": P * hot}
     u, un = pd.factorize(d.ua)
     C = np.random.default_rng(4).multinomial(len(un), np.full(len(un), 1 / len(un)), 5000)
@@ -89,14 +100,61 @@ def compare(d, law, out, by):
                 out.append((by, t, f"equal weight minus {k}, median and quartiles of areas", np.median(a), *np.percentile(a, [25, 75])))
                 out.append((by, t, f"equal weight minus {k}, areas ahead, %", 100 * np.mean(a > 1e-9), np.nan, np.nan))
                 out.append((by, t, f"equal weight minus {k}, areas behind, %", 100 * np.mean(a < -1e-9), np.nan, np.nan))
+    # partial exchange as in revision.py: the worst-ranked eligible tract against the best-ranked other one, municipality by municipality
+    rg, ag, z = np.bincount(v, P * law, len(vn)), np.bincount(v, P * (1 - law), len(vn)), (r["income"] + r["canopy"]) / 2
+    munis = T.reset_index(drop=True).groupby("muni").indices
+
+    def exch(gap):
+        up, dn, A_, B_ = np.zeros(len(vn)), np.zeros(len(vn)), ag.copy(), rg.copy()
+        for g, i in munis.items():
+            I, J = i[np.lexsort((tie[i], z[i]))], i[np.lexsort((-tie[i], -z[i]))]
+            I, J = I[A_[I] > 1e-6], J[B_[J] > 1e-6]
+            x = y = 0
+            while x < len(I) and y < len(J) and z[J[y]] - z[I[x]] > gap:
+                k = min(A_[I[x]], B_[J[y]])
+                up[I[x]] += k
+                dn[J[y]] += k
+                A_[I[x]] -= k
+                B_[J[y]] -= k
+                x += int(A_[I[x]] <= 1e-6)
+                y += int(B_[J[y]] <= 1e-6)
+        f = np.where(rg[v] > 1e-9, 1 - dn[v] / np.maximum(rg[v], 1e-9), 1)
+        return f * law + up[v] / np.maximum(ag[v], 1e-9) * (1 - law)
+
+    def flows(tag, e):
+        lose, gain = law * (1 - e), (1 - law) * e
+        out.append((by, "residents who lose, %", tag, 100 * P @ lose / P.sum(), np.nan, np.nan))
+        out.append((by, "low-income residents who lose, thousand", tag, (P * li) @ lose / 1e3, np.nan, np.nan))
+        out.append((by, "low-income residents who gain, thousand", tag, (P * li) @ gain / 1e3, np.nan, np.nan))
+    e0 = W["equal weight"]
+    flows("equal weight", e0)
+    for gap in (0, .05, .1, .2, .3, .4):
+        ex, tag = exch(gap), f"exchange, gap {gap:.2f}"
+        flows(tag, ex)
+        for t, x in G.items():
+            f = lambda q: 100 * (C @ s(q * x)) / (C @ s(x))
+            out.append((by, t, tag, 100 * ex @ x / x.sum(), *np.percentile(f(ex), [2.5, 97.5])))
+            for k, m in (("Maryland's tests", law), ("full replacement", e0)):
+                out.append((by, t, f"{tag} minus {k}", 100 * (ex - m) @ x / x.sum(), *np.percentile(f(ex) - f(m), [2.5, 97.5])))
+        if gap == 0:
+            print(by, "| sanity: gap 0 and equal weight, residents who lose %", [float(round(100 * P @ (law * (1 - y_)) / P.sum(), 2)) for y_ in (ex, e0)], "reach, three groups", [[float(round(100 * y_ @ g_ / g_.sum(), 2)) for g_ in G.values()] for y_ in (ex, e0)])
     return A.assign(set=by)
 
 
 if __name__ == "__main__":
     out, d = [], build()
-    law = ((d.inc_ratio <= .75) | (d.unemp_ratio > 1) | d.hud).to_numpy(float)
-    A = [compare(d, law, out, "new areas")]
+    law = lambda x: ((x.inc_ratio <= .75) | (x.unemp_ratio > 1) | x.hud).to_numpy(float)
+    A = [compare(d, law(d), out, "new areas"), compare(d, law(d), out, "new areas, tied values share a rank", ties="mid")]
     print("block groups with a HOLC grade", round(100 * d.holc_grade.notna().mean(), 1), "%")
+    # the planned sample against Maryland's block groups; the strict sample must have none of them
+    ma = pd.read_csv("md_program/blockgroups.csv", usecols=["geoid", "ua"], dtype={"geoid": str})
+    ov = d[d.geoid.isin(ma.geoid)]
+    print("planned sample, overlap with Maryland file: block groups", len(ov), "| residents", round(ov["pop"].sum()), "| urban areas", sorted(ov.ua.unique()))
+    s = d[~d["md"]].reset_index(drop=True)
+    assert not set(s.geoid) & set(ma.geoid)
+    assert not set(s.ua) & set(ma.ua.dropna())
+    print("strict sample: urban areas", s.ua.nunique(), "| block groups", len(s), "| residents, million", round(s["pop"].sum() / 1e6, 2))
+    A.append(compare(s, law(s), out, "new areas, none in Maryland"))
     # the 51 areas used before, one by one
     from analyse import clauses, load
     b = load()
